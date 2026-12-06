@@ -1,8 +1,16 @@
-﻿ID;Lote;Data;Status;Temas;Qualificacao;Licenca;Notas
-GBF-014;L01;2026-12-06;Lido integralmente;"19;06;05;07;20;10";"REV;FOR;DID;HIS";"Revista Ceres; licença não informada no PDF";"Sem DOI localizado; temas 07 e 10 acrescentados"
-GBF-059;L01;2026-12-06;Lido integralmente;"19;20;01;17;15;22";"FOR;HIS;EDO";CC BY;Perspectiva pessoal, sem dados novos
-GBF-012;L01;2026-12-06;Lido integralmente;"19;07;20;18";"FOR;DID;CAS";"Anais; licença não informada";"Relato de experiência; .docx = tradução quase integral"
-GBF-028;L01;2026-12-06;Lido integralmente;"19;14;15;16;06";"FOR;EDO";Creative Commons (indicada no PDF);"Agenda de pesquisa (2016–2018); dados de genomas desatualizados"
-GBF-063;L01;2026-12-06;Lido integralmente (exceto lista de referências);"09;13;19;06;10";"EXP;MET;FOR;CAS";Springer Nature, licença exclusiva (não reproduzir);"Tema principal revisto 19→09; inconsistência fórmula×valores de h² registrada"
-GBF-010;L01;2026-12-06;Lido integralmente;"21;05;03;07;22";"DID;REF-NATIVAS;CLA";"Capítulo de livro; sem licença aberta";"Tema principal revisto 05→21; páginas = PDF do autor, não do livro"
-GBF-064;L01;2026-12-06;"Lido integralmente o corpo (p. 621–648); referências não lidas item a item";"17;07;01;06;08;15";"REV;DID;EDO";CC BY-NC-ND 4.0;"Tema principal revisto 01→17; tema 19 retirado; conflito de interesse declarado"
+﻿ID;Lote;Data;Status;Temas;Qualificacao;Licenca;Autores;Fonte;DOI_origem;Notas
+GBF-014;L01;2026-12-06;Lido integralmente;"19;06;05;07;20;10";"REV;FOR;DID;HIS";"Revista Ceres; licença não informada no PDF";;;;"Sem DOI localizado; temas 07 e 10 acrescentados"
+GBF-059;L01;2026-12-06;Lido integralmente;"19;20;01;17;15;22";"FOR;HIS;EDO";CC BY;;;;Perspectiva pessoal, sem dados novos
+GBF-012;L01;2026-12-06;Lido integralmente;"19;07;20;18";"FOR;DID;CAS";"Anais; licença não informada";;;;"Relato de experiência; .docx = tradução quase integral"
+GBF-028;L01;2026-12-06;Lido integralmente;"19;14;15;16;06";"FOR;EDO";Creative Commons (indicada no PDF);;;;"Agenda de pesquisa (2016–2018); dados de genomas desatualizados"
+GBF-063;L01;2026-12-06;Lido integralmente (exceto lista de referências);"09;13;19;06;10";"EXP;MET;FOR;CAS";Springer Nature, licença exclusiva (não reproduzir);;;;"Tema principal revisto 19→09; inconsistência fórmula×valores de h² registrada"
+GBF-010;L01;2026-12-06;Lido integralmente;"21;05;03;07;22";"DID;REF-NATIVAS;CLA";"Capítulo de livro; sem licença aberta";;;;"Tema principal revisto 05→21; páginas = PDF do autor, não do livro"
+GBF-064;L01;2026-12-06;"Lido integralmente o corpo (p. 621–648); referências não lidas item a item";"17;07;01;06;08;15";"REV;DID;EDO";CC BY-NC-ND 4.0;;;;"Tema principal revisto 01→17; tema 19 retirado; conflito de interesse declarado"
+GBF-015;L02;2026-12-06;Lido integralmente;"01;07;04;08;09";"REV;HIS;DID;CLA";CBAB acesso aberto (licença não impressa no PDF);;;;"Erros: H=Vg/Ve; r sem sinal (−0,544); população 2010 na Tab. 2"
+GBF-023;L02;2026-12-06;Lido integralmente;"01;07;17;14;15";"DID;HIS";Springer (©);;;;"Figs. 1.1 e 1.2 de alta prioridade didática; afirmações sem fonte"
+GBF-067;L02;2026-12-06;Lido integralmente;"01;02;04;14;17;20";"REV;HIS;DID";CBAB acesso aberto (CC);;;;Imprecisões históricas e técnicas registradas na ficha (meiose, CRISPR, MAS/PS)
+GBF-055;L02;2026-12-06;Lido integralmente (versão advance access);"02;01;14";"REV;HIS;DID";ASPB (©) todos os direitos reservados;;;;"PDF = advance access (p. 1–12); versão final 190:2103–2114"
+GBF-045;L02;2026-12-06;Lido integralmente;"20;01;12;21";"REV;HIS;CAS";CBAB acesso aberto (CC);"Ramalho, M.A.P.; Marques, T.L.; Lemos, R.C.";;;"Terceiro autor acrescentado; não menciona forrageiras; tema principal revisto 01→20"
+GBF-009;L02;2026-12-06;Lido integralmente;"03;06;08;01;14";"CLA;HIS;REV";Annual Reviews (©);;;;"Tema principal revisto 01→03; carta de Mendel atribuída a Correns (correto: Nägeli)"
+GBF-019;L02;2026-12-06;Lido integralmente;"07;01;03;14;15;05";"REV;DID";"ACS (©); Figs. 2–3 de IRRI Images";;Journal of Agricultural and Food Chemistry 61: 8277-8286;;Tema principal revisto 01→07
+GBF-050;L02;2026-12-06;Lido integralmente;"12;10;09;11;13;15";"MET;DID;REV";CC BY;Yan, W.;;;"Autoria única confirmada; tema principal revisto 01→12; não é revisão sistemática em sentido metodológico"

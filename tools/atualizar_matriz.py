@@ -12,6 +12,8 @@ for r in rows:
     if g['Temas']: r['Temas']=g['Temas']; r['Tema_principal']=g['Temas'].split(';')[0]
     if g['Qualificacao']: r['Qualificacao']=g['Qualificacao']
     if g['Licenca']: r['Acesso_aberto']=g['Licenca']
+    for k in ('Autores','Fonte','DOI_origem'):
+        if g.get(k): r[k]=g[k]
     r['Observacoes']=r['Observacoes'].split(' || Ficha:')[0]+' || Ficha: 01_fichas/%s.md'%r['ID']+(('; '+g['Notas']) if g['Notas'] else '')
 with open(B+'matriz_bibliografica.csv','w',newline='',encoding='utf-8-sig') as f:
     w=csv.DictWriter(f,fieldnames=list(rows[0]),delimiter=';'); w.writeheader(); w.writerows(rows)
