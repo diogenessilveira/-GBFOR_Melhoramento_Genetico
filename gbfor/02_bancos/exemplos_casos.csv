@@ -20,3 +20,12 @@ CAS-0018;Eucalyptus grandis × E. urophylla;Seleção recorrente recíproca;SRR 
 CAS-0019;"Phaseolus lunatus; Hordeum vulgare";Estrutura de populações autógamas;"Censos de segmentos marcados; t por progênie de recessivos; ML de valores seletivos";"w(SS):w(Ss):w(ss)=0,53:1:0,35 (pop. 75); t 2–5%";GBF-001;Tabs. I–III, p. 291–292;"03;06";N;PG;discussao
 CAS-0020;Sorghum bicolor (forrageiro);Estabilidade sob manejo variável;Misturas de híbridos F1;"Misturas renderam quase 50% mais que o melhor híbrido; ~500 mil acres (Kramer & Loden 1963)";GBF-001;321;"19;12;20";S;"PG;palestra";discussao
 CAS-0021;Eucalyptus spp.;Melhoramento no Brasil 1904–2015;Histórico institucional, clonagem, GWS;IMA ~12 → ~50 m³/ha/ano (1970–2015);GBF-025;1585–1590;"01;20";N;palestra;contextualizacao
+CAS-0022;Arroz;Tolerância à submersão;Introgressão de SUB1A-1 por MAS em megavariedades;"≥1 semana de tolerância sem penalidade; certificação ~3 anos após caracterização";"GBF-031; GBF-049";"113; 116; 634";"18;14;20";N;"G;PG";resultado
+CAS-0023;Trigo duro;Salinidade;MAS de alelo ancestral de HKT1;+25% de produtividade em solo salino (campo);GBF-031;113;"18;05;14";N;"G;PG";resultado
+CAS-0024;Sorgo;Predição de valor de acessos de banco de germoplasma;Treinamento com 299 acessos cobrindo 75% da diversidade de 962;"Acurácia 0,35–0,78; validação em 580 acessos exóticos";GBF-049;638;"05;15";N;PG;metodo
+CAS-0025;Trigo;Predição de híbridos simples;GBLUP com genitores + 1604 híbridos;Acurácia 0,89 para 7441 híbridos não fenotipados;GBF-049;641;"08;15";N;PG;metodo
+CAS-0026;Trigo;HTP em seleção genômica;MTGS com NDVI e temperatura de dossel;Acurácia 0,23 → 0,37;GBF-066;12;"16;15";N;PG;resultado
+CAS-0027;Cereja-doce;Perda de safra por geada (2002, 2012);Introdução do caráter floração tardia da ginja (P. cerasus);Prevenção da perda de safra;GBF-048;840;"05;18";N;G;introducao
+CAS-0028;"Cebola; tomate";Arraste de ligação em introgressão de resistência;Retrocruzamento com Allium roylei e S. pennellii;"Letal recessivo (cebola); sensibilidade à mancha bacteriana (tomate)";GBF-048;843–844;"07;05";N;"G;PG";discussao
+CAS-0029;Milho;Efeito inesperado de edição;Edição na região codificante de PSY1;Perda total de função e letalidade de plântulas;GBF-048;848;17;N;PG;discussao
+CAS-0030;Brassica oleracea;Diversificação por seleção;Seleção para órgãos distintos ao longo de ~2500 anos;Nove hortaliças (couve, repolho, couve-flor, brócolis, couve-de-bruxelas, couve-rábano etc.);GBF-048;841–842;"03;05;01";N;"G;D";introducao
