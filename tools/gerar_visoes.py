@@ -20,6 +20,7 @@ def first_author(a):
     a=a.split(';')[0].split(',')[0].strip(); return a
 DOC={d['ID']:d for d in M}
 def lido(d): return d['Status'].startswith('Lido')
+def marca(d): return '✓' if d['Status'].startswith('Lido integralmente') else ('◐' if d['Status'].startswith('Lido parcialmente') else '◌')
 def short(gid):
     out=[]
     for g in re.findall(r'GBF-\d{3}',gid):
@@ -31,7 +32,7 @@ hoje=datetime.date.today().isoformat()
 TOP=f"> Gerado automaticamente por `tools/gerar_visoes.py` em {hoje} a partir de `00_inventario/` e `02_bancos/`. Não editar à mão.\n"
 # ---------- índice temático ----------
 L=['# Índice temático do GBFOR (temas 01–22)\n',TOP,
- 'Cada tema reúne as obras (★ = tema principal; ✓ = lida integralmente; ◌ = apenas identificada), os conceitos e evidências (CON), os métodos e equações (MET), os recursos visuais (VIS) e os casos (CAS). Os rótulos são abreviados; o conteúdo completo e a página estão nos bancos.\n',
+ 'Cada tema reúne as obras (★ = tema principal; ✓ = lida integralmente; ◐ = lida parcialmente; ◌ = apenas identificada), os conceitos e evidências (CON), os métodos e equações (MET), os recursos visuais (VIS) e os casos (CAS). Os rótulos são abreviados; o conteúdo completo e a página estão nos bancos.\n',
  '## Cobertura por tema\n','| Tema | Obras (★ principal) | CON | MET | VIS | CAS | CAS forrageiras |','|---|---|---|---|---|---|---|']
 cov={}
 for t,n in TEMAS.items():
@@ -43,7 +44,7 @@ for t,n in TEMAS.items():
     L.append(f"| [{t} {n}](#t{t}) | {len(docs)} ({len(pri)}) | {len(c)} | {len(m)} | {len(v)} | {len(k)} | {len(kf)} |")
 for t,n in TEMAS.items():
     docs,pri,c,m,v,k,kf=cov[t]
-    L+=[f'\n<a id="t{t}"></a>\n## {t} — {n}\n','**Obras:** '+('; '.join(f"{ficha(d['ID'])}{'★' if d in pri else ''}{'✓' if lido(d) else '◌'} {first_author(d['Autores'])} {d['Ano']}" for d in docs) or '—')]
+    L+=[f'\n<a id="t{t}"></a>\n## {t} — {n}\n','**Obras:** '+('; '.join(f"{ficha(d['ID'])}{'★' if d in pri else ''}{marca(d)} {first_author(d['Autores'])} {d['Ano']}" for d in docs) or '—')]
     if c: L+=['\n**Conceitos e evidências**\n']+[f"- {x['ID_item']} [{x['Tipo(conceito|evidencia|controversia)']}; {x['Natureza(experimental|interpretacao|hipotese|extrapolacao)']}] {esc(cut(x['Enunciado']))} — {short(x['Fonte_ID'])}, p. {x['Pagina']}" for x in c]
     if m: L+=['\n**Métodos e equações**\n']+[f"- {x['ID_metodo']} {esc(x['Nome'])} — {short(x['Fonte_ID'])}, p. {x['Pagina']}" for x in m]
     if v: L+=['\n**Recursos visuais**\n']+[f"- {x['ID_recurso']} {x['Fig/Tab/Eq/Box']} {x['Numero']} ({short(x['Fonte_ID'])}, p. {x['Pagina']}): {esc(cut(x['Descricao'],120))} · uso: {x['Uso(reproduzir|adaptar|referencia_para_autoral)']}" for x in v]
@@ -94,7 +95,7 @@ FORRE=re.compile(r'forrag|Urochloa|Brachiaria|Panicum|Megathyrsus|Paspalum|Penni
 L=['# Recorte forrageiras: o que a base já oferece\n',TOP,
  'Inclui itens do tema 19 e itens de outros temas cujo texto menciona espécies forrageiras, pastagem ou pastejo (busca por palavras; conferir antes de usar).\n']
 docs=[d for d in M if '19' in tl(d['Temas']) or 'FOR' in d['Qualificacao'] or FORRE.search(d['Especie_cultura']+' '+d['Titulo'])]
-L+=['## Obras\n']+[f"- {ficha(d['ID'])} {'✓' if lido(d) else '◌'} {first_author(d['Autores'])} {d['Ano']}. {esc(cut(d['Titulo'],110))} — {d['Especie_cultura']} (temas {d['Temas']})" for d in docs]
+L+=['## Obras\n']+[f"- {ficha(d['ID'])} {marca(d)} {first_author(d['Autores'])} {d['Ano']}. {esc(cut(d['Titulo'],110))} — {d['Especie_cultura']} (temas {d['Temas']})" for d in docs]
 for nome,bank,idf,txt in [('Conceitos e evidências',CON,'ID_item',lambda x:x['Enunciado']+' '+x['Especie/contexto']),('Métodos',MET,'ID_metodo',lambda x:x['Nome']+' '+x['Interpretacao_biologica']+' '+x['Notas']),('Recursos visuais',VIS,'ID_recurso',lambda x:x['Descricao']+' '+x['Conceitos']),('Casos',CAS,'ID_caso',lambda x:x['Especie']+' '+x['Problema'])]:
     sel=[x for x in bank if '19' in tl(x['Temas']) or FORRE.search(txt(x)) or x.get('Forrageiras(S/N)','').upper().startswith('S')]
     L+=[f'\n## {nome} ({len(sel)})\n']+[f"- {x[idf]} {esc(cut(txt(x),160))} — {short(x['Fonte_ID'])}" for x in sel]

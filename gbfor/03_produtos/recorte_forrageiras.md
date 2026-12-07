@@ -7,9 +7,12 @@ Inclui itens do tema 19 e itens de outros temas cujo texto menciona espécies fo
 ## Obras
 
 - [GBF-001](../01_fichas/GBF-001.md) ✓ Allard 1964. Some parameters of population variability and their implications in plant breeding — Geral (temas 03;05;06;12;07;08)
+- [GBF-002](../01_fichas/GBF-002.md) ◐ Harlan 1976. Origins of African Plant Domestication — Diversas (África) (temas 03;05;01;19)
+- [GBF-007](../01_fichas/GBF-007.md) ◐ Poehlman 1995. Breeding Field Crops, 4th ed. — Grandes culturas (temas 07;01;02;04;06;19)
 - [GBF-012](../01_fichas/GBF-012.md) ✓ Quesenberry 2007. Lessons learned in 32 years of forage breeding in Florida — Forrageiras (Flórida) (temas 19;07;20;18)
 - [GBF-014](../01_fichas/GBF-014.md) ✓ Valle 2009. O melhoramento de forrageiras tropicais no Brasil — Forrageiras tropicais (Brachiaria, Panicum etc.) (temas 19;06;05;07;20;10)
 - [GBF-021](../01_fichas/GBF-021.md) ✓ Valentini 2014. Genetic analysis of the naked trait in panicles of hexaploid oat — Aveia (hexaploide) (temas 02;07;09;19)
+- [GBF-022](../01_fichas/GBF-022.md) ◐ Al-Khayri 2015. Advances in Plant Breeding Strategies: Breeding, Biotechnology and Molecular Tools, v. 1 — Diversas (temas 05;03;21;19;07)
 - [GBF-028](../01_fichas/GBF-028.md) ✓ Pereira 2018. Research priorities for next-generation breeding of tropical forages in Brazil — Forrageiras tropicais (temas 19;14;15;16;06)
 - [GBF-043](../01_fichas/GBF-043.md) ✓ Joshi 2021. Genetic resources: collection, characterization, conservation, and documentation — Geral (temas 05;07;20;19)
 - [GBF-052](../01_fichas/GBF-052.md) ✓ Ciampitti 2022. Redefining crop breeding strategy for effective use of nitrogen in cropping systems — Geral (temas 18;16;09;19)
@@ -17,7 +20,7 @@ Inclui itens do tema 19 e itens de outros temas cujo texto menciona espécies fo
 - [GBF-063](../01_fichas/GBF-063.md) ✓ Ragalzi 2023. A spatial-based approach applied to early selection stages in a forage breeding program — Forrageira apomítica (Panicum) (temas 09;13;19;06;10)
 - [GBF-064](../01_fichas/GBF-064.md) ✓ Caradus 2024. Perceptions of plant breeding methods – from 'phenotypic selection' to 'genetic modification' and 'new breedi… — Geral/forrageiras (temas 17;07;01;06;08;15)
 
-## Conceitos e evidências (23)
+## Conceitos e evidências (28)
 
 - CON-0001 Melhoramento de pastagens (introdução, adubação, manejo) é distinto de melhoramento de forrageiras (desenvolvimento de cultivares a partir de germoplasma) Bras… — GBF-014 (Valle 2009)
 - CON-0002 O mérito de uma cultivar forrageira é indireto: realiza-se só quando a forragem é convertida em produto animal Forrageiras — GBF-014 (Valle 2009); GBF-059 (Bouton 2023)
@@ -42,6 +45,11 @@ Inclui itens do tema 19 e itens de outros temas cujo texto menciona espécies fo
 - CON-0132 A NUE tradicional (ΔY/ΔNf) mede a responsividade ao fertilizante e não é propriedade intrínseca do genótipo; NupE e NCE não são separáveis porque a absorção é… — GBF-052 (Ciampitti 2022)
 - CON-0136 Em culturas elite intensamente selecionadas, variantes de grande efeito favorável em quase todos os ambientes provavelmente já foram fixadas; o argumento é mai… — GBF-062 (Khaipho-Burch 2023)
 - CON-0139 O melhoramento público corrige uma falha de mercado: culturas, regiões e sistemas pouco lucrativos (cobertura, perenes, autógamas de semente salva, orgânicos)… — GBF-027 (Shelton 2017)
+- CON-0145 Brachiaria deflexa (Guinea millet), silvestre e colhida na África tropical, tem raça domesticada no Futa Djalon (Guiné): não deiscente e com sementes muito mai… — GBF-002 (Harlan 1976)
+- CON-0148 Apomixia: vivipária × agamospermia; embrionia adventícia × apomixia gametofítica (diplosporia ou aposporia); pseudogâmica × autônoma; obrigatória × facultativa… — GBF-007 (Poehlman 1995)
+- CON-0150 Em buffelgrass (Cenchrus ciliaris), apomítico obrigatório, três híbridos apomíticos foram lançados como cultivares (Bashaw 1962, 1980): apomixia fixa a heteros… — GBF-006 (Stoskopf 1993)
+- CON-0151 Bromus auleticus, gramínea perene de inverno nativa do Pampa, está em domesticação incipiente: cultivares selecionadas de populações silvestres; gargalos são p… — GBF-022 (Al-Khayri 2015)
+- CON-0152 O pastejo manejado (lotação e descanso) favorece espécies e genótipos e pode ser tratado como domesticação da paisagem; o Pampa é centro primário de diversidad… — GBF-022 (Al-Khayri 2015)
 
 ## Métodos (5)
 
@@ -51,7 +59,7 @@ Inclui itens do tema 19 e itens de outros temas cujo texto menciona espécies fo
 - MET-0081 Decomposição da eficiência no uso de N (Moll et al. 1982) Mede responsividade ao fertilizante, não uma propriedade intrínseca do genótipo (GBF-052) Em GBF-017… — GBF-052 (Ciampitti 2022); GBF-017 (DoVale 2012)
 - MET-0082 Curva crítica de diluição de N e índice de nutrição nitrogenada (NNI) NNI<1 indica deficiência de N; separa demanda (crescimento) de suprimento (raiz) Lemaire… — GBF-052 (Ciampitti 2022)
 
-## Recursos visuais (15)
+## Recursos visuais (18)
 
 - VIS-0001 Forrageiras tropicais/subtropicais × objetivos de melhoramento × referências (adapt. de Jank et al. 2005a) objetivos de melhoramento; diversidade de espécies f… — GBF-014 (Valle 2009)
 - VIS-0002 Fluxograma das fases de desenvolvimento de cultivares de gramíneas apomíticas: coleção → Fase 1 canteiros (~150–200) → ensaios regionais (20–25)/Fase 2 (8–10)… — GBF-014 (Valle 2009)
@@ -68,8 +76,11 @@ Inclui itens do tema 19 e itens de outros temas cujo texto menciona espécies fo
 - VIS-0150 Progênies F6 de E. esculenta × E. esculenta; panículas com e sem aristas (fotografia) segregação transgressiva; duplo propósito — GBF-043 (Joshi 2021)
 - VIS-0193 Curva assintótica produtividade × dose de N (Y0, Ymax, Nf ótimo, risco ambiental, Ns aparente) NUE; resposta a N; risco ambiental — GBF-052 (Ciampitti 2022)
 - VIS-0194 Sistema solo–planta: N disponível na rizosfera (Na) e alometria Nup = aW^b com NNI curva crítica de diluição; NNI — GBF-052 (Ciampitti 2022)
+- VIS-0208 Culturas e potenciais doadores de agamospermia (capim-guiné, bahiagrass e buffelgrass já apomíticos; Tripsacum para milho etc.) apomixia; doadores; forrageiras… — GBF-007 (Poehlman 1995)
+- VIS-0212 Incompatibilidade gametofítica × esporofítica (alelos S) autoincompatibilidade; trevos; azevém — GBF-006 (Stoskopf 1993)
+- VIS-0215 Mapa do Bioma Pampa (sul do Brasil, Uruguai, leste da Argentina) Pampa; forrageiras nativas — GBF-022 (Al-Khayri 2015)
 
-## Casos (11)
+## Casos (13)
 
 - CAS-0001 Urochloa brizantha Comparar cultivares sob pastejo — GBF-014 (Valle 2009)
 - CAS-0002 Panicum maximum (Megathyrsus maximus) Programa ORSTOM–Embrapa — GBF-014 (Valle 2009)
@@ -82,3 +93,5 @@ Inclui itens do tema 19 e itens de outros temas cujo texto menciona espécies fo
 - CAS-0052 Aveia branca (UFRGS, RS) Herança do grão nu — GBF-021 (Valentini 2014)
 - CAS-0054 Echinochloa esculenta (Almora, Índia) Tipos sem aristas para duplo propósito — GBF-043 (Joshi 2021)
 - CAS-0067 Aveia forrageira (Colômbia) Pureza varietal — GBF-061 (Cortés 2023)
+- CAS-0068 Bromus auleticus Domesticar forrageira nativa de inverno do Pampa — GBF-022 (Al-Khayri 2015)
+- CAS-0069 Cenchrus ciliaris (buffelgrass) Usar apomixia para fixar heterose — GBF-006 (Stoskopf 1993)

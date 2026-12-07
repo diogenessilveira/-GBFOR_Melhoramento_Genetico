@@ -16,9 +16,14 @@ Organização: seção do manuscrito → tema. A natureza de cada item vem entre
 - CON-0038 [interpretacao] O avanço agrícola brasileiro dependeu de pós-graduação (1964), Embrapa (1970s) e Lei de Proteção de Cultivares (1997) — GBF-045 (Ramalho 2021), p. 2
 - CON-0055 [interpretacao] Periodização do melhoramento em quatro estágios: 1.0 seleção incidental; 2.0 estatística e delineamento; 3.0 dados genômicos; 4.0 combinação de quaisquer alelos conhecid… — GBF-030 (Wallace 2018), p. 422–423
 - CON-0143 [interpretacao] Ray et al. (2013) estimam que seria preciso um ganho de produtividade de ≈2,4% ao ano para dobrar a produção das principais culturas até 2050; GBF-037 omite "ao ano" — GBF-037 (Nawaz 2020), p. 1
+- CON-0144 [interpretacao] Domesticação é processo, não evento; tendências automáticas sob semeadura do grão colhido: perda da abscisão, maturação uniforme (menos inflorescências, maiores), sement… — GBF-002 (Harlan 1976), p. 6–8
+- CON-0146 [definicao] Domesticação ≠ cultivo: cultivar é atividade humana; domesticar é resposta genética da planta; gradiente silvestre–tolerada–encorajada–domesticada — GBF-004 (Harlan 1992); GBF-002 (Harlan 1976), p. 64; 9
+- CON-0155 [interpretacao] Coletores conhecem o ciclo das plantas, semeiam silvestres, manejam vegetação com fogo e possuem recursos; a pergunta sobre origens é por que cultivar, não como se desco… — GBF-004 (Harlan 1992); GBF-002 (Harlan 1976), p. 17–27; 23–28
+- CON-0157 [experimental] Johannsen (1903): seleção em mistura de feijão Princess isolou linhas puras distintas (0,64 g e 0,35 g por semente); seleção dentro de linha pura é ineficaz — GBF-007 (Poehlman 1995), p. 61 (Fig. 4.3)
 - CAS-0009 *Zea mays (EUA)*: 1,70→9,31 t/ha (1901–1910 × 2001–2010); b = 126,9 kg/ha/ano (1956–2022, R² = 0,93); 50–60% atribuído à genética — GBF-015 (Hallauer 2011); GBF-067 (Ramalho 2025); GBF-009 (Allard 1999), 205; 14; 24–25
 - CAS-0021 *Eucalyptus spp.*: IMA ~12 → ~50 m³/ha/ano (1970–2015) — GBF-025 (Castro 2016), 1585–1590
 - CAS-0030 *Brassica oleracea*: Nove hortaliças (couve, repolho, couve-flor, brócolis, couve-de-bruxelas, couve-rábano etc.) — GBF-048 (Swarup 2021), 841–842
+- CAS-0071 *Triticum monococcum ssp. boeoticum (Turquia)*: ≈1 kg de grão limpo por hora; 40–50 kcal obtidas por kcal gasta; proteína bruta 22,83% vs 14,50% no trigo moderno — GBF-004 (Harlan 1992), 14; 42
 
 ### 02 Genética clássica e molecular
 
@@ -30,14 +35,21 @@ Organização: seção do manuscrito → tema. A natureza de cada item vem entre
 - CON-0012 [interpretacao] Domesticação como contínuo de populações (silvestre → incidentalmente coevoluída → incipiente → semidomesticada → domesticada) e de paisagens (pristina → promovida → man… — GBF-010 (Clement 2001), p. 2–4 (PDF)
 - CON-0071 [definicao] Diversidade genética (amplitude de características genéticas) ≠ variação genética (diferença entre indivíduos para um caráter) — GBF-048 (Swarup 2021), p. 839
 - CON-0098 [experimental] Nas 6 linhagens de elite do milho sobreviveram 100% dos alelos frequentes e apenas 1 de 97 alelos raros das raças mexicanas — GBF-008 (Allard 1996), p. 8
+- CON-0144 [interpretacao] Domesticação é processo, não evento; tendências automáticas sob semeadura do grão colhido: perda da abscisão, maturação uniforme (menos inflorescências, maiores), sement… — GBF-002 (Harlan 1976), p. 6–8
+- CON-0146 [definicao] Domesticação ≠ cultivo: cultivar é atividade humana; domesticar é resposta genética da planta; gradiente silvestre–tolerada–encorajada–domesticada — GBF-004 (Harlan 1992); GBF-002 (Harlan 1976), p. 64; 9
+- CON-0152 [interpretacao] O pastejo manejado (lotação e descanso) favorece espécies e genótipos e pode ser tratado como domesticação da paisagem; o Pampa é centro primário de diversidade de gramí… — GBF-022 (Al-Khayri 2015), p. 13–14
+- CON-0153 [definicao] Domesticação incipiente (sem diferença fenotípica média, só de frequências alélicas) × semidomesticação (médias superiores, sem dependência humana); manejo in situ: tole… — GBF-022 (Al-Khayri 2015), p. 10–11
+- CON-0155 [interpretacao] Coletores conhecem o ciclo das plantas, semeiam silvestres, manejam vegetação com fogo e possuem recursos; a pergunta sobre origens é por que cultivar, não como se desco… — GBF-004 (Harlan 1992); GBF-002 (Harlan 1976), p. 17–27; 23–28
 - CAS-0030 *Brassica oleracea*: Nove hortaliças (couve, repolho, couve-flor, brócolis, couve-de-bruxelas, couve-rábano etc.) — GBF-048 (Swarup 2021), 841–842
 - CAS-0043 *Milho (raças mexicanas → linhagens)*: Alelos frequentes 100% retidos; raros (60%): 2 nas 30 linhagens e 1 nas 6 — GBF-008 (Allard 1996), Tabela 5
 - CAS-0044 *Cevada (silvestre → cultivares)*: 5,15 → 2,75 → 1,42–1,68 → 1,44 alelos/loco (28–33% do silvestre) — GBF-008 (Allard 1996), Tabela 4
+- CAS-0071 *Triticum monococcum ssp. boeoticum (Turquia)*: ≈1 kg de grão limpo por hora; 40–50 kcal obtidas por kcal gasta; proteína bruta 22,83% vs 14,50% no trigo moderno — GBF-004 (Harlan 1992), 14; 42
 
 ### 04 Genética quantitativa e biometria
 
 - CON-0052 [interpretacao] Biometria: área da genética que modela, processa e interpreta dados para decisões de otimização; complementar à genética quantitativa — GBF-041 (Cruz 2021), p. 1–3
 - CON-0128 [experimental] Caracteres de semente (proteína, óleo) refletem o genótipo da planta-mãe: a semente "F1" expressa o genitor feminino e a "F2" expressa a F1 — GBF-005 (Pulcinelli 1992), p. 43-46;60
+- CON-0157 [experimental] Johannsen (1903): seleção em mistura de feijão Princess isolou linhas puras distintas (0,64 g e 0,35 g por semente); seleção dentro de linha pura é ineficaz — GBF-007 (Poehlman 1995), p. 61 (Fig. 4.3)
 
 ### 05 Recursos genéticos e bancos de germoplasma
 
@@ -46,6 +58,8 @@ Organização: seção do manuscrito → tema. A natureza de cada item vem entre
 - CON-0101 [experimental] Em média 68,7% do suprimento alimentar e 69,3% da produção dos países vêm de culturas originadas fora de sua região; o uso cresceu de 1961 a 2011 — GBF-026 (Khoury 2016), p. 5–6
 - CON-0107 [revisao] A introgressão a partir de GP-II/III leva 7–8 anos contra 4–6 a partir de GP-I — GBF-044 (Pratap 2021), p. 4 (Fig. 1)
 - CON-0140 [experimental] Entre melhoristas públicos dos EUA, 67,7% relatam que MTAs restringem a liberdade de operação, 55% têm 21 anos ou mais de carreira e 57% não sabem ou acham que não serão… — GBF-027 (Shelton 2017), p. 1826-1832
+- CON-0152 [interpretacao] O pastejo manejado (lotação e descanso) favorece espécies e genótipos e pode ser tratado como domesticação da paisagem; o Pampa é centro primário de diversidade de gramí… — GBF-022 (Al-Khayri 2015), p. 13–14
+- CON-0153 [definicao] Domesticação incipiente (sem diferença fenotípica média, só de frequências alélicas) × semidomesticação (médias superiores, sem dependência humana); manejo in situ: tole… — GBF-022 (Al-Khayri 2015), p. 10–11
 - CAS-0002 🌾 *Panicum maximum (Megathyrsus maximus)*: 25 acessos em 7 regiões → 7 → Tanzânia, Mombaça e Massai (≈20 milhões ha); ganho de 55% (melhor de 79 híbridos) e 24,4% (20 melhores) em MS foliar — GBF-014 (Valle 2009), 467
 - CAS-0027 *Cereja-doce*: Prevenção da perda de safra — GBF-048 (Swarup 2021), 840
 - CAS-0030 *Brassica oleracea*: Nove hortaliças (couve, repolho, couve-flor, brócolis, couve-de-bruxelas, couve-rábano etc.) — GBF-048 (Swarup 2021), 841–842
@@ -59,6 +73,8 @@ Organização: seção do manuscrito → tema. A natureza de cada item vem entre
 
 - CON-0018 [interpretacao] Apomixia ocorre em >300 espécies, mas o uso comercial até hoje limita-se a gramíneas tropicais como Brachiaria — GBF-064 (Caradus 2024), p. 628
 - CON-0128 [experimental] Caracteres de semente (proteína, óleo) refletem o genótipo da planta-mãe: a semente "F1" expressa o genitor feminino e a "F2" expressa a F1 — GBF-005 (Pulcinelli 1992), p. 43-46;60
+- CON-0150 [interpretacao] Em buffelgrass (Cenchrus ciliaris), apomítico obrigatório, três híbridos apomíticos foram lançados como cultivares (Bashaw 1962, 1980): apomixia fixa a heterose — GBF-006 (Stoskopf 1993), p. 44
+- CAS-0069 🌾 *Cenchrus ciliaris (buffelgrass)*: Três híbridos apomíticos lançados como cultivares (Bashaw 1962, 1980) — GBF-006 (Stoskopf 1993), 44
 
 ### 07 Métodos clássicos de melhoramento
 
@@ -66,6 +82,7 @@ Organização: seção do manuscrito → tema. A natureza de cada item vem entre
 - CON-0023 [interpretacao] O melhoramento tem dois passos: criar ou expandir variação e selecionar e fixar genótipos — GBF-023 (Lee 2015); GBF-050 (Yan 2021), p. 2; 2
 - CON-0082 [interpretacao] HELP: usar o desempenho de híbridos F1 em MET para escolher de quais cruzamentos derivar linhagens em autógamas, descartando 95–97% dos F1 — GBF-029 (van Ginkel 2018), p. 17–27
 - CON-0107 [revisao] A introgressão a partir de GP-II/III leva 7–8 anos contra 4–6 a partir de GP-I — GBF-044 (Pratap 2021), p. 4 (Fig. 1)
+- CON-0157 [experimental] Johannsen (1903): seleção em mistura de feijão Princess isolou linhas puras distintas (0,64 g e 0,35 g por semente); seleção dentro de linha pura é ineficaz — GBF-007 (Poehlman 1995), p. 61 (Fig. 4.3)
 - CAS-0016 *Glycine max*: Processo análogo ao método genealógico — GBF-011 (Ramalho 2004), Fig. 1, p. 241–242
 - CAS-0034 *Trigo (CIMMYT)*: 22 de 277 linhagens de elite (≈8%) vieram de 10–20 cruzamentos; 2 anos ganhos — GBF-029 (van Ginkel 2018), 17–18
 
@@ -73,8 +90,10 @@ Organização: seção do manuscrito → tema. A natureza de cada item vem entre
 
 - CON-0047 [experimental] No Método B de Jenkins, 66 híbridos simples predisseram 1485 duplos (alavancagem 22,5×); Bernardo 1996: 4099 testados → 43.811 preditos (10,7×) — GBF-039 (Bernardo 2021), p. 2873; 2877
 - CON-0082 [interpretacao] HELP: usar o desempenho de híbridos F1 em MET para escolher de quais cruzamentos derivar linhagens em autógamas, descartando 95–97% dos F1 — GBF-029 (van Ginkel 2018), p. 17–27
+- CON-0150 [interpretacao] Em buffelgrass (Cenchrus ciliaris), apomítico obrigatório, três híbridos apomíticos foram lançados como cultivares (Bashaw 1962, 1980): apomixia fixa a heterose — GBF-006 (Stoskopf 1993), p. 44
 - CAS-0017 *Zea mays*: Minhybrid 408 predito 81,1 bu; GBLUP r=0,80 em 54 híbridos simples — GBF-039 (Bernardo 2021), 2874–2875
 - CAS-0034 *Trigo (CIMMYT)*: 22 de 277 linhagens de elite (≈8%) vieram de 10–20 cruzamentos; 2 anos ganhos — GBF-029 (van Ginkel 2018), 17–18
+- CAS-0069 🌾 *Cenchrus ciliaris (buffelgrass)*: Três híbridos apomíticos lançados como cultivares (Bashaw 1962, 1980) — GBF-006 (Stoskopf 1993), 44
 
 ### 09 Experimentação e avaliação de genótipos
 
@@ -96,6 +115,7 @@ Organização: seção do manuscrito → tema. A natureza de cada item vem entre
 
 - CON-0078 [interpretacao] Ganho genético como deslocamento de uma fronteira biofísica (Yp, TE, ET0), e não só como inclinação no tempo — GBF-034 (Cooper 2020), p. 10–12; 20
 - CON-0142 [interpretacao] Camadas ômicas (genoma → transcriptoma → proteoma → metaboloma → fenoma → enviroma) e o "triângulo" genômica–fenômica–envirômica como base de integração preditiva — GBF-061 (Cortés 2023), p. 1;5
+- CON-0156 [definicao] Três tipos de interação G×A ao longo de um gradiente ambiental: ausência (paralelas), interação de magnitude e interação com inversão de ordenação — GBF-007 (Poehlman 1995), p. 61 (Fig. 4.2)
 
 ### 14 Marcadores moleculares e mapeamento genético
 
@@ -137,8 +157,11 @@ Organização: seção do manuscrito → tema. A natureza de cada item vem entre
 - CON-0018 [interpretacao] Apomixia ocorre em >300 espécies, mas o uso comercial até hoje limita-se a gramíneas tropicais como Brachiaria — GBF-064 (Caradus 2024), p. 628
 - CON-0132 [interpretacao] A NUE tradicional (ΔY/ΔNf) mede a responsividade ao fertilizante e não é propriedade intrínseca do genótipo; NupE e NCE não são separáveis porque a absorção é co-regulad… — GBF-052 (Ciampitti 2022), p. 1-2
 - CON-0139 [interpretacao] O melhoramento público corrige uma falha de mercado: culturas, regiões e sistemas pouco lucrativos (cobertura, perenes, autógamas de semente salva, orgânicos) dependem d… — GBF-027 (Shelton 2017), p. 1824
+- CON-0150 [interpretacao] Em buffelgrass (Cenchrus ciliaris), apomítico obrigatório, três híbridos apomíticos foram lançados como cultivares (Bashaw 1962, 1980): apomixia fixa a heterose — GBF-006 (Stoskopf 1993), p. 44
+- CON-0152 [interpretacao] O pastejo manejado (lotação e descanso) favorece espécies e genótipos e pode ser tratado como domesticação da paisagem; o Pampa é centro primário de diversidade de gramí… — GBF-022 (Al-Khayri 2015), p. 13–14
 - CAS-0002 🌾 *Panicum maximum (Megathyrsus maximus)*: 25 acessos em 7 regiões → 7 → Tanzânia, Mombaça e Massai (≈20 milhões ha); ganho de 55% (melhor de 79 híbridos) e 24,4% (20 melhores) em MS foliar — GBF-014 (Valle 2009), 467
 - CAS-0004 🌾 *Stylosanthes capitata + S. macrocephala*: >1 milhão ha; 14–15 t/ha MS; ≈80 kg N/ha — GBF-014 (Valle 2009), 468–469
+- CAS-0069 🌾 *Cenchrus ciliaris (buffelgrass)*: Três híbridos apomíticos lançados como cultivares (Bashaw 1962, 1980) — GBF-006 (Stoskopf 1993), 44
 
 ### 20 Cultivares, sementes e impacto do melhoramento
 
@@ -165,6 +188,8 @@ Organização: seção do manuscrito → tema. A natureza de cada item vem entre
 ### 21 Espécies perenes, florestais e nativas (tema proposto)
 
 - CON-0012 [interpretacao] Domesticação como contínuo de populações (silvestre → incidentalmente coevoluída → incipiente → semidomesticada → domesticada) e de paisagens (pristina → promovida → man… — GBF-010 (Clement 2001), p. 2–4 (PDF)
+- CON-0152 [interpretacao] O pastejo manejado (lotação e descanso) favorece espécies e genótipos e pode ser tratado como domesticação da paisagem; o Pampa é centro primário de diversidade de gramí… — GBF-022 (Al-Khayri 2015), p. 13–14
+- CON-0153 [definicao] Domesticação incipiente (sem diferença fenotípica média, só de frequências alélicas) × semidomesticação (médias superiores, sem dependência humana); manejo in situ: tole… — GBF-022 (Al-Khayri 2015), p. 10–11
 - CAS-0011 *Soja, milho, cana, eucalipto e café (Brasil)*: Soja: 1,32→35,88 Mha e 1,50→114,27 Mt (1970–2020); milho 2ª safra +8,91% ao ano (1985–2020); eucalipto >2,5% ao ano (Aracruz 1986–1994) — GBF-045 (Ramalho 2021), 3–7
 
 ### 22 Estratégia e gestão de programas (tema proposto)
@@ -181,6 +206,8 @@ Organização: seção do manuscrito → tema. A natureza de cada item vem entre
 ### 05 Recursos genéticos e bancos de germoplasma
 
 - CON-0050 [experimental] Populações compostas sem seleção consciente atingem a produção de cultivares locais em 10–15 gerações; famílias pequenas (N=10) perdem alelos favoráveis raros por deriva — GBF-001 (Allard 1964), p. 304–311; 323
+- CON-0151 [interpretacao] Bromus auleticus, gramínea perene de inverno nativa do Pampa, está em domesticação incipiente: cultivares selecionadas de populações silvestres; gargalos são produção de… — GBF-022 (Al-Khayri 2015), p. 13
+- CAS-0068 🌾 *Bromus auleticus*: Cultivares com maior produção de MS e qualidade; gargalos em semente e estabelecimento (sem valores no texto) — GBF-022 (Al-Khayri 2015), 13
 
 ### 07 Métodos clássicos de melhoramento
 
@@ -190,11 +217,18 @@ Organização: seção do manuscrito → tema. A natureza de cada item vem entre
 
 - CON-0006 [interpretacao] A cv. Marandu ocupa ≈50 milhões ha e Urochloa ≈85% das pastagens cultivadas no Brasil — GBF-028 (Pereira 2018), p. 316
 - CON-0139 [interpretacao] O melhoramento público corrige uma falha de mercado: culturas, regiões e sistemas pouco lucrativos (cobertura, perenes, autógamas de semente salva, orgânicos) dependem d… — GBF-027 (Shelton 2017), p. 1824
+- CON-0151 [interpretacao] Bromus auleticus, gramínea perene de inverno nativa do Pampa, está em domesticação incipiente: cultivares selecionadas de populações silvestres; gargalos são produção de… — GBF-022 (Al-Khayri 2015), p. 13
+- CAS-0068 🌾 *Bromus auleticus*: Cultivares com maior produção de MS e qualidade; gargalos em semente e estabelecimento (sem valores no texto) — GBF-022 (Al-Khayri 2015), 13
 
 ### 20 Cultivares, sementes e impacto do melhoramento
 
 - CON-0006 [interpretacao] A cv. Marandu ocupa ≈50 milhões ha e Urochloa ≈85% das pastagens cultivadas no Brasil — GBF-028 (Pereira 2018), p. 316
 - CON-0139 [interpretacao] O melhoramento público corrige uma falha de mercado: culturas, regiões e sistemas pouco lucrativos (cobertura, perenes, autógamas de semente salva, orgânicos) dependem d… — GBF-027 (Shelton 2017), p. 1824
+
+### 21 Espécies perenes, florestais e nativas (tema proposto)
+
+- CON-0151 [interpretacao] Bromus auleticus, gramínea perene de inverno nativa do Pampa, está em domesticação incipiente: cultivares selecionadas de populações silvestres; gargalos são produção de… — GBF-022 (Al-Khayri 2015), p. 13
+- CAS-0068 🌾 *Bromus auleticus*: Cultivares com maior produção de MS e qualidade; gargalos em semente e estabelecimento (sem valores no texto) — GBF-022 (Al-Khayri 2015), 13
 
 ## Escolha e defesa de métodos
 
@@ -208,6 +242,7 @@ Organização: seção do manuscrito → tema. A natureza de cada item vem entre
 - MET-0066 Teste de qui-quadrado para epistasia recessiva (3:9:4) e correção de Yates (—) — GBF-021 (Valentini 2014), p. 121
 - MET-0067 Tamanho mínimo de progênie para detectar um genótipo segregante (—) — GBF-021 (Valentini 2014), p. 121
 - MET-0080 Recíprocos para separar efeitos do embrião, da planta-mãe e do citoplasma (Singh & Hadley 1972) (—) — GBF-005 (Pulcinelli 1992), p. 43-46
+- MET-0087 Tamanho mínimo de F2 para representar todas as recombinações (n genes independentes) (—) — GBF-007 (Poehlman 1995), p. 51 (Tab. 3.2)
 
 ### 03 Genética de populações, evolução e domesticação
 
@@ -239,6 +274,7 @@ Organização: seção do manuscrito → tema. A natureza de cada item vem entre
 - MET-0069 Pseudo-sobredominância por ligação funcional (—) — GBF-008 (Allard 1996), p. 6
 - MET-0079 Médias de gerações com teste conjunto de escala (Mather & Jinks) (Planilha; R) — GBF-005 (Pulcinelli 1992), p. 47-52
 - MET-0080 Recíprocos para separar efeitos do embrião, da planta-mãe e do citoplasma (Singh & Hadley 1972) (—) — GBF-005 (Pulcinelli 1992), p. 43-46
+- MET-0086 Estatística descritiva para caráter quantitativo (média, variância amostral, DP, CV) (Planilha) — GBF-007 (Poehlman 1995), p. 66
 
 ### 05 Recursos genéticos e bancos de germoplasma
 
@@ -260,6 +296,7 @@ Organização: seção do manuscrito → tema. A natureza de cada item vem entre
 
 - CON-0010 [interpretacao] Em apomíticas, os valores aditivos orientam a escolha de genitores sexuais e os valores genotípicos totais a escolha de híbridos apomíticos candidatos a cultivar (fixaçã… — GBF-063 (Ragalzi 2023), p. 5
 - CON-0128 [experimental] Caracteres de semente (proteína, óleo) refletem o genótipo da planta-mãe: a semente "F1" expressa o genitor feminino e a "F2" expressa a F1 — GBF-005 (Pulcinelli 1992), p. 43-46;60
+- CON-0148 [definicao] Apomixia: vivipária × agamospermia; embrionia adventícia × apomixia gametofítica (diplosporia ou aposporia); pseudogâmica × autônoma; obrigatória × facultativa; a facult… — GBF-007 (Poehlman 1995), p. 35–37
 - MET-0009 Blocos de cruzamento a campo em Panicum maximum (—) — GBF-014 (Valle 2009), p. 467
 - MET-0010 Determinação do modo reprodutivo por clarificação de ovários e microscopia de contraste de interferência (Young et al. 1979) (Microscopia) — GBF-014 (Valle 2009), p. 465–466
 - MET-0015 Fração acumulada de recombinação em gerações de autofecundação (—) — GBF-009 (Allard 1999), p. 8
@@ -274,6 +311,7 @@ Organização: seção do manuscrito → tema. A natureza de cada item vem entre
 - CON-0072 [definicao] Arraste de ligação (deletério ligado ao alvo) ≠ efeito de fundo genético (regiões do doador não ligadas) — GBF-048 (Swarup 2021), p. 843–844
 - CON-0095 [interpretacao] Seleção alternando ambientes contrastantes (N alto/baixo; ótimo/seca) nas gerações segregantes gera linhagens de adaptação ampla — GBF-013 (Trethowan 2007), p. 46–47
 - CON-0106 [revisao] Populações especializadas (AB-QTL, IL, BIL, CSSL, STAIRS) permitem mapear e transferir QTLs de parentes silvestres em fundo elite, reduzindo o arraste de ligação — GBF-044 (Pratap 2021), p. 3–7
+- CON-0154 [interpretacao] Seleção descentralizada (seleção no ambiente-alvo; Simmonds 1984) com delineamento mãe-e-bebê e melhoramento participativo; princípios para espécies negligenciadas: cont… — GBF-022 (Al-Khayri 2015), p. 25–62 (seção 2.2)
 - CAS-0039 *Soja, arroz, amaranto (dia curto)*: Soja floresce aos 23 dias e matura aos 77; arroz floresce aos 60; amaranto aos 35 — GBF-054 (Sharma 2022), 3
 - MET-0015 Fração acumulada de recombinação em gerações de autofecundação (—) — GBF-009 (Allard 1999), p. 8
 - MET-0033 Recuperação do genitor recorrente (—) — GBF-011 (Ramalho 2004), p. 240
@@ -283,6 +321,7 @@ Organização: seção do manuscrito → tema. A natureza de cada item vem entre
 - MET-0053 Tamanho de população para recuperar um homozigoto específico (F2 × DH) (—) — GBF-029 (van Ginkel 2018), p. 25–26
 - MET-0060 Decaimento da heterozigosidade sob autofecundação (—) — GBF-008 (Allard 1996); GBF-003 (Allard 1990), p. GBF-008 p. 6; GBF-003 p. 3
 - MET-0064 Recuperação do genoma recorrente no retrocruzamento (—) — GBF-056 (Vishwakarma 2022); GBF-044 (Pratap 2021), p. GBF-056 p. 315–316
+- MET-0087 Tamanho mínimo de F2 para representar todas as recombinações (n genes independentes) (—) — GBF-007 (Poehlman 1995), p. 51 (Tab. 3.2)
 
 ### 08 Hibridação, heterose e capacidade de combinação
 
@@ -316,6 +355,7 @@ Organização: seção do manuscrito → tema. A natureza de cada item vem entre
 - CON-0120 [interpretacao] Padronizar os dados não corrige heterogeneidade de variâncias residuais entre ambientes e elimina o efeito principal de ambiente — GBF-020 (Nardino 2013), p. 73;42
 - CON-0123 [hipotese] Testemunhas F1 (homeostáticas) tendem a subestimar a variância ambiental de plantas S1 endogâmicas, inflando σ²G e h² dentro de famílias — GBF-024 (Nardino 2015), p. 31-35
 - CON-0126 [interpretacao] Testar correlações entre genótipos usando o número de parcelas (n = 324) como n é pseudorreplicação; o n efetivo é o número de genótipos (27) — GBF-024 (Nardino 2015), p. 71;83
+- CON-0154 [interpretacao] Seleção descentralizada (seleção no ambiente-alvo; Simmonds 1984) com delineamento mãe-e-bebê e melhoramento participativo; princípios para espécies negligenciadas: cont… — GBF-022 (Al-Khayri 2015), p. 25–62 (seção 2.2)
 - CAS-0007 🌾 *Megathyrsus maximus*: M4 melhor (AIC/BIC); aditiva 63–69%; 182 híbridos de 47 famílias selecionados, Ne = 78 — GBF-063 (Ragalzi 2023), 3–8 / Tabs. 1–3; Figs. 1–4
 - CAS-0013 *Avena sativa (Quebec)*: 2 megambientes (r = 0,652); ymin médio de 3,2 anos; lmin de 8,4 × 9,6 usados; Nicolas e Akina com maior GYT — GBF-050 (Yan 2021), 7–17
 - CAS-0031 *Cana-de-açúcar (simulação)*: p-rep sem testemunhas ligeiramente superior; análise conjunta > individual — GBF-065 (dos Santos 2024), Tabela 1; Fig. 2
@@ -339,6 +379,7 @@ Organização: seção do manuscrito → tema. A natureza de cada item vem entre
 - MET-0074 Componentes entre/dentro de famílias com testemunhas intercalares (SAS; Excel) — GBF-024 (Nardino 2015), p. 31-32
 - MET-0078 Graus-dia acumulados (Arnold 1960) (Excel; SAS) — GBF-024 (Nardino 2015), p. 89
 - MET-0085 Critérios mínimos para validar efeito de gene(s) sobre produtividade (—) — GBF-062 (Khaipho-Burch 2023), p. 472-473
+- MET-0086 Estatística descritiva para caráter quantitativo (média, variância amostral, DP, CV) (Planilha) — GBF-007 (Poehlman 1995), p. 66
 
 ### 10 Parâmetros genéticos e ganhos de seleção
 
@@ -409,6 +450,7 @@ Organização: seção do manuscrito → tema. A natureza de cada item vem entre
 - CON-0111 [revisao] A herdabilidade não responde linearmente ao número de repetições; aumentar locais é mais eficaz — GBF-047 (Sinha 2021), p. 8
 - CON-0119 [interpretacao] Em ensaios multiambientes, efeitos de genótipos (e CGC/CEC) devem ser testados contra a interação com ambientes, não contra o resíduo médio — GBF-020 (Nardino 2013), p. 42
 - CON-0120 [interpretacao] Padronizar os dados não corrige heterogeneidade de variâncias residuais entre ambientes e elimina o efeito principal de ambiente — GBF-020 (Nardino 2013), p. 73;42
+- CON-0154 [interpretacao] Seleção descentralizada (seleção no ambiente-alvo; Simmonds 1984) com delineamento mãe-e-bebê e melhoramento participativo; princípios para espécies negligenciadas: cont… — GBF-022 (Al-Khayri 2015), p. 25–62 (seção 2.2)
 - CAS-0013 *Avena sativa (Quebec)*: 2 megambientes (r = 0,652); ymin médio de 3,2 anos; lmin de 8,4 × 9,6 usados; Nicolas e Akina com maior GYT — GBF-050 (Yan 2021), 7–17
 - CAS-0037 *Milho (leste da Zâmbia)*: σ²_G 19,9% × σ²_GE 3,5%; H² 0,89; G×F não repetível; capina e N explicam parte da interação — GBF-068 (Oberson 2026), Tabelas 4–5
 - CAS-0056 *Milho (15 × 8 linhagens S9, KSP Sementes)*: CGC: linhas 15 (+3325 kg/ha) e 4 do grupo I; 3′ e 4′ (+4220 kg/ha) do grupo II; h² rendimento 0,71–0,90; média 11.143 kg/ha — GBF-020 (Nardino 2013), Tab. 1–14; p.42-84
@@ -515,6 +557,7 @@ Organização: seção do manuscrito → tema. A natureza de cada item vem entre
 - CON-0010 [interpretacao] Em apomíticas, os valores aditivos orientam a escolha de genitores sexuais e os valores genotípicos totais a escolha de híbridos apomíticos candidatos a cultivar (fixaçã… — GBF-063 (Ragalzi 2023), p. 5
 - CON-0017 [interpretacao] Seleção sob superpastejo como teste precoce de tolerância ao pastejo (análogo à inoculação pesada em resistência) — GBF-059 (Bouton 2023), p. 102
 - CON-0132 [interpretacao] A NUE tradicional (ΔY/ΔNf) mede a responsividade ao fertilizante e não é propriedade intrínseca do genótipo; NupE e NCE não são separáveis porque a absorção é co-regulad… — GBF-052 (Ciampitti 2022), p. 1-2
+- CON-0148 [definicao] Apomixia: vivipária × agamospermia; embrionia adventícia × apomixia gametofítica (diplosporia ou aposporia); pseudogâmica × autônoma; obrigatória × facultativa; a facult… — GBF-007 (Poehlman 1995), p. 35–37
 - CAS-0007 🌾 *Megathyrsus maximus*: M4 melhor (AIC/BIC); aditiva 63–69%; 182 híbridos de 47 famílias selecionados, Ne = 78 — GBF-063 (Ragalzi 2023), 3–8 / Tabs. 1–3; Figs. 1–4
 - CAS-0052 🌾 *Aveia branca (UFRGS, RS)*: Modelo de 2 genes 3:9:4 (χ² = 5,08; P = 0,28); F3 χ²_Y = 3,13 (P = 0,08); expressão incompleta em homozigotos — GBF-021 (Valentini 2014), Tabelas 1–4
 - CAS-0067 🌾 *Aveia forrageira (Colômbia)*: Citado como exemplo no editorial; resultados não lidos na fonte primária — GBF-061 (Cortés 2023), p.7 (ref. 12)
@@ -526,6 +569,7 @@ Organização: seção do manuscrito → tema. A natureza de cada item vem entre
 
 ### 20 Cultivares, sementes e impacto do melhoramento
 
+- CON-0154 [interpretacao] Seleção descentralizada (seleção no ambiente-alvo; Simmonds 1984) com delineamento mãe-e-bebê e melhoramento participativo; princípios para espécies negligenciadas: cont… — GBF-022 (Al-Khayri 2015), p. 25–62 (seção 2.2)
 - CAS-0037 *Milho (leste da Zâmbia)*: σ²_G 19,9% × σ²_GE 3,5%; H² 0,89; G×F não repetível; capina e N explicam parte da interação — GBF-068 (Oberson 2026), Tabelas 4–5
 - CAS-0058 *Milho (25 híbridos pré-comerciais + 3 testemunhas)*: σ²g 0,376; σ²ge 0,167; h²mg 0,854; Ac 0,924; rgloc 0,692; KSP25 melhor pré-comercial (u+g 8,59 vs média 7,81) — GBF-024 (Nardino 2015), Tab. 3.3–3.5; p.51-56
 - CAS-0067 🌾 *Aveia forrageira (Colômbia)*: Citado como exemplo no editorial; resultados não lidos na fonte primária — GBF-061 (Cortés 2023), p.7 (ref. 12)
@@ -646,6 +690,7 @@ Organização: seção do manuscrito → tema. A natureza de cada item vem entre
 - ⚖ CON-0028 [interpretacao] Os dados de Mendel seriam "bons demais"? Fisher (1936) e Weeden (2016) sim; Ellis et al. (2019) e Sussmilch et al. (2022) não (χ² médio de 0,90 após correção) — GBF-055 (Sussmilch 2022); GBF-067 (Ramalho 2025), p. 7–8; 2
 - CON-0092 [experimental] Trigos semianões renderam igual ou mais que os altos em 0 N e responderam melhor em N alto (1950–1985) — GBF-013 (Trethowan 2007), p. 45
 - CON-0112 [interpretacao] A receita de ideótipo de uma espécie não se transfere a outra sem análise dos componentes de produção e da arquitetura reprodutiva (vagens em todos os nós na soja) — GBF-036 (Liu 2020), p. 689–691
+- ⚖ CON-0147 [interpretacao] Centros de Vavilov não coincidem com origens: centros de diversidade ≠ centros de origem; Harlan propõe origens difusas e centros × não-centros — GBF-004 (Harlan 1992); GBF-002 (Harlan 1976), p. 43; 49–53; 4–5
 - CAS-0040 *Trigo (México)*: Semianões ≥ altos em 0 N; maior resposta em N alto — GBF-013 (Trethowan 2007), Fig. 2.1
 
 ### 02 Genética clássica e molecular
@@ -673,6 +718,8 @@ Organização: seção do manuscrito → tema. A natureza de cada item vem entre
 - ⚖ CON-0103 [revisao] "Custo da domesticação": gargalos aumentaram a carga de alelos deletérios; evidências majoritariamente de predição in silico (SIFT, GERP), não de efeitos fenotípicos med… — GBF-038 (Turner-Hissong 2020), p. 97
 - CON-0104 [interpretacao] Teoria evolutiva pede populações grandes; a equação do melhorista pede alta intensidade de seleção (menor Ne) — conflito central do melhoramento — GBF-038 (Turner-Hissong 2020), p. 97
 - CON-0136 [interpretacao] Em culturas elite intensamente selecionadas, variantes de grande efeito favorável em quase todos os ambientes provavelmente já foram fixadas; o argumento é mais fraco pa… — GBF-062 (Khaipho-Burch 2023), p. 471
+- CON-0145 [interpretacao] Brachiaria deflexa (Guinea millet), silvestre e colhida na África tropical, tem raça domesticada no Futa Djalon (Guiné): não deiscente e com sementes muito maiores — GBF-002 (Harlan 1976), p. 10
+- ⚖ CON-0147 [interpretacao] Centros de Vavilov não coincidem com origens: centros de diversidade ≠ centros de origem; Harlan propõe origens difusas e centros × não-centros — GBF-004 (Harlan 1992); GBF-002 (Harlan 1976), p. 43; 49–53; 4–5
 - CAS-0019 *Phaseolus lunatus; Hordeum vulgare*: w(SS):w(Ss):w(ss)=0,53:1:0,35 (pop. 75); t 2–5% — GBF-001 (Allard 1964), Tabs. I–III, p. 291–292
 - CAS-0042 *Cevada × Rhynchosporium secalis (Davis, EUA)*: Resistência à raça 16 chega a 89%; raça 72 permanece rara; F45: 36% das famílias com resistência tripla (nenhum pai); 1,5% de 18.000 acessos USDA res… — GBF-003 (Allard 1990), Fig. 1; Tabelas 3–4; p. 6
 
@@ -697,10 +744,12 @@ Organização: seção do manuscrito → tema. A natureza de cada item vem entre
 - CON-0099 [experimental] Nem todo alelo de resistência é útil: alguns são neutros ou reduzem produtividade e adaptabilidade; o valor de um alelo é melhor medido pela variação de frequência ao lo… — GBF-003 (Allard 1990), p. 3–5
 - CON-0100 [interpretacao] Populações em evolução (Composite Crosses) são fontes de resistência mais úteis que a triagem de "imunidade" em grandes coleções estáticas — GBF-003 (Allard 1990), p. 6
 - CON-0123 [hipotese] Testemunhas F1 (homeostáticas) tendem a subestimar a variância ambiental de plantas S1 endogâmicas, inflando σ²G e h² dentro de famílias — GBF-024 (Nardino 2015), p. 31-35
+- ⚖ CON-0147 [interpretacao] Centros de Vavilov não coincidem com origens: centros de diversidade ≠ centros de origem; Harlan propõe origens difusas e centros × não-centros — GBF-004 (Harlan 1992); GBF-002 (Harlan 1976), p. 43; 49–53; 4–5
 - CAS-0028 *Cebola; tomate*: Letal recessivo (cebola); sensibilidade à mancha bacteriana (tomate) — GBF-048 (Swarup 2021), 843–844
 - CAS-0042 *Cevada × Rhynchosporium secalis (Davis, EUA)*: Resistência à raça 16 chega a 89%; raça 72 permanece rara; F45: 36% das famílias com resistência tripla (nenhum pai); 1,5% de 18.000 acessos USDA res… — GBF-003 (Allard 1990), Fig. 1; Tabelas 3–4; p. 6
 - CAS-0046 *Lentilha (ICARDA)*: Linhas pré-melhoradas com >40% de vantagem sobre a melhor testemunha e ciclo de 80–100 dias — GBF-044 (Pratap 2021), 11
 - CAS-0057 *Milho (107 famílias S1 de crioulos do RS)*: Variância genética dentro > entre em todos os caracteres; h² entre 0,27 (NF)–0,98 (DFM); h² dentro 0,74–1,00 — GBF-024 (Nardino 2015), Tab. 2.2; p.34
+- CAS-0070 *Quinoa e amaranto (Peru)*: Ganho de 8,75% (24 compostos de quinoa) e 8,17% (14 de amaranto) em 2 anos; 11,3% e 10,4% em landraces Negras e Chullpi em 3 ciclos; base = média do… — GBF-022 (Al-Khayri 2015), cap. 2, seção 2.3.3
 
 ### 06 Sistemas reprodutivos, poliploidia e apomixia
 
@@ -715,6 +764,7 @@ Organização: seção do manuscrito → tema. A natureza de cada item vem entre
 - CON-0059 [experimental] Carga deletéria em propagação clonal: domesticação e propagação clonal aumentaram alelos deletérios em 26% em mandioca, mantidos em heterozigose — GBF-049 (Varshney 2021), p. 643
 - CON-0096 [interpretacao] O sistema genético das autógamas combina ~1% de cruzamento (fonte de novidade) com autofecundação (proteção de combinações multilocos favoráveis) — GBF-008 (Allard 1996), p. 1–2; 6
 - CON-0129 [experimental] Teor de proteína em soja: controle materno, sem efeito citoplasmático detectável e predominantemente aditivo (d significativo; h e desvios não significativos) — GBF-005 (Pulcinelli 1992), p. 58-59;67-69
+- ⚖ CON-0149 [interpretacao] Stoskopf et al. definem aposporia como célula dos tegumentos que forma embrião sem saco embrionário, o que descreve embrionia adventícia; na aposporia, célula do nucelo… — GBF-006 (Stoskopf 1993); GBF-007 (Poehlman 1995), p. 44; 35
 - CAS-0019 *Phaseolus lunatus; Hordeum vulgare*: w(SS):w(Ss):w(ss)=0,53:1:0,35 (pop. 75); t 2–5% — GBF-001 (Allard 1964), Tabs. I–III, p. 291–292
 - CAS-0061 *Soja (PI408043 × PI374221; outro cruzamento com PI424473 e PI230977)*: F1 recíprocos seguem a mãe (36,2 vs 30,1%); contrastes citoplasmáticos médios −0,30 e +0,10 ponto — GBF-005 (Pulcinelli 1992), Tab. 4–6; p.54-61
 
@@ -732,6 +782,7 @@ Organização: seção do manuscrito → tema. A natureza de cada item vem entre
 - CAS-0032 *Cevada (simulação)*: Média dos pais prediz a cauda; σ_L contribui pouco; multicaracteres muda o melhor cruzamento — GBF-051 (Bernardo 2022), 1110–1112
 - CAS-0046 *Lentilha (ICARDA)*: Linhas pré-melhoradas com >40% de vantagem sobre a melhor testemunha e ciclo de 80–100 dias — GBF-044 (Pratap 2021), 11
 - CAS-0054 🌾 *Echinochloa esculenta (Almora, Índia)*: Segregantes sem aristas, 120–148 cm, panícula 27,5–35 cm (sem estatística) — GBF-043 (Joshi 2021), 26; Fig. 3.1
+- CAS-0070 *Quinoa e amaranto (Peru)*: Ganho de 8,75% (24 compostos de quinoa) e 8,17% (14 de amaranto) em 2 anos; 11,3% e 10,4% em landraces Negras e Chullpi em 3 ciclos; base = média do… — GBF-022 (Al-Khayri 2015), cap. 2, seção 2.3.3
 
 ### 08 Hibridação, heterose e capacidade de combinação
 
@@ -898,6 +949,7 @@ Organização: seção do manuscrito → tema. A natureza de cada item vem entre
 - CON-0059 [experimental] Carga deletéria em propagação clonal: domesticação e propagação clonal aumentaram alelos deletérios em 26% em mandioca, mantidos em heterozigose — GBF-049 (Varshney 2021), p. 643
 - CON-0091 [revisao] Speed breeding para plantas de dia curto exige fotoperíodo curto (10 h) após fase vegetativa em dia longo, e luz azul; não há protocolo para perenes ou forrageiras na re… — GBF-054 (Sharma 2022), p. 3; 6–7; 11
 - CON-0136 [interpretacao] Em culturas elite intensamente selecionadas, variantes de grande efeito favorável em quase todos os ambientes provavelmente já foram fixadas; o argumento é mais fraco pa… — GBF-062 (Khaipho-Burch 2023), p. 471
+- CON-0145 [interpretacao] Brachiaria deflexa (Guinea millet), silvestre e colhida na África tropical, tem raça domesticada no Futa Djalon (Guiné): não deiscente e com sementes muito maiores — GBF-002 (Harlan 1976), p. 10
 - CAS-0001 🌾 *Urochloa brizantha*: Produtividade: Xaraés 795, Piatã 715, Marandu 670 kg PV/ha/ano; vantagem de Xaraés pela lotação — GBF-014 (Valle 2009), 466 / Tab. 2
 - CAS-0003 🌾 *Brachiaria (CIAT)*: Sobrevivência de ninfas de 55,6% para 7% do 2º ao 6º ciclo — GBF-014 (Valle 2009), 466
 - CAS-0005 🌾 *Digitaria (capim-colchão); Festuca arundinacea*: Diferença visual após 2 ciclos (Fig. 2) — GBF-059 (Bouton 2023), 103
@@ -921,11 +973,13 @@ Organização: seção do manuscrito → tema. A natureza de cada item vem entre
 - CAS-0015 *Zea mays*: Mesma produção (9,53 t/ha); diferenças significativas em vigor, florescimento (705 vs 718 GDD), altura e stay-green — GBF-011 (Ramalho 2004), Tab. 1, p. 236
 - CAS-0020 🌾 *Sorghum bicolor (forrageiro)*: Misturas renderam quase 50% mais que o melhor híbrido; ~500 mil acres (Kramer & Loden 1963) — GBF-001 (Allard 1964), 321
 - CAS-0065 *Milho (Corteva; fonte secundária)*: 22 genes (≈1%) passaram do 1º ensaio; zmm28 ≈ +2% — GBF-062 (Khaipho-Burch 2023), p.470
+- CAS-0070 *Quinoa e amaranto (Peru)*: Ganho de 8,75% (24 compostos de quinoa) e 8,17% (14 de amaranto) em 2 anos; 11,3% e 10,4% em landraces Negras e Chullpi em 3 ciclos; base = média do… — GBF-022 (Al-Khayri 2015), cap. 2, seção 2.3.3
 
 ### 21 Espécies perenes, florestais e nativas (tema proposto)
 
 - CON-0014 [interpretacao] Quanto mais complexo o ideótipo, menor o ganho por caráter (Simmonds 1979); ideótipo orientado ao mercado — GBF-010 (Clement 2001), p. 8 (PDF)
 - CON-0039 [interpretacao] Em alógamas, cada indivíduo é um "híbrido simples"; a clonagem fixa a heterose e explora toda a variância genética. Composições clonais servem de seguro contra G × ano — GBF-045 (Ramalho 2021), p. 7–8
+- CON-0145 [interpretacao] Brachiaria deflexa (Guinea millet), silvestre e colhida na África tropical, tem raça domesticada no Futa Djalon (Guiné): não deiscente e com sementes muito maiores — GBF-002 (Harlan 1976), p. 10
 
 ### 22 Estratégia e gestão de programas (tema proposto)
 
@@ -949,3 +1003,5 @@ Organização: seção do manuscrito → tema. A natureza de cada item vem entre
 - CON-0116 CVe alto não indica controle poligênico, e herdabilidade não indica número de genes — interpretações frequentes em artigos de parâmetros genéticos — GBF-018 (Silva 2012), p. 496–497 (temas 10;09)
 - CON-0118 Percentuais de soma de quadrados não medem a importância relativa de CGC e CEC: crescem com os gl (98 para CEC × 21 para CGC); comparar QM, componentes de variância ou a razão de Baker — GBF-020 (Nardino 2013), p. 42 (temas 08;04)
 - CON-0134 GBF-017 conclui interação "simples" (r de 0,72 a 0,99 entre doses de N), mas a análise conjunta mostra variância de híbridos não significativa e interação altamente significativa, o que implica correlação genética baixa… — GBF-017 (DoVale 2012), p. 389 (temas 12;18)
+- CON-0147 Centros de Vavilov não coincidem com origens: centros de diversidade ≠ centros de origem; Harlan propõe origens difusas e centros × não-centros — GBF-004 (Harlan 1992); GBF-002 (Harlan 1976), p. 43; 49–53; 4–5 (temas 03;05;01)
+- CON-0149 Stoskopf et al. definem aposporia como célula dos tegumentos que forma embrião sem saco embrionário, o que descreve embrionia adventícia; na aposporia, célula do nucelo forma saco embrionário não reduzido. O texto també… — GBF-006 (Stoskopf 1993); GBF-007 (Poehlman 1995), p. 44; 35 (temas 06)

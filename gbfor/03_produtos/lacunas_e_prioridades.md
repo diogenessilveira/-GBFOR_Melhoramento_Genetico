@@ -4,7 +4,7 @@ Consolidação das Etapas 03–04 (2026-12-07). Os números vêm de [`cobertura_
 
 ## 1. Estado da base
 
-- Acervo: 69 documentos na matriz. 64 foram lidos integralmente (L01–L09). Cinco livros (GBF-002, 004, 006, 007 e 022) estão apenas identificados, porque têm mais de 10 MB e ficaram adiados por decisão do usuário.
+- Acervo: 69 documentos na matriz. 64 foram lidos integralmente (L01–L09). Cinco livros (GBF-002, 004, 006, 007 e 022) foram lidos só parcialmente (pp. 1–56 a 1–69), porque têm mais de 10 MB e o conector devolve apenas o início do texto (ver `RELATORIO_LOTE_L08_PARCIAL.md`).
 - Bancos: 143 conceitos e evidências (CON), 85 métodos e equações (MET), 207 recursos visuais (VIS), 67 casos (CAS) e 90 referências complementares, já sem duplicatas.
 - Recorte forrageiras: 10 obras, 23 CON, 5 MET, 15 VIS e 11 CAS (ver [`recorte_forrageiras.md`](recorte_forrageiras.md)).
 
@@ -65,5 +65,5 @@ Estes itens não são duplicatas: são versões do mesmo método em fontes difer
 ## 5. Pendências que não dependem de novas leituras
 
 1. Conferir os DOIs e licenças marcados como "a confirmar" nos relatórios L03–L09. São 104 recursos visuais RA, cuja licença não importa para uso como referência autoral, e os RP com licença ainda não impressa no PDF.
-2. Leitura dos livros do L08, quando o usuário liberar o acesso.
+2. Leitura do restante dos livros do L08, quando o usuário liberar o acesso. Os capítulos prioritários são Poehlman cap. 20 (forrageiras), Stoskopf cap. 20 (apomixia) e Harlan 1992 cap. 5 (pools gênicos).
 3. Decidir se os temas propostos 21 e 22 viram núcleos oficiais.
