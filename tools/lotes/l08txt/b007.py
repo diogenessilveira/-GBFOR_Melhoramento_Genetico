@@ -1,0 +1,26 @@
+import sys; sys.path.insert(0,'/home/user/l08t'); from app import app
+S='GBF-007'; N='Leitura integral (.txt do usuário, L08-txt)'
+app('CON',[
+['CON-0189','conceito','Peculiaridades do melhoramento de forrageiras: domesticação recente, alogamia e autoincompatibilidade, flores pequenas, apomixia, baixa produção de sementes, plântulas fracas, avaliação em plantas espaçadas ≠ relvado, consorciação, interação com pastejo, perenidade, poliploidia, produção de semente em outra região','interpretacao','Forrageiras',S,'387–388','19;07;09','G;PG;palestra','contextualizacao',N],
+['CON-0190','conceito','Em culturas clonais ou apomíticas usa-se h² no sentido amplo para prever o avanço genético, porque a propagação assexuada transmite toda a variância genética (aditiva, dominância e epistasia)','interpretacao','Bermuda, cana, apomíticas',S,'75–76','10;04;06;19','G;PG','metodo',N],
+['CON-0191','conceito','Cultivar sintética (strain building, Jenkin, Aberystwyth, 1931) é o método mais usado em forrageiras; cultivar composta (mistura mantida por polinização aberta, não reconstituível) não é sintética','interpretacao','Forrageiras alógamas',S,'402–405','07;19;20','G;PG','metodo',N],
+['CON-0192','conceito','Avaliação de clones por progênie S1 tem substituído o policruzamento por ser mais rápida e barata, mas não mede capacidade de combinação','interpretacao','Forrageiras alógamas',S,'403 (Fig. 20.14)','07;08;19','PG','metodo',N],
+['CON-0193','conceito','Quatro formas de explorar heterose em forrageiras: propagação vegetativa de F1 (Coastal), F1 com CMS sem restauração (sudão, milheto), F1 de clones autoincompatíveis e intercompatíveis (bahiagrass) e híbridos casuais (Gahi 1)','interpretacao','Forrageiras',S,'405–406','08;19','G;PG','discussao',N],
+['CON-0194','evidencia','Produção de forragem e de semente são frequentemente antagônicas; seleção para autodesarme em alfafa levou à endogamia e reduziu a produção de sementes em gerações avançadas','interpretacao','Medicago sativa; forrageiras',S,'407–408','19;11;20','G;PG','discussao',N],
+['CON-0195','evidencia','Endófito da festuca alta aumenta persistência sob estresse, mas a ergovalina causa toxicose em ruminantes; baixa cumarina transferida de Melilotus dentata para M. alba por cultura de embriões','experimental','Festuca arundinacea; Melilotus',S,'410; 413','19;18;17','G;PG','discussao',N],
+['CON-0196','evidencia','Tabela 20.1 classifica como largamente apomíticas Paspalum notatum (x=10), Poa pratensis, Cenchrus ciliaris, P. dilatatum, Panicum maximum (x=8; 2n=16,32,40,48), Pennisetum clandestinum e Eragrostis curvula','interpretacao','Gramíneas forrageiras',S,'389 (Tab. 20.1)','06;19','G;PG','contextualizacao','Dados de 1995; conferir x e citótipos com literatura recente'],
+])
+app('MET',[
+['MET-0090','Avanço genético esperado (Gs)','G_s = i\\,\\sqrt{V_P}\\,h^2','Seleção por truncamento; distribuição normal; h² restrita para sexuadas, ampla para clonais/apomíticas','Ganho por ciclo cresce com intensidade de seleção, variabilidade fenotípica e herdabilidade','—',S,'76','10;04;19','CON-0190','Erro na legenda da Fig. 4.5 (94,45% em vez de 95,45%), p. 68'],
+])
+app('VIS',[
+['VIS-0235',S,'Tabela','20.1','389','Modo de reprodução, número básico, 2n e hábito de ~45 forrageiras (autógamas, alógamas, apomíticas, dioicas)','sistemas reprodutivos; poliploidia; apomixia','06;19','G;PG;palestra','adaptar','© 1995 Iowa State University Press','Atualizar nomes (Megathyrsus, Cenchrus) e citótipos','—'],
+['VIS-0236',S,'Figura','10.9; 20.14','194; 404','Fluxogramas de cultivar sintética por progênie de policruzamento e por desempenho S1','cultivar sintética; policruzamento; S1','07;08;19','G;PG','referencia_para_autoral','© 1995 Iowa State University Press','Redesenhar','Figuras não vistas; legendas'],
+['VIS-0237',S,'Figura','20.4–20.9','393–397','Mecanismos de polinização de trevo-vermelho, cornichão (pistão) e alfafa (desarme explosivo)','biologia floral de leguminosas forrageiras','06;19','G','referencia_para_autoral','© 1995 Iowa State University Press','Fotos/desenhos autorais','Figuras não vistas; legendas'],
+['VIS-0238',S,'Figura','20.15','409','Linhagens de alfafa resistentes e suscetíveis à murcha bacteriana e ao nematoide-do-caule (Nevada)','resistência a doenças; persistência','18;19','G;palestra','referencia_para_autoral','© 1995 Iowa State University Press','—','Figura não vista; legenda'],
+])
+app('CAS',[
+['CAS-0082','Melilotus alba × M. dentata','Reduzir cumarina (doença hemorrágica em animais)','Hibridação interespecífica com cultura de embriões e enxertia','Dois genes de baixa cumarina transferidos; cultivares melhorados',S,'413','19;08;17','S','G;PG','discussao'],
+['CAS-0083','Lolium multiflorum × L. perenne; Lolium × Festuca pratensis','Combinar caracteres de espécies diploides','Alotetraploidia induzida (2n=4x=28) em Aberystwyth','Cultivares alotetraploides propagados por semente',S,'406','06;08;19','S','G;PG','discussao'],
+['CAS-0084','Cynodon dactylon Coastal; Pennisetum Gahi 1','Explorar heterose em forrageiras','Propagação vegetativa de F1; híbrido casual de linhagens misturadas','Coastal plantado por mudas em grandes áreas; Gahi 1 não pode ser rotulado "híbrido" (lei exige ≥95%)',S,'398; 405–406','08;19;20','S','G','discussao'],
+])

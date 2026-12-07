@@ -4,17 +4,17 @@ Consolidação das Etapas 03–04 (2026-12-07). Os números vêm de [`cobertura_
 
 ## 1. Estado da base
 
-- Acervo: 69 documentos na matriz. 64 foram lidos integralmente (L01–L09). Cinco livros (GBF-002, 004, 006, 007 e 022) foram lidos só parcialmente (pp. 1–56 a 1–69), porque têm mais de 10 MB e o conector devolve apenas o início do texto (ver `RELATORIO_LOTE_L08_PARCIAL.md`).
-- Bancos: 143 conceitos e evidências (CON), 85 métodos e equações (MET), 207 recursos visuais (VIS), 67 casos (CAS) e 90 referências complementares, já sem duplicatas.
-- Recorte forrageiras: 10 obras, 23 CON, 5 MET, 15 VIS e 11 CAS (ver [`recorte_forrageiras.md`](recorte_forrageiras.md)).
+- Acervo: 69 documentos na matriz, **todos lidos integralmente** (L01–L09 e L08-txt). Os cinco livros grandes (GBF-002, 004, 006, 007 e 022) foram concluídos em 07/12/2026 a partir dos textos .txt completos enviados pelo usuário (ver `RELATORIO_LOTE_L08_TXT.md`). Em GBF-022 os caps. 3–21 foram lidos por resumo, conclusão e busca dirigida, e no Harlan 1992 a lista de referências não veio no .txt.
+- Bancos: 201 conceitos e evidências (CON), 90 métodos e equações (MET), 241 recursos visuais (VIS), 84 casos (CAS) e 90 referências complementares, já sem duplicatas.
+- Recorte forrageiras: 15 obras, 53 CON, 7 MET, 30 VIS e 25 CAS (ver [`recorte_forrageiras.md`](recorte_forrageiras.md)).
 
 ## 2. Lacunas por tema, em ordem de prioridade para o GBFOR
 
 | Prioridade | Tema | Evidência da lacuna (cobertura atual) | Consequência prática |
 |---|---|---|---|
-| 1 | **06 Sistemas reprodutivos, poliploidia e apomixia** | 13 obras tocam o tema, mas só 1 o tem como principal. Há 2 casos e nenhum caso forrageiro. Não há fonte primária sobre a base genética da apomixia (ASGR, BBML) nem sobre a herança polissômica. | Uma aula ou artigo sobre *Urochloa* e *Megathyrsus* depende hoje de Valle et al. 2009 (GBF-014) e de afirmações de revisão (CON-0003, CON-0004). |
+| 1 | **06 Sistemas reprodutivos, poliploidia e apomixia** | 17 obras tocam o tema, nenhuma como principal. Os livros do L08-txt trouxeram 5 casos forrageiros (capim-buffel, *Poa*, *Lolium* alotetraploide, *Sorghum halepense*, *B. deflexa*) e a Tabela 20.1 de Poehlman, mas o modelo genético da apomixia que eles ensinam (dois genes, 1966) está superado. Continua sem fonte primária sobre ASGR/BBML e herança polissômica. | Uma aula sobre *Urochloa* e *Megathyrsus* já tem a parte clássica (capim-buffel, Hanna et al. 1973), mas a genética moderna ainda depende de referências não lidas (seção 3.2). |
 | 2 | **15 GWAS e seleção genômica, aplicada a forrageiras** | São 28 obras e 19 CON, mas nenhum caso forrageiro. A discussão em forrageiras se apoia em CON-0007 (posição de Bouton 2023, GBF-059) e GBF-028. | Falta evidência experimental de acurácia em poliploides apomíticos e em leguminosas autotetraploides. |
-| 3 | **19b Leguminosas forrageiras** | Só dois casos envolvem leguminosas: CAS-0004 (*Stylosanthes*) e CAS-0008 (trevos, junto com limpograss). Não há método específico. | Alfafa, *Arachis pintoi*, *Stylosanthes* e *Leucaena* estão sub-representados. |
+| 3 | **19b Leguminosas forrageiras** | Alfafa e trevo-de-cheiro ganharam casos e método com Stoskopf e Poehlman (sintética, policruzamento, seleção recorrente: CAS-0078, CAS-0080, CAS-0082; MET-0088). Leguminosas tropicais seguem com um caso só (CAS-0004, *Stylosanthes*). | *Arachis pintoi*, *Stylosanthes* e *Leucaena* continuam sub-representados; a base de leguminosas é temperada e de 1993–1995. |
 | 4 | **13 Modelos mistos para perenes com cortes repetidos** | São 16 obras e 16 MET, mas só 1 caso forrageiro (GBF-063, plantas individuais). Não há modelo de medidas repetidas, repetibilidade ou permanência entre cortes. | Esse é o delineamento típico da avaliação de forrageiras perenes, e a base não oferece o modelo pronto. |
 | 5 | **16 Fenotipagem, fenômica e IA** | São 3 CON, 2 MET e 2 casos, nenhum em forrageiras. | Falta base para estimativa de biomassa por sensores, que é o gargalo do melhoramento de forrageiras. |
 | 6 | **19d Avaliação animal e pastejo** | Há um caso (CAS-0001) e um conceito central (CON-0002, mérito indireto da cultivar). | A ligação entre ganho genético na planta e produto animal está pouco documentada. |
@@ -65,5 +65,7 @@ Estes itens não são duplicatas: são versões do mesmo método em fontes difer
 ## 5. Pendências que não dependem de novas leituras
 
 1. Conferir os DOIs e licenças marcados como "a confirmar" nos relatórios L03–L09. São 104 recursos visuais RA, cuja licença não importa para uso como referência autoral, e os RP com licença ainda não impressa no PDF.
-2. Leitura do restante dos livros do L08, quando o usuário liberar o acesso. Os capítulos prioritários são Poehlman cap. 20 (forrageiras), Stoskopf cap. 20 (apomixia) e Harlan 1992 cap. 5 (pools gênicos).
-3. Decidir se os temas propostos 21 e 22 viram núcleos oficiais.
+2. ~~Leitura do restante dos livros do L08~~: concluída em 07/12/2026 (L08-txt).
+3. Resolver em aula ou artigo as divergências registradas no L08-txt: Syn 2 em autotetraploides (CON-0197: Acquaah × Tysdal/Stoskopf) e status de *Brachiaria deflexa* (CON-0172: introdução × Portères).
+4. Conferir na literatura recente os números básicos e citótipos da Tabela 20.1 de Poehlman (CON-0196) antes de reproduzi-la.
+5. Decidir se os temas propostos 21 e 22 viram núcleos oficiais.

@@ -1,23 +1,23 @@
 ﻿Tema;Nome;Obras;Obras_tema_principal;Obras_lidas;CON;MET;VIS;CAS;CAS_forrageiras;Refs_complementares
-01;História e fundamentos do melhoramento vegetal;26;10;26;14;0;20;5;0;5
-02;Genética clássica e molecular;7;2;7;7;6;12;3;1;2
-03;Genética de populações, evolução e domesticação;13;6;13;28;8;25;7;0;10
-04;Genética quantitativa e biometria;11;4;11;15;12;14;3;0;12
-05;Recursos genéticos e bancos de germoplasma;21;6;21;19;5;31;17;2;6
-06;Sistemas reprodutivos, poliploidia e apomixia;14;0;14;16;6;12;3;1;15
-07;Métodos clássicos de melhoramento;28;4;28;17;9;29;15;3;10
-08;Hibridação, heterose e capacidade de combinação;15;3;15;16;8;17;9;1;10
-09;Experimentação e avaliação de genótipos;18;4;18;24;19;26;9;2;8
-10;Parâmetros genéticos e ganhos de seleção;18;5;18;28;27;36;14;4;11
-11;Seleção multicaracteres, índices e ideótipos;7;1;7;13;5;13;7;0;5
+01;História e fundamentos do melhoramento vegetal;26;9;26;15;0;20;5;0;5
+02;Genética clássica e molecular;6;2;6;7;6;12;3;1;2
+03;Genética de populações, evolução e domesticação;13;6;13;43;8;35;11;3;10
+04;Genética quantitativa e biometria;12;4;12;17;14;15;3;0;12
+05;Recursos genéticos e bancos de germoplasma;21;6;21;30;5;39;17;2;6
+06;Sistemas reprodutivos, poliploidia e apomixia;17;0;17;29;6;19;7;5;15
+07;Métodos clássicos de melhoramento;28;5;28;28;10;34;20;7;10
+08;Hibridação, heterose e capacidade de combinação;16;3;16;26;9;23;13;5;10
+09;Experimentação e avaliação de genótipos;18;4;18;25;19;26;9;2;8
+10;Parâmetros genéticos e ganhos de seleção;20;5;20;33;29;38;16;5;11
+11;Seleção multicaracteres, índices e ideótipos;7;1;7;14;5;13;7;0;5
 12;Interação G×A, adaptabilidade e estabilidade;15;2;15;22;16;31;7;1;8
 13;Modelos mistos, REML e BLUP;16;2;16;11;16;19;5;1;9
-14;Marcadores moleculares e mapeamento genético;17;3;17;13;3;20;10;1;11
-15;GWAS, seleção e predição genômica;27;5;27;19;8;19;5;0;19
+14;Marcadores moleculares e mapeamento genético;18;3;18;15;3;21;10;1;11
+15;GWAS, seleção e predição genômica;27;5;27;20;8;19;5;0;19
 16;Fenotipagem, fenômica e IA;10;1;10;3;2;9;2;0;5
-17;Biotecnologia e edição gênica;13;1;13;7;1;17;3;0;3
-18;Estresses bióticos e abióticos;12;2;12;18;4;21;14;1;8
-19;Melhoramento de plantas forrageiras;11;4;11;24;5;17;13;13;21
-20;Cultivares, sementes e impacto do melhoramento;18;3;18;22;7;32;18;5;10
+17;Biotecnologia e edição gênica;14;1;14;10;1;18;4;1;3
+18;Estresses bióticos e abióticos;12;2;12;22;4;23;14;1;8
+19;Melhoramento de plantas forrageiras;13;4;13;48;7;28;25;25;21
+20;Cultivares, sementes e impacto do melhoramento;20;3;20;27;7;33;22;9;10
 21;Espécies perenes, florestais e nativas (tema proposto);3;1;3;8;3;4;3;1;1
 22;Estratégia e gestão de programas (tema proposto);5;0;5;5;4;6;2;0;3

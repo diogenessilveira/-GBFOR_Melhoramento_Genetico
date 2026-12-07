@@ -8,33 +8,33 @@ Cada tema reúne as obras (★ = tema principal; ✓ = lida integralmente; ◐ =
 
 | Tema | Obras (★ principal) | CON | MET | VIS | CAS | CAS forrageiras |
 |---|---|---|---|---|---|---|
-| [01 História e fundamentos do melhoramento vegetal](#t01) | 26 (10) | 14 | 0 | 20 | 5 | 0 |
-| [02 Genética clássica e molecular](#t02) | 7 (2) | 7 | 6 | 12 | 3 | 1 |
-| [03 Genética de populações, evolução e domesticação](#t03) | 13 (6) | 28 | 8 | 25 | 7 | 0 |
-| [04 Genética quantitativa e biometria](#t04) | 11 (4) | 15 | 12 | 14 | 3 | 0 |
-| [05 Recursos genéticos e bancos de germoplasma](#t05) | 21 (6) | 19 | 5 | 31 | 17 | 2 |
-| [06 Sistemas reprodutivos, poliploidia e apomixia](#t06) | 14 (0) | 16 | 6 | 12 | 3 | 1 |
-| [07 Métodos clássicos de melhoramento](#t07) | 28 (4) | 17 | 9 | 29 | 15 | 3 |
-| [08 Hibridação, heterose e capacidade de combinação](#t08) | 15 (3) | 16 | 8 | 17 | 9 | 1 |
-| [09 Experimentação e avaliação de genótipos](#t09) | 18 (4) | 24 | 19 | 26 | 9 | 2 |
-| [10 Parâmetros genéticos e ganhos de seleção](#t10) | 18 (5) | 28 | 27 | 36 | 14 | 4 |
-| [11 Seleção multicaracteres, índices e ideótipos](#t11) | 7 (1) | 13 | 5 | 13 | 7 | 0 |
+| [01 História e fundamentos do melhoramento vegetal](#t01) | 26 (9) | 15 | 0 | 20 | 5 | 0 |
+| [02 Genética clássica e molecular](#t02) | 6 (2) | 7 | 6 | 12 | 3 | 1 |
+| [03 Genética de populações, evolução e domesticação](#t03) | 13 (6) | 43 | 8 | 35 | 11 | 3 |
+| [04 Genética quantitativa e biometria](#t04) | 12 (4) | 17 | 14 | 15 | 3 | 0 |
+| [05 Recursos genéticos e bancos de germoplasma](#t05) | 21 (6) | 30 | 5 | 39 | 17 | 2 |
+| [06 Sistemas reprodutivos, poliploidia e apomixia](#t06) | 17 (0) | 29 | 6 | 19 | 7 | 5 |
+| [07 Métodos clássicos de melhoramento](#t07) | 28 (5) | 28 | 10 | 34 | 20 | 7 |
+| [08 Hibridação, heterose e capacidade de combinação](#t08) | 16 (3) | 26 | 9 | 23 | 13 | 5 |
+| [09 Experimentação e avaliação de genótipos](#t09) | 18 (4) | 25 | 19 | 26 | 9 | 2 |
+| [10 Parâmetros genéticos e ganhos de seleção](#t10) | 20 (5) | 33 | 29 | 38 | 16 | 5 |
+| [11 Seleção multicaracteres, índices e ideótipos](#t11) | 7 (1) | 14 | 5 | 13 | 7 | 0 |
 | [12 Interação G×A, adaptabilidade e estabilidade](#t12) | 15 (2) | 22 | 16 | 31 | 7 | 1 |
 | [13 Modelos mistos, REML e BLUP](#t13) | 16 (2) | 11 | 16 | 19 | 5 | 1 |
-| [14 Marcadores moleculares e mapeamento genético](#t14) | 17 (3) | 13 | 3 | 20 | 10 | 1 |
-| [15 GWAS, seleção e predição genômica](#t15) | 27 (5) | 19 | 8 | 19 | 5 | 0 |
+| [14 Marcadores moleculares e mapeamento genético](#t14) | 18 (3) | 15 | 3 | 21 | 10 | 1 |
+| [15 GWAS, seleção e predição genômica](#t15) | 27 (5) | 20 | 8 | 19 | 5 | 0 |
 | [16 Fenotipagem, fenômica e IA](#t16) | 10 (1) | 3 | 2 | 9 | 2 | 0 |
-| [17 Biotecnologia e edição gênica](#t17) | 13 (1) | 7 | 1 | 17 | 3 | 0 |
-| [18 Estresses bióticos e abióticos](#t18) | 12 (2) | 18 | 4 | 21 | 14 | 1 |
-| [19 Melhoramento de plantas forrageiras](#t19) | 11 (4) | 24 | 5 | 17 | 13 | 13 |
-| [20 Cultivares, sementes e impacto do melhoramento](#t20) | 18 (3) | 22 | 7 | 32 | 18 | 5 |
+| [17 Biotecnologia e edição gênica](#t17) | 14 (1) | 10 | 1 | 18 | 4 | 1 |
+| [18 Estresses bióticos e abióticos](#t18) | 12 (2) | 22 | 4 | 23 | 14 | 1 |
+| [19 Melhoramento de plantas forrageiras](#t19) | 13 (4) | 48 | 7 | 28 | 25 | 25 |
+| [20 Cultivares, sementes e impacto do melhoramento](#t20) | 20 (3) | 27 | 7 | 33 | 22 | 9 |
 | [21 Espécies perenes, florestais e nativas (tema proposto)](#t21) | 3 (1) | 8 | 3 | 4 | 3 | 1 |
 | [22 Estratégia e gestão de programas (tema proposto)](#t22) | 5 (0) | 5 | 4 | 6 | 2 | 0 |
 
 <a id="t01"></a>
 ## 01 — História e fundamentos do melhoramento vegetal
 
-**Obras:** [GBF-002](../01_fichas/GBF-002.md)◐ Harlan 1976; [GBF-004](../01_fichas/GBF-004.md)◐ Harlan 1992; [GBF-006](../01_fichas/GBF-006.md)★◐ Stoskopf 1993; [GBF-007](../01_fichas/GBF-007.md)◐ Poehlman 1995; [GBF-009](../01_fichas/GBF-009.md)✓ Allard 1999; [GBF-011](../01_fichas/GBF-011.md)✓ Ramalho 2004; [GBF-013](../01_fichas/GBF-013.md)★✓ Trethowan 2007; [GBF-015](../01_fichas/GBF-015.md)★✓ Hallauer 2011; [GBF-019](../01_fichas/GBF-019.md)✓ Breseghello 2013; [GBF-023](../01_fichas/GBF-023.md)★✓ Lee 2015; [GBF-025](../01_fichas/GBF-025.md)★✓ Castro 2016; [GBF-027](../01_fichas/GBF-027.md)✓ Shelton 2017; [GBF-030](../01_fichas/GBF-030.md)★✓ Wallace 2018; [GBF-032](../01_fichas/GBF-032.md)✓ Bernardo 2020; [GBF-035](../01_fichas/GBF-035.md)✓ Kim 2020; [GBF-036](../01_fichas/GBF-036.md)✓ Liu 2020; [GBF-037](../01_fichas/GBF-037.md)★✓ Nawaz 2020; [GBF-039](../01_fichas/GBF-039.md)✓ Bernardo 2021; [GBF-041](../01_fichas/GBF-041.md)✓ Cruz 2021; [GBF-045](../01_fichas/GBF-045.md)✓ Ramalho 2021; [GBF-055](../01_fichas/GBF-055.md)✓ Sussmilch 2022; [GBF-058](../01_fichas/GBF-058.md)★✓ Bassi 2023; [GBF-059](../01_fichas/GBF-059.md)✓ Bouton 2023; [GBF-064](../01_fichas/GBF-064.md)✓ Caradus 2024; [GBF-067](../01_fichas/GBF-067.md)★✓ Ramalho 2025; [GBF-069](../01_fichas/GBF-069.md)★✓ Sarun 2026
+**Obras:** [GBF-002](../01_fichas/GBF-002.md)✓ Harlan 1976; [GBF-004](../01_fichas/GBF-004.md)✓ Harlan 1992; [GBF-006](../01_fichas/GBF-006.md)✓ Stoskopf 1993; [GBF-007](../01_fichas/GBF-007.md)✓ Poehlman 1995; [GBF-009](../01_fichas/GBF-009.md)✓ Allard 1999; [GBF-011](../01_fichas/GBF-011.md)✓ Ramalho 2004; [GBF-013](../01_fichas/GBF-013.md)★✓ Trethowan 2007; [GBF-015](../01_fichas/GBF-015.md)★✓ Hallauer 2011; [GBF-019](../01_fichas/GBF-019.md)✓ Breseghello 2013; [GBF-023](../01_fichas/GBF-023.md)★✓ Lee 2015; [GBF-025](../01_fichas/GBF-025.md)★✓ Castro 2016; [GBF-027](../01_fichas/GBF-027.md)✓ Shelton 2017; [GBF-030](../01_fichas/GBF-030.md)★✓ Wallace 2018; [GBF-032](../01_fichas/GBF-032.md)✓ Bernardo 2020; [GBF-035](../01_fichas/GBF-035.md)✓ Kim 2020; [GBF-036](../01_fichas/GBF-036.md)✓ Liu 2020; [GBF-037](../01_fichas/GBF-037.md)★✓ Nawaz 2020; [GBF-039](../01_fichas/GBF-039.md)✓ Bernardo 2021; [GBF-041](../01_fichas/GBF-041.md)✓ Cruz 2021; [GBF-045](../01_fichas/GBF-045.md)✓ Ramalho 2021; [GBF-055](../01_fichas/GBF-055.md)✓ Sussmilch 2022; [GBF-058](../01_fichas/GBF-058.md)★✓ Bassi 2023; [GBF-059](../01_fichas/GBF-059.md)✓ Bouton 2023; [GBF-064](../01_fichas/GBF-064.md)✓ Caradus 2024; [GBF-067](../01_fichas/GBF-067.md)★✓ Ramalho 2025; [GBF-069](../01_fichas/GBF-069.md)★✓ Sarun 2026
 
 **Conceitos e evidências**
 
@@ -52,6 +52,7 @@ Cada tema reúne as obras (★ = tema principal; ✓ = lida integralmente; ◐ =
 - CON-0147 [controversia; interpretacao] Centros de Vavilov não coincidem com origens: centros de diversidade ≠ centros de origem; Harlan propõe origens difusas e centros × não-centros — GBF-004 (Harlan 1992); GBF-002 (Harlan 1976), p. 43; 49–53; 4–5
 - CON-0155 [evidencia; interpretacao] Coletores conhecem o ciclo das plantas, semeiam silvestres, manejam vegetação com fogo e possuem recursos; a pergunta sobre origens é por que cultiva… — GBF-004 (Harlan 1992); GBF-002 (Harlan 1976), p. 17–27; 23–28
 - CON-0157 [evidencia; experimental] Johannsen (1903): seleção em mistura de feijão Princess isolou linhas puras distintas (0,64 g e 0,35 g por semente); seleção dentro de linha pura é i… — GBF-007 (Poehlman 1995), p. 61 (Fig. 4.3)
+- CON-0170 [conceito; interpretacao] Os centros de Vavilov eram simplistas demais: cada cultura deve ser examinada separadamente — GBF-004 (Harlan 1992), p. 155
 
 **Recursos visuais**
 
@@ -87,7 +88,7 @@ Cada tema reúne as obras (★ = tema principal; ✓ = lida integralmente; ◐ =
 <a id="t02"></a>
 ## 02 — Genética clássica e molecular
 
-**Obras:** [GBF-005](../01_fichas/GBF-005.md)✓ Pulcinelli 1992; [GBF-006](../01_fichas/GBF-006.md)◐ Stoskopf 1993; [GBF-007](../01_fichas/GBF-007.md)◐ Poehlman 1995; [GBF-021](../01_fichas/GBF-021.md)★✓ Valentini 2014; [GBF-031](../01_fichas/GBF-031.md)✓ Bailey-Serres 2019; [GBF-055](../01_fichas/GBF-055.md)★✓ Sussmilch 2022; [GBF-067](../01_fichas/GBF-067.md)✓ Ramalho 2025
+**Obras:** [GBF-005](../01_fichas/GBF-005.md)✓ Pulcinelli 1992; [GBF-007](../01_fichas/GBF-007.md)✓ Poehlman 1995; [GBF-021](../01_fichas/GBF-021.md)★✓ Valentini 2014; [GBF-031](../01_fichas/GBF-031.md)✓ Bailey-Serres 2019; [GBF-055](../01_fichas/GBF-055.md)★✓ Sussmilch 2022; [GBF-067](../01_fichas/GBF-067.md)✓ Ramalho 2025
 
 **Conceitos e evidências**
 
@@ -132,7 +133,7 @@ Cada tema reúne as obras (★ = tema principal; ✓ = lida integralmente; ◐ =
 <a id="t03"></a>
 ## 03 — Genética de populações, evolução e domesticação
 
-**Obras:** [GBF-001](../01_fichas/GBF-001.md)★✓ Allard 1964; [GBF-002](../01_fichas/GBF-002.md)★◐ Harlan 1976; [GBF-003](../01_fichas/GBF-003.md)✓ Allard 1990; [GBF-004](../01_fichas/GBF-004.md)★◐ Harlan 1992; [GBF-008](../01_fichas/GBF-008.md)★✓ Allard 1996; [GBF-009](../01_fichas/GBF-009.md)★✓ Allard 1999; [GBF-010](../01_fichas/GBF-010.md)✓ Clement 2001; [GBF-019](../01_fichas/GBF-019.md)✓ Breseghello 2013; [GBF-022](../01_fichas/GBF-022.md)◐ Al-Khayri 2015; [GBF-026](../01_fichas/GBF-026.md)✓ Khoury 2016; [GBF-030](../01_fichas/GBF-030.md)✓ Wallace 2018; [GBF-038](../01_fichas/GBF-038.md)★✓ Turner-Hissong 2020; [GBF-048](../01_fichas/GBF-048.md)✓ Swarup 2021
+**Obras:** [GBF-001](../01_fichas/GBF-001.md)★✓ Allard 1964; [GBF-002](../01_fichas/GBF-002.md)★✓ Harlan 1976; [GBF-003](../01_fichas/GBF-003.md)✓ Allard 1990; [GBF-004](../01_fichas/GBF-004.md)★✓ Harlan 1992; [GBF-008](../01_fichas/GBF-008.md)★✓ Allard 1996; [GBF-009](../01_fichas/GBF-009.md)★✓ Allard 1999; [GBF-010](../01_fichas/GBF-010.md)✓ Clement 2001; [GBF-019](../01_fichas/GBF-019.md)✓ Breseghello 2013; [GBF-022](../01_fichas/GBF-022.md)✓ Al-Khayri 2015; [GBF-026](../01_fichas/GBF-026.md)✓ Khoury 2016; [GBF-030](../01_fichas/GBF-030.md)✓ Wallace 2018; [GBF-038](../01_fichas/GBF-038.md)★✓ Turner-Hissong 2020; [GBF-048](../01_fichas/GBF-048.md)✓ Swarup 2021
 
 **Conceitos e evidências**
 
@@ -164,6 +165,21 @@ Cada tema reúne as obras (★ = tema principal; ✓ = lida integralmente; ◐ =
 - CON-0152 [conceito; interpretacao] O pastejo manejado (lotação e descanso) favorece espécies e genótipos e pode ser tratado como domesticação da paisagem; o Pampa é centro primário de… — GBF-022 (Al-Khayri 2015), p. 13–14
 - CON-0153 [conceito; definicao] Domesticação incipiente (sem diferença fenotípica média, só de frequências alélicas) × semidomesticação (médias superiores, sem dependência humana);… — GBF-022 (Al-Khayri 2015), p. 10–11
 - CON-0155 [evidencia; interpretacao] Coletores conhecem o ciclo das plantas, semeiam silvestres, manejam vegetação com fogo e possuem recursos; a pergunta sobre origens é por que cultiva… — GBF-004 (Harlan 1992); GBF-002 (Harlan 1976), p. 17–27; 23–28
+- CON-0158 [conceito; interpretacao] Sistema de pools gênicos (Harlan & de Wet 1971): GP-1 = espécie biológica (cruzamento fácil, híbridos férteis); GP-2 = espécies que cruzam com barrei… — GBF-004 (Harlan 1992), p. 106–110
+- CON-0160 [evidencia; interpretacao] A evolução das culturas ocorre quase toda dentro do GP-1; domesticação raramente gera especiação, salvo com poliploidia (trigo hexaploide = pool novo… — GBF-004 (Harlan 1992), p. 113
+- CON-0161 [conceito; interpretacao] Seleção automática ao colher e semear sementes produz a síndrome de domesticação (indeiscência, crescimento determinado, sementes maiores, perda de d… — GBF-004 (Harlan 1992), p. 118 (Tab. 6-1)
+- CON-0162 [evidencia; experimental] Populações compostas de cevada (CC II: 28 genitores, 378 cruzamentos, 1928) avançadas 60 gerações sem seleção deliberada aumentaram a produtividade a… — GBF-004 (Harlan 1992), p. 128–129
+- CON-0163 [evidencia; experimental] Na domesticação de gramíneas forrageiras nativas (perenes de clímax, Grandes Planícies), os caracteres críticos foram de semente e plântula (pegament… — GBF-004 (Harlan 1992), p. 129–131
+- CON-0165 [conceito; interpretacao] Padrões geográficos de variação: endêmico, semiendêmico, monocêntrico, oligocêntrico e não-cêntrico; centros secundários surgem por cultivo prolongad… — GBF-004 (Harlan 1992), p. 137–140
+- CON-0168 [conceito; hipotese] Ciclos de diferenciação-hibridação dependem do tamponamento genético: curto (cevada), médio (milho), longo (trigo), muito longo (cana, Bothriochloa-D… — GBF-004 (Harlan 1992), p. 125–126 (Fig. 6-1)
+- CON-0170 [conceito; interpretacao] Os centros de Vavilov eram simplistas demais: cada cultura deve ser examinada separadamente — GBF-004 (Harlan 1992), p. 155
+- CON-0171 [evidencia; experimental] Brachiaria deflexa var. sativa é cultivada só no Futa-Jalon (Guiné, 1.000–1.200 m): ciclo de 70–75 dias, rendimento de grão 2–3× o do fonio; difere d… — GBF-002 (Harlan 1976), p. 427–429
+- CON-0172 [controversia; interpretacao] Divergência sobre B. deflexa: a introdução (Harlan et al.) fala de raça domesticada não deiscente e de sementes muito maiores; Portères nega o status… — GBF-002 (Harlan 1976), p. 9–10; 428
+- CON-0173 [evidencia; experimental] Em Dhar Tichitt (Mauritânia), após seca a partir de ~1100 a.C., coleta intensiva de Cenchrus biflorus, Panicum laetum, Brachiaria deflexa e Pennisetu… — GBF-002 (Harlan 1976), p. 204
+- CON-0175 [conceito; interpretacao] Sorghum bicolor tratado como complexo único: ssp. bicolor (cultivados; 5 raças básicas + 10 intermediárias) e ssp. arundinaceum (silvestres); híbrido… — GBF-002 (Harlan 1976), p. 453–460; 466
+- CON-0176 [evidencia; interpretacao] A distribuição das raças de sorgo na África é tão precisa que exige explicação histórica: guinea na África Ocidental, kafir com os bantos ao sul do e… — GBF-002 (Harlan 1976), p. 468–476
+- CON-0177 [evidencia; interpretacao] Arroz africano (~1.500 variedades): centro primário no antigo delta central do Níger com caracteres dominantes (~1500 a.C.), centros secundários na S… — GBF-002 (Harlan 1976), p. 441–445
+- CON-0178 [conceito; hipotese] Duas tradições de cultivo na África Ocidental: vegecultura de inhame no sul subúmido (a partir de protocultivo) e cultivo de sementes no interior sec… — GBF-002 (Harlan 1976), p. 350–351
 
 **Métodos e equações**
 
@@ -203,6 +219,16 @@ Cada tema reúne as obras (★ = tema principal; ✓ = lida integralmente; ◐ =
 - VIS-0186 Figura 5.3 (GBF-024 (Nardino 2015), p. 91): Histograma da soma térmica das progênies do cruzamento P×SP com médias dos genitores · uso: referencia_para_autoral
 - VIS-0213 Figura 2-2 (GBF-004 (Harlan 1992), p. 52): Centros e não-centros de origens agrícolas (Oriente Próximo/África; N. China/SE Asiático; Mesoamérica/América do Sul) · uso: referencia_para_autoral
 - VIS-0214 Tabela 2-1 (GBF-004 (Harlan 1992), p. 57): 30 principais culturas alimentares em matéria seca comestível (FAO 1985–87), com ciclo, origem ecológica, sistema repro… · uso: referencia_para_autoral
+- VIS-0218 Tabela 5-1 (GBF-004 (Harlan 1992), p. 112): Pools primário e secundário dos principais cereais (cultivado, silvestre, daninho, GP-2) · uso: adaptar
+- VIS-0219 Tabela 6-1 (GBF-004 (Harlan 1992), p. 118): Síndromes de adaptação por seleção automática em cereais (de Harlan et al. 1973) · uso: adaptar
+- VIS-0220 Figura 6-1 (GBF-004 (Harlan 1992), p. 126): Ciclos de diferenciação-hibridação conforme tamponamento genético (de Harlan 1966) · uso: referencia_para_autoral
+- VIS-0221 Tabela 4-1 (GBF-004 (Harlan 1992), p. 87): Definições de planta daninha (de Harlan & de Wet 1965) · uso: adaptar
+- VIS-0223 Figura 8-2; 8-3; 9-2; 9-3; 10-3 (GBF-004 (Harlan 1992), p. 163; 164; 184; 185; 209): Mapas de distribuição de progenitores silvestres (einkorn, emmer, milheto, arroz africano, arroz asiático) · uso: referencia_para_autoral
+- VIS-0224 Tabela 3-1 (GBF-004 (Harlan 1992), p. 69–80): Lista curta de culturas e origens prováveis por complexo regional, com seções de forrageiras (Oriente Próximo e África… · uso: adaptar
+- VIS-0225 Tabela; Mapa Tab. 1; Mapas 1–6 (GBF-002 (Harlan 1976), p. 466; 468–477): Raças de sorgo (5 básicas e 10 intermediárias), mapas de distribuição na África, área de domesticação inicial e rotas d… · uso: referencia_para_autoral
+- VIS-0226 Mapa; Prancha Mapa 1; Pranchas 1–6 (GBF-002 (Harlan 1976), p. 454; 458): Distribuição da ssp. arundinaceum na África por raça; morfologia de espiguetas das raças bicolor, caudatum, durra, guin… · uso: referencia_para_autoral
+- VIS-0227 Figura 1–8 (GBF-002 (Harlan 1976), p. 414; 420–422; 437–439): Mapas de milhetos africanos: movimentos do Eleusine, diversidade varietal do fonio, Pennisetum cultivados por região · uso: referencia_para_autoral
+- VIS-0228 Tabela Apêndices 1–3 (GBF-002 (Harlan 1976), p. 303–308): Culturas domesticadas na África e introduzidas da Ásia e das Américas, com área provável e rotas · uso: adaptar
 
 **Casos**
 
@@ -213,11 +239,15 @@ Cada tema reúne as obras (★ = tema principal; ✓ = lida integralmente; ◐ =
 - CAS-0044 *Cevada (silvestre → cultivares)* — Gargalo de diversidade: 5,15 → 2,75 → 1,42–1,68 → 1,44 alelos/loco (28–33% do silvestre) (GBF-008 (Allard 1996), Tabela 4)
 - CAS-0060 *Milho (3 populações crioulas de Seberi-RS)* — Herança do ciclo (soma térmica): Médias 863 (T×P) a 936 (SP×T) GD; genitores 825/875/1032 GD; inferências de ação gênica sem suporte formal (GBF-024 (Nardino 2015), Tab. 5.8; Fig. 5.3–5.8; p.88-96)
 - CAS-0071 *Triticum monococcum ssp. boeoticum (Turquia)* — Produtividade da coleta de cereal silvestre: ≈1 kg de grão limpo por hora; 40–50 kcal obtidas por kcal gasta; proteína bruta 22,83% vs 14,50% no trigo moderno (GBF-004 (Harlan 1992), 14; 42)
+- CAS-0072 *Hordeum vulgare (populações compostas CC II)* — Seleção natural sob cultivo melhora produtividade?: Produtividade aumentou a ~95% do ritmo dos melhores cultivares; mais sementes por planta; desequilíbrio de ligação adaptativo; re… (GBF-004 (Harlan 1992), 128–129)
+- CAS-0073 🌾 *Gramíneas nativas perenes das Grandes Planícies (EUA)* — Domesticar gramíneas forrageiras de baixa produção de sementes: Redução substancial da debulha; várias espécies com 600–700 kg/ha de semente (GBF-004 (Harlan 1992), 129–131)
+- CAS-0075 🌾 *Brachiaria deflexa var. sativa (Futa-Jalon, Guiné)* — Domesticação incipiente de uma braquiária para grão: Ciclo 70–75 d; grão 2–3× o fonio; sem variedades agrícolas; não considerada cultígeno (GBF-002 (Harlan 1976), 427–429)
+- CAS-0077 🌾 *Gramíneas silvestres e Pennisetum (Dhar Tichitt, Mauritânia)* — Transição coleta → cultivo sob seca: Coleta de Cenchrus, Panicum laetum, B. deflexa; Pennisetum >60% dos restos após ~1000 a.C. (GBF-002 (Harlan 1976), 204)
 
 <a id="t04"></a>
 ## 04 — Genética quantitativa e biometria
 
-**Obras:** [GBF-005](../01_fichas/GBF-005.md)★✓ Pulcinelli 1992; [GBF-007](../01_fichas/GBF-007.md)◐ Poehlman 1995; [GBF-011](../01_fichas/GBF-011.md)★✓ Ramalho 2004; [GBF-015](../01_fichas/GBF-015.md)✓ Hallauer 2011; [GBF-018](../01_fichas/GBF-018.md)✓ Silva 2012; [GBF-024](../01_fichas/GBF-024.md)✓ Nardino 2015; [GBF-032](../01_fichas/GBF-032.md)★✓ Bernardo 2020; [GBF-039](../01_fichas/GBF-039.md)✓ Bernardo 2021; [GBF-041](../01_fichas/GBF-041.md)★✓ Cruz 2021; [GBF-051](../01_fichas/GBF-051.md)✓ Bernardo 2022; [GBF-067](../01_fichas/GBF-067.md)✓ Ramalho 2025
+**Obras:** [GBF-005](../01_fichas/GBF-005.md)★✓ Pulcinelli 1992; [GBF-006](../01_fichas/GBF-006.md)✓ Stoskopf 1993; [GBF-007](../01_fichas/GBF-007.md)✓ Poehlman 1995; [GBF-011](../01_fichas/GBF-011.md)★✓ Ramalho 2004; [GBF-015](../01_fichas/GBF-015.md)✓ Hallauer 2011; [GBF-018](../01_fichas/GBF-018.md)✓ Silva 2012; [GBF-024](../01_fichas/GBF-024.md)✓ Nardino 2015; [GBF-032](../01_fichas/GBF-032.md)★✓ Bernardo 2020; [GBF-039](../01_fichas/GBF-039.md)✓ Bernardo 2021; [GBF-041](../01_fichas/GBF-041.md)★✓ Cruz 2021; [GBF-051](../01_fichas/GBF-051.md)✓ Bernardo 2022; [GBF-067](../01_fichas/GBF-067.md)✓ Ramalho 2025
 
 **Conceitos e evidências**
 
@@ -236,6 +266,8 @@ Cada tema reúne as obras (★ = tema principal; ✓ = lida integralmente; ◐ =
 - CON-0129 [evidencia; experimental] Teor de proteína em soja: controle materno, sem efeito citoplasmático detectável e predominantemente aditivo (d significativo; h e desvios não signif… — GBF-005 (Pulcinelli 1992), p. 58-59;67-69
 - CON-0130 [conceito; interpretacao] Heterose estimada por h/m a partir de gerações avançadas (sem F1 no ensaio) é extrapolação e fica viesada quando os desvios do modelo (epistasia) são… — GBF-005 (Pulcinelli 1992), p. 65;68
 - CON-0157 [evidencia; experimental] Johannsen (1903): seleção em mistura de feijão Princess isolou linhas puras distintas (0,64 g e 0,35 g por semente); seleção dentro de linha pura é i… — GBF-007 (Poehlman 1995), p. 61 (Fig. 4.3)
+- CON-0188 [controversia; interpretacao] Erro numérico no exemplo de herdabilidade realizada: média observada dada como 2.100 g, mas o cálculo usa 2.165 g (19,2%); com 2.100 g seria 8,3% — GBF-006 (Stoskopf 1993), p. 129
+- CON-0190 [conceito; interpretacao] Em culturas clonais ou apomíticas usa-se h² no sentido amplo para prever o avanço genético, porque a propagação assexuada transmite toda a variância… — GBF-007 (Poehlman 1995), p. 75–76
 
 **Métodos e equações**
 
@@ -251,6 +283,8 @@ Cada tema reúne as obras (★ = tema principal; ✓ = lida integralmente; ◐ =
 - MET-0079 Médias de gerações com teste conjunto de escala (Mather & Jinks) — GBF-005 (Pulcinelli 1992), p. 47-52
 - MET-0080 Recíprocos para separar efeitos do embrião, da planta-mãe e do citoplasma (Singh & Hadley 1972) — GBF-005 (Pulcinelli 1992), p. 43-46
 - MET-0086 Estatística descritiva para caráter quantitativo (média, variância amostral, DP, CV) — GBF-007 (Poehlman 1995), p. 66
+- MET-0089 Resposta esperada à seleção e herdabilidade realizada — GBF-006 (Stoskopf 1993), p. 128–129 (Fig. 5.2)
+- MET-0090 Avanço genético esperado (Gs) — GBF-007 (Poehlman 1995), p. 76
 
 **Recursos visuais**
 
@@ -268,6 +302,7 @@ Cada tema reúne as obras (★ = tema principal; ✓ = lida integralmente; ◐ =
 - VIS-0191 Tabela 3 (GBF-005 (Pulcinelli 1992), p. 52): Esquema de ANOVA dos parâmetros do modelo genético (d, h ajustado, desvios) · uso: referencia_para_autoral
 - VIS-0192 Tabela 13-16 (GBF-005 (Pulcinelli 1992), p. 68-72): Estimativas de m, d, h, R² e médias observadas × preditas (produção e proteína, 2 citoplasmas) · uso: referencia_para_autoral
 - VIS-0210 Tabela 4.3 (GBF-007 (Poehlman 1995), p. 66): Exemplo de cálculo de média, variância, DP e CV com 100 observações agrupadas · uso: referencia_para_autoral
+- VIS-0233 Tabela 12.5; 12.6; 15.2 (GBF-006 (Stoskopf 1993), p. 266–268; 323): Aproximação ao equilíbrio e à homozigose em autotetraploides; interações alélicas em sintéticas de 4 clones · uso: adaptar
 
 **Casos**
 
@@ -278,7 +313,7 @@ Cada tema reúne as obras (★ = tema principal; ✓ = lida integralmente; ◐ =
 <a id="t05"></a>
 ## 05 — Recursos genéticos e bancos de germoplasma
 
-**Obras:** [GBF-001](../01_fichas/GBF-001.md)✓ Allard 1964; [GBF-002](../01_fichas/GBF-002.md)◐ Harlan 1976; [GBF-003](../01_fichas/GBF-003.md)★✓ Allard 1990; [GBF-004](../01_fichas/GBF-004.md)◐ Harlan 1992; [GBF-008](../01_fichas/GBF-008.md)✓ Allard 1996; [GBF-010](../01_fichas/GBF-010.md)✓ Clement 2001; [GBF-013](../01_fichas/GBF-013.md)✓ Trethowan 2007; [GBF-014](../01_fichas/GBF-014.md)✓ Valle 2009; [GBF-019](../01_fichas/GBF-019.md)✓ Breseghello 2013; [GBF-022](../01_fichas/GBF-022.md)★◐ Al-Khayri 2015; [GBF-024](../01_fichas/GBF-024.md)✓ Nardino 2015; [GBF-026](../01_fichas/GBF-026.md)★✓ Khoury 2016; [GBF-027](../01_fichas/GBF-027.md)✓ Shelton 2017; [GBF-031](../01_fichas/GBF-031.md)✓ Bailey-Serres 2019; [GBF-038](../01_fichas/GBF-038.md)✓ Turner-Hissong 2020; [GBF-043](../01_fichas/GBF-043.md)★✓ Joshi 2021; [GBF-044](../01_fichas/GBF-044.md)★✓ Pratap 2021; [GBF-048](../01_fichas/GBF-048.md)★✓ Swarup 2021; [GBF-049](../01_fichas/GBF-049.md)✓ Varshney 2021; [GBF-058](../01_fichas/GBF-058.md)✓ Bassi 2023; [GBF-060](../01_fichas/GBF-060.md)✓ Cortés 2023
+**Obras:** [GBF-001](../01_fichas/GBF-001.md)✓ Allard 1964; [GBF-002](../01_fichas/GBF-002.md)✓ Harlan 1976; [GBF-003](../01_fichas/GBF-003.md)★✓ Allard 1990; [GBF-004](../01_fichas/GBF-004.md)✓ Harlan 1992; [GBF-008](../01_fichas/GBF-008.md)✓ Allard 1996; [GBF-010](../01_fichas/GBF-010.md)✓ Clement 2001; [GBF-013](../01_fichas/GBF-013.md)✓ Trethowan 2007; [GBF-014](../01_fichas/GBF-014.md)✓ Valle 2009; [GBF-019](../01_fichas/GBF-019.md)✓ Breseghello 2013; [GBF-022](../01_fichas/GBF-022.md)★✓ Al-Khayri 2015; [GBF-024](../01_fichas/GBF-024.md)✓ Nardino 2015; [GBF-026](../01_fichas/GBF-026.md)★✓ Khoury 2016; [GBF-027](../01_fichas/GBF-027.md)✓ Shelton 2017; [GBF-031](../01_fichas/GBF-031.md)✓ Bailey-Serres 2019; [GBF-038](../01_fichas/GBF-038.md)✓ Turner-Hissong 2020; [GBF-043](../01_fichas/GBF-043.md)★✓ Joshi 2021; [GBF-044](../01_fichas/GBF-044.md)★✓ Pratap 2021; [GBF-048](../01_fichas/GBF-048.md)★✓ Swarup 2021; [GBF-049](../01_fichas/GBF-049.md)✓ Varshney 2021; [GBF-058](../01_fichas/GBF-058.md)✓ Bassi 2023; [GBF-060](../01_fichas/GBF-060.md)✓ Cortés 2023
 
 **Conceitos e evidências**
 
@@ -301,6 +336,17 @@ Cada tema reúne as obras (★ = tema principal; ✓ = lida integralmente; ◐ =
 - CON-0151 [conceito; interpretacao] Bromus auleticus, gramínea perene de inverno nativa do Pampa, está em domesticação incipiente: cultivares selecionadas de populações silvestres; garg… — GBF-022 (Al-Khayri 2015), p. 13
 - CON-0152 [conceito; interpretacao] O pastejo manejado (lotação e descanso) favorece espécies e genótipos e pode ser tratado como domesticação da paisagem; o Pampa é centro primário de… — GBF-022 (Al-Khayri 2015), p. 13–14
 - CON-0153 [conceito; definicao] Domesticação incipiente (sem diferença fenotípica média, só de frequências alélicas) × semidomesticação (médias superiores, sem dependência humana);… — GBF-022 (Al-Khayri 2015), p. 10–11
+- CON-0158 [conceito; interpretacao] Sistema de pools gênicos (Harlan & de Wet 1971): GP-1 = espécie biológica (cruzamento fácil, híbridos férteis); GP-2 = espécies que cruzam com barrei… — GBF-004 (Harlan 1992), p. 106–110
+- CON-0159 [conceito; interpretacao] Pools gênicos separados por nível de ploidia natural (S. halepense ≠ S. bicolor; três pools cultivados em trigo), mas não para poliploides induzidos — GBF-004 (Harlan 1992), p. 110
+- CON-0164 [conceito; interpretacao] Melhoramento de forrageiras é recente; muitos cultivares são seleções diretas de populações naturais ou introduções (alfafas Ladak/Flamande, trevo la… — GBF-004 (Harlan 1992), p. 131
+- CON-0165 [conceito; interpretacao] Padrões geográficos de variação: endêmico, semiendêmico, monocêntrico, oligocêntrico e não-cêntrico; centros secundários surgem por cultivo prolongad… — GBF-004 (Harlan 1992), p. 137–140
+- CON-0166 [conceito; interpretacao] Genes úteis também estão nas margens climáticas/ecológicas da cultura (sorgo tolerante ao frio na Etiópia; cevadas resistentes do Himalaia), não só n… — GBF-004 (Harlan 1992), p. 152
+- CON-0167 [conceito; interpretacao] Coleção nuclear: 20.000 acessos podem ser reduzidos a ~2.000 mantendo quase toda a diversidade, mas genes raros (resistência, nulos químicos) exigem… — GBF-004 (Harlan 1992), p. 154
+- CON-0171 [evidencia; experimental] Brachiaria deflexa var. sativa é cultivada só no Futa-Jalon (Guiné, 1.000–1.200 m): ciclo de 70–75 dias, rendimento de grão 2–3× o do fonio; difere d… — GBF-002 (Harlan 1976), p. 427–429
+- CON-0175 [conceito; interpretacao] Sorghum bicolor tratado como complexo único: ssp. bicolor (cultivados; 5 raças básicas + 10 intermediárias) e ssp. arundinaceum (silvestres); híbrido… — GBF-002 (Harlan 1976), p. 453–460; 466
+- CON-0176 [evidencia; interpretacao] A distribuição das raças de sorgo na África é tão precisa que exige explicação histórica: guinea na África Ocidental, kafir com os bantos ao sul do e… — GBF-002 (Harlan 1976), p. 468–476
+- CON-0177 [evidencia; interpretacao] Arroz africano (~1.500 variedades): centro primário no antigo delta central do Níger com caracteres dominantes (~1500 a.C.), centros secundários na S… — GBF-002 (Harlan 1976), p. 441–445
+- CON-0179 [evidencia; interpretacao] Sorgos silvestres (complexo verticilliflorum-aethiopicum) são colhidos como alimento e fornecem excelente pastejo para o gado de pastores nômades — GBF-002 (Harlan 1976), p. 455–456
 
 **Métodos e equações**
 
@@ -343,6 +389,14 @@ Cada tema reúne as obras (★ = tema principal; ✓ = lida integralmente; ◐ =
 - VIS-0213 Figura 2-2 (GBF-004 (Harlan 1992), p. 52): Centros e não-centros de origens agrícolas (Oriente Próximo/África; N. China/SE Asiático; Mesoamérica/América do Sul) · uso: referencia_para_autoral
 - VIS-0214 Tabela 2-1 (GBF-004 (Harlan 1992), p. 57): 30 principais culturas alimentares em matéria seca comestível (FAO 1985–87), com ciclo, origem ecológica, sistema repro… · uso: referencia_para_autoral
 - VIS-0215 Figura 1.1 (GBF-022 (Al-Khayri 2015), p. 7): Mapa do Bioma Pampa (sul do Brasil, Uruguai, leste da Argentina) · uso: referencia_para_autoral
+- VIS-0216 Figura 5-1 (GBF-004 (Harlan 1992), p. 109): Esquema dos pools gênicos primário, secundário e terciário (de Harlan & de Wet 1971) · uso: referencia_para_autoral
+- VIS-0217 Figura 5-2 (GBF-004 (Harlan 1992), p. 110): Pools gênicos do trigo (GP-2 com Aegilops, Secale, Haynaldia, Agropyron spp., Hordeum vulgare; GP-3 com Agropyron e Ely… · uso: referencia_para_autoral
+- VIS-0218 Tabela 5-1 (GBF-004 (Harlan 1992), p. 112): Pools primário e secundário dos principais cereais (cultivado, silvestre, daninho, GP-2) · uso: adaptar
+- VIS-0222 Tabela 7-1; 7-3 (GBF-004 (Harlan 1992), p. 152–153): Institutos internacionais com germoplasma e coleções-base designadas por cultura · uso: referencia_para_autoral
+- VIS-0223 Figura 8-2; 8-3; 9-2; 9-3; 10-3 (GBF-004 (Harlan 1992), p. 163; 164; 184; 185; 209): Mapas de distribuição de progenitores silvestres (einkorn, emmer, milheto, arroz africano, arroz asiático) · uso: referencia_para_autoral
+- VIS-0225 Tabela; Mapa Tab. 1; Mapas 1–6 (GBF-002 (Harlan 1976), p. 466; 468–477): Raças de sorgo (5 básicas e 10 intermediárias), mapas de distribuição na África, área de domesticação inicial e rotas d… · uso: referencia_para_autoral
+- VIS-0226 Mapa; Prancha Mapa 1; Pranchas 1–6 (GBF-002 (Harlan 1976), p. 454; 458): Distribuição da ssp. arundinaceum na África por raça; morfologia de espiguetas das raças bicolor, caudatum, durra, guin… · uso: referencia_para_autoral
+- VIS-0227 Figura 1–8 (GBF-002 (Harlan 1976), p. 414; 420–422; 437–439): Mapas de milhetos africanos: movimentos do Eleusine, diversidade varietal do fonio, Pennisetum cultivados por região · uso: referencia_para_autoral
 
 **Casos**
 
@@ -367,7 +421,7 @@ Cada tema reúne as obras (★ = tema principal; ✓ = lida integralmente; ◐ =
 <a id="t06"></a>
 ## 06 — Sistemas reprodutivos, poliploidia e apomixia
 
-**Obras:** [GBF-001](../01_fichas/GBF-001.md)✓ Allard 1964; [GBF-003](../01_fichas/GBF-003.md)✓ Allard 1990; [GBF-005](../01_fichas/GBF-005.md)✓ Pulcinelli 1992; [GBF-006](../01_fichas/GBF-006.md)◐ Stoskopf 1993; [GBF-007](../01_fichas/GBF-007.md)◐ Poehlman 1995; [GBF-008](../01_fichas/GBF-008.md)✓ Allard 1996; [GBF-009](../01_fichas/GBF-009.md)✓ Allard 1999; [GBF-014](../01_fichas/GBF-014.md)✓ Valle 2009; [GBF-028](../01_fichas/GBF-028.md)✓ Pereira 2018; [GBF-029](../01_fichas/GBF-029.md)✓ van Ginkel 2018; [GBF-038](../01_fichas/GBF-038.md)✓ Turner-Hissong 2020; [GBF-060](../01_fichas/GBF-060.md)✓ Cortés 2023; [GBF-063](../01_fichas/GBF-063.md)✓ Ragalzi 2023; [GBF-064](../01_fichas/GBF-064.md)✓ Caradus 2024
+**Obras:** [GBF-001](../01_fichas/GBF-001.md)✓ Allard 1964; [GBF-002](../01_fichas/GBF-002.md)✓ Harlan 1976; [GBF-003](../01_fichas/GBF-003.md)✓ Allard 1990; [GBF-004](../01_fichas/GBF-004.md)✓ Harlan 1992; [GBF-005](../01_fichas/GBF-005.md)✓ Pulcinelli 1992; [GBF-006](../01_fichas/GBF-006.md)✓ Stoskopf 1993; [GBF-007](../01_fichas/GBF-007.md)✓ Poehlman 1995; [GBF-008](../01_fichas/GBF-008.md)✓ Allard 1996; [GBF-009](../01_fichas/GBF-009.md)✓ Allard 1999; [GBF-014](../01_fichas/GBF-014.md)✓ Valle 2009; [GBF-022](../01_fichas/GBF-022.md)✓ Al-Khayri 2015; [GBF-028](../01_fichas/GBF-028.md)✓ Pereira 2018; [GBF-029](../01_fichas/GBF-029.md)✓ van Ginkel 2018; [GBF-038](../01_fichas/GBF-038.md)✓ Turner-Hissong 2020; [GBF-060](../01_fichas/GBF-060.md)✓ Cortés 2023; [GBF-063](../01_fichas/GBF-063.md)✓ Ragalzi 2023; [GBF-064](../01_fichas/GBF-064.md)✓ Caradus 2024
 
 **Conceitos e evidências**
 
@@ -387,6 +441,19 @@ Cada tema reúne as obras (★ = tema principal; ✓ = lida integralmente; ◐ =
 - CON-0148 [conceito; definicao] Apomixia: vivipária × agamospermia; embrionia adventícia × apomixia gametofítica (diplosporia ou aposporia); pseudogâmica × autônoma; obrigatória × f… — GBF-007 (Poehlman 1995), p. 35–37
 - CON-0149 [controversia; interpretacao] Stoskopf et al. definem aposporia como célula dos tegumentos que forma embrião sem saco embrionário, o que descreve embrionia adventícia; na apospori… — GBF-006 (Stoskopf 1993); GBF-007 (Poehlman 1995), p. 44; 35
 - CON-0150 [evidencia; interpretacao] Em buffelgrass (Cenchrus ciliaris), apomítico obrigatório, três híbridos apomíticos foram lançados como cultivares (Bashaw 1962, 1980): apomixia fixa… — GBF-006 (Stoskopf 1993), p. 44
+- CON-0159 [conceito; interpretacao] Pools gênicos separados por nível de ploidia natural (S. halepense ≠ S. bicolor; três pools cultivados em trigo), mas não para poliploides induzidos — GBF-004 (Harlan 1992), p. 110
+- CON-0160 [evidencia; interpretacao] A evolução das culturas ocorre quase toda dentro do GP-1; domesticação raramente gera especiação, salvo com poliploidia (trigo hexaploide = pool novo… — GBF-004 (Harlan 1992), p. 113
+- CON-0168 [conceito; hipotese] Ciclos de diferenciação-hibridação dependem do tamponamento genético: curto (cevada), médio (milho), longo (trigo), muito longo (cana, Bothriochloa-D… — GBF-004 (Harlan 1992), p. 125–126 (Fig. 6-1)
+- CON-0174 [evidencia; interpretacao] Johnson grass (capim-massambará) provavelmente surgiu de S. halepense mediterrâneo × sorgos africanos: triploides retrocruzados com S. halepense gera… — GBF-002 (Harlan 1976), p. 460–461
+- CON-0183 [evidencia; interpretacao] Autotetraploides chegam à homozigose muito mais devagar que diploides, mas a depressão endogâmica em alfafa, cornichão e batata é igual ou maior, exp… — GBF-006 (Stoskopf 1993), p. 266–268; 323 (Tab. 15.2)
+- CON-0184 [evidencia; experimental] Apomixia no capim-buffel: descoberta de planta sexual (1958) permitiu hibridação e cultivar apomítico; modelo de dois genes (AaBb sexual, B epistátic… — GBF-006 (Stoskopf 1993), p. 430–433 (Fig. 20.6)
+- CON-0185 [conceito; interpretacao] Indicadores de apomixia: progênie uniforme e idêntica à mãe; fertilidade inesperada em aneuploides, triploides ou híbridos amplos; poliembrionia; con… — GBF-006 (Stoskopf 1993), p. 429
+- CON-0186 [evidencia; experimental] Cultivares de apomíticas facultativas só tiveram sucesso em forrageiras: Poa pratensis Bonnieblue (~94 cromossomos) e Adelphi (~50), híbridos de oosf… — GBF-006 (Stoskopf 1993), p. 430–431
+- CON-0187 [evidencia; experimental] Transferência de apomixia de Pennisetum squamulatum (2n=54) para milheto: apomixia só nos retrocruzamentos com F1 apomítico como genitor masculino, s… — GBF-006 (Stoskopf 1993), p. 433 (Fig. 20.7)
+- CON-0190 [conceito; interpretacao] Em culturas clonais ou apomíticas usa-se h² no sentido amplo para prever o avanço genético, porque a propagação assexuada transmite toda a variância… — GBF-007 (Poehlman 1995), p. 75–76
+- CON-0196 [evidencia; interpretacao] Tabela 20.1 classifica como largamente apomíticas Paspalum notatum (x=10), Poa pratensis, Cenchrus ciliaris, P. dilatatum, Panicum maximum (x=8; 2n=1… — GBF-007 (Poehlman 1995), p. 389 (Tab. 20.1)
+- CON-0197 [controversia; interpretacao] Sintéticas de autotetraploides (alfafa) sofreriam declínio significativo de vigor na Syn 2 (Acquaah, citando Briggs & Knowles 1967), em contraste com… — GBF-022 (Al-Khayri 2015), p. 145
+- CON-0198 [conceito; interpretacao] Seis tipos de cultivar conforme o sistema reprodutivo: linha pura, polinização aberta, híbrido, clonal, apomítico e multilinha; apomixia é comum em g… — GBF-022 (Al-Khayri 2015), p. 115; 134
 
 **Métodos e equações**
 
@@ -411,17 +478,28 @@ Cada tema reúne as obras (★ = tema principal; ✓ = lida integralmente; ◐ =
 - VIS-0208 Tabela 2.2 (GBF-007 (Poehlman 1995), p. 36): Culturas e potenciais doadores de agamospermia (capim-guiné, bahiagrass e buffelgrass já apomíticos; Tripsacum para mil… · uso: referencia_para_autoral
 - VIS-0211 Tabela 2.2 (GBF-006 (Stoskopf 1993), p. 29): Consequências da autogamia e alogamia: homozigose, gametas, depressão endogâmica, autoincompatibilidade · uso: referencia_para_autoral
 - VIS-0212 Figura 2.7 (GBF-006 (Stoskopf 1993), p. 39–40): Incompatibilidade gametofítica × esporofítica (alelos S) · uso: referencia_para_autoral
+- VIS-0220 Figura 6-1 (GBF-004 (Harlan 1992), p. 126): Ciclos de diferenciação-hibridação conforme tamponamento genético (de Harlan 1966) · uso: referencia_para_autoral
+- VIS-0231 Figura 20.6 (GBF-006 (Stoskopf 1993), p. 431–432): Desenvolvimento de cultivar apomítico de capim-buffel a partir de planta sexual (autofecundação 13:3; cruzamento 3:5) · uso: referencia_para_autoral
+- VIS-0233 Tabela 12.5; 12.6; 15.2 (GBF-006 (Stoskopf 1993), p. 266–268; 323): Aproximação ao equilíbrio e à homozigose em autotetraploides; interações alélicas em sintéticas de 4 clones · uso: adaptar
+- VIS-0234 Figura 17.5 (GBF-006 (Stoskopf 1993), p. 358): Segregação cromossômica em híbridos diploides e tetraploides de Lolium perenne × L. multiflorum · uso: referencia_para_autoral
+- VIS-0235 Tabela 20.1 (GBF-007 (Poehlman 1995), p. 389): Modo de reprodução, número básico, 2n e hábito de ~45 forrageiras (autógamas, alógamas, apomíticas, dioicas) · uso: adaptar
+- VIS-0237 Figura 20.4–20.9 (GBF-007 (Poehlman 1995), p. 393–397): Mecanismos de polinização de trevo-vermelho, cornichão (pistão) e alfafa (desarme explosivo) · uso: referencia_para_autoral
+- VIS-0240 Figura 5.12 (GBF-022 (Al-Khayri 2015), p. 148): Passos gerais para melhorar espécies apomíticas com floração (P1 × P2 → F1 → plantas espaçadas → ensaios) · uso: referencia_para_autoral
 
 **Casos**
 
 - CAS-0019 *Phaseolus lunatus; Hordeum vulgare* — Estrutura de populações autógamas: w(SS):w(Ss):w(ss)=0,53:1:0,35 (pop. 75); t 2–5% (GBF-001 (Allard 1964), Tabs. I–III, p. 291–292)
 - CAS-0061 *Soja (PI408043 × PI374221; outro cruzamento com PI424473 e PI230977)* — Efeito materno × citoplasmático no teor de proteína: F1 recíprocos seguem a mãe (36,2 vs 30,1%); contrastes citoplasmáticos médios −0,30 e +0,10 ponto (GBF-005 (Pulcinelli 1992), Tab. 4–6; p.54-61)
 - CAS-0069 🌾 *Cenchrus ciliaris (buffelgrass)* — Usar apomixia para fixar heterose: Três híbridos apomíticos lançados como cultivares (Bashaw 1962, 1980) (GBF-006 (Stoskopf 1993), 44)
+- CAS-0076 🌾 *Sorghum halepense × S. bicolor* — Origem de uma daninha/forrageira poliploide: Triploides retrocruzados geram tetraploides agressivos; Johnson grass provavelmente originado assim (GBF-002 (Harlan 1976), 460–461)
+- CAS-0079 🌾 *Cenchrus ciliaris (capim-buffel)* — Melhorar espécie apomítica obrigatória: Cultivar apomítico verdadeiro (Taliaferro & Bashaw 1966); segregação 3 apomíticas : 5 sexuais (GBF-006 (Stoskopf 1993), 430–433)
+- CAS-0081 🌾 *Poa pratensis (Bonnieblue, Adelphi)* — Cultivar de apomítica facultativa: Bonnieblue ~94 cromossomos, altamente apomítica; Adelphi ~50, facultativa (GBF-006 (Stoskopf 1993), 430–431)
+- CAS-0083 🌾 *Lolium multiflorum × L. perenne; Lolium × Festuca pratensis* — Combinar caracteres de espécies diploides: Cultivares alotetraploides propagados por semente (GBF-007 (Poehlman 1995), 406)
 
 <a id="t07"></a>
 ## 07 — Métodos clássicos de melhoramento
 
-**Obras:** [GBF-001](../01_fichas/GBF-001.md)✓ Allard 1964; [GBF-003](../01_fichas/GBF-003.md)✓ Allard 1990; [GBF-005](../01_fichas/GBF-005.md)✓ Pulcinelli 1992; [GBF-006](../01_fichas/GBF-006.md)◐ Stoskopf 1993; [GBF-007](../01_fichas/GBF-007.md)★◐ Poehlman 1995; [GBF-010](../01_fichas/GBF-010.md)✓ Clement 2001; [GBF-011](../01_fichas/GBF-011.md)✓ Ramalho 2004; [GBF-012](../01_fichas/GBF-012.md)✓ Quesenberry 2007; [GBF-014](../01_fichas/GBF-014.md)✓ Valle 2009; [GBF-015](../01_fichas/GBF-015.md)✓ Hallauer 2011; [GBF-018](../01_fichas/GBF-018.md)✓ Silva 2012; [GBF-019](../01_fichas/GBF-019.md)★✓ Breseghello 2013; [GBF-021](../01_fichas/GBF-021.md)✓ Valentini 2014; [GBF-022](../01_fichas/GBF-022.md)◐ Al-Khayri 2015; [GBF-023](../01_fichas/GBF-023.md)✓ Lee 2015; [GBF-024](../01_fichas/GBF-024.md)✓ Nardino 2015; [GBF-029](../01_fichas/GBF-029.md)✓ van Ginkel 2018; [GBF-036](../01_fichas/GBF-036.md)✓ Liu 2020; [GBF-042](../01_fichas/GBF-042.md)★✓ Maranna 2021; [GBF-043](../01_fichas/GBF-043.md)✓ Joshi 2021; [GBF-044](../01_fichas/GBF-044.md)✓ Pratap 2021; [GBF-046](../01_fichas/GBF-046.md)✓ Resende 2021; [GBF-048](../01_fichas/GBF-048.md)✓ Swarup 2021; [GBF-051](../01_fichas/GBF-051.md)✓ Bernardo 2022; [GBF-054](../01_fichas/GBF-054.md)★✓ Sharma 2022; [GBF-056](../01_fichas/GBF-056.md)✓ Vishwakarma 2022; [GBF-064](../01_fichas/GBF-064.md)✓ Caradus 2024; [GBF-069](../01_fichas/GBF-069.md)✓ Sarun 2026
+**Obras:** [GBF-001](../01_fichas/GBF-001.md)✓ Allard 1964; [GBF-003](../01_fichas/GBF-003.md)✓ Allard 1990; [GBF-005](../01_fichas/GBF-005.md)✓ Pulcinelli 1992; [GBF-006](../01_fichas/GBF-006.md)★✓ Stoskopf 1993; [GBF-007](../01_fichas/GBF-007.md)★✓ Poehlman 1995; [GBF-010](../01_fichas/GBF-010.md)✓ Clement 2001; [GBF-011](../01_fichas/GBF-011.md)✓ Ramalho 2004; [GBF-012](../01_fichas/GBF-012.md)✓ Quesenberry 2007; [GBF-014](../01_fichas/GBF-014.md)✓ Valle 2009; [GBF-015](../01_fichas/GBF-015.md)✓ Hallauer 2011; [GBF-018](../01_fichas/GBF-018.md)✓ Silva 2012; [GBF-019](../01_fichas/GBF-019.md)★✓ Breseghello 2013; [GBF-021](../01_fichas/GBF-021.md)✓ Valentini 2014; [GBF-022](../01_fichas/GBF-022.md)✓ Al-Khayri 2015; [GBF-023](../01_fichas/GBF-023.md)✓ Lee 2015; [GBF-024](../01_fichas/GBF-024.md)✓ Nardino 2015; [GBF-029](../01_fichas/GBF-029.md)✓ van Ginkel 2018; [GBF-036](../01_fichas/GBF-036.md)✓ Liu 2020; [GBF-042](../01_fichas/GBF-042.md)★✓ Maranna 2021; [GBF-043](../01_fichas/GBF-043.md)✓ Joshi 2021; [GBF-044](../01_fichas/GBF-044.md)✓ Pratap 2021; [GBF-046](../01_fichas/GBF-046.md)✓ Resende 2021; [GBF-048](../01_fichas/GBF-048.md)✓ Swarup 2021; [GBF-051](../01_fichas/GBF-051.md)✓ Bernardo 2022; [GBF-054](../01_fichas/GBF-054.md)★✓ Sharma 2022; [GBF-056](../01_fichas/GBF-056.md)✓ Vishwakarma 2022; [GBF-064](../01_fichas/GBF-064.md)✓ Caradus 2024; [GBF-069](../01_fichas/GBF-069.md)✓ Sarun 2026
 
 **Conceitos e evidências**
 
@@ -442,6 +520,17 @@ Cada tema reúne as obras (★ = tema principal; ✓ = lida integralmente; ◐ =
 - CON-0107 [evidencia; revisao] A introgressão a partir de GP-II/III leva 7–8 anos contra 4–6 a partir de GP-I — GBF-044 (Pratap 2021), p. 4 (Fig. 1)
 - CON-0154 [conceito; interpretacao] Seleção descentralizada (seleção no ambiente-alvo; Simmonds 1984) com delineamento mãe-e-bebê e melhoramento participativo; princípios para espécies… — GBF-022 (Al-Khayri 2015), p. 25–62 (seção 2.2)
 - CON-0157 [evidencia; experimental] Johannsen (1903): seleção em mistura de feijão Princess isolou linhas puras distintas (0,64 g e 0,35 g por semente); seleção dentro de linha pura é i… — GBF-007 (Poehlman 1995), p. 61 (Fig. 4.3)
+- CON-0162 [evidencia; experimental] Populações compostas de cevada (CC II: 28 genitores, 378 cruzamentos, 1928) avançadas 60 gerações sem seleção deliberada aumentaram a produtividade a… — GBF-004 (Harlan 1992), p. 128–129
+- CON-0180 [conceito; interpretacao] Em forrageiras alógamas perenes, linhagens endogâmicas perdem vigor rapidamente e híbridos entre elas não superam cultivares abertas; a alternativa é… — GBF-006 (Stoskopf 1993), p. 309–312
+- CON-0181 [evidencia; experimental] Em seleção recorrente de trevo-de-cheiro Madrid, dois ciclos por progênie S1 aumentaram a produção em 52%, contra 11% em quatro ciclos de seleção mas… — GBF-006 (Stoskopf 1993), p. 335–336
+- CON-0182 [evidencia; experimental] Ótimo de 4–6 genitores numa sintética quando o F1 médio cai ao incluir genitores de menor capacidade combinatória (Kinman & Sprague 1945) — GBF-006 (Stoskopf 1993), p. 319–320 (Fig. 15.6)
+- CON-0184 [evidencia; experimental] Apomixia no capim-buffel: descoberta de planta sexual (1958) permitiu hibridação e cultivar apomítico; modelo de dois genes (AaBb sexual, B epistátic… — GBF-006 (Stoskopf 1993), p. 430–433 (Fig. 20.6)
+- CON-0189 [conceito; interpretacao] Peculiaridades do melhoramento de forrageiras: domesticação recente, alogamia e autoincompatibilidade, flores pequenas, apomixia, baixa produção de s… — GBF-007 (Poehlman 1995), p. 387–388
+- CON-0191 [conceito; interpretacao] Cultivar sintética (strain building, Jenkin, Aberystwyth, 1931) é o método mais usado em forrageiras; cultivar composta (mistura mantida por poliniza… — GBF-007 (Poehlman 1995), p. 402–405
+- CON-0192 [conceito; interpretacao] Avaliação de clones por progênie S1 tem substituído o policruzamento por ser mais rápida e barata, mas não mede capacidade de combinação — GBF-007 (Poehlman 1995), p. 403 (Fig. 20.14)
+- CON-0197 [controversia; interpretacao] Sintéticas de autotetraploides (alfafa) sofreriam declínio significativo de vigor na Syn 2 (Acquaah, citando Briggs & Knowles 1967), em contraste com… — GBF-022 (Al-Khayri 2015), p. 145
+- CON-0198 [conceito; interpretacao] Seis tipos de cultivar conforme o sistema reprodutivo: linha pura, polinização aberta, híbrido, clonal, apomítico e multilinha; apomixia é comum em g… — GBF-022 (Al-Khayri 2015), p. 115; 134
+- CON-0199 [evidencia; interpretacao] Duplo-haploides: até 30% da área de trigo de primavera do Canadá com cultivares DH; com seleção por marcadores a atrição é alta (≈1 planta em 1.000 a… — GBF-022 (Al-Khayri 2015), p. 241; 272
 
 **Métodos e equações**
 
@@ -454,6 +543,7 @@ Cada tema reúne as obras (★ = tema principal; ✓ = lida integralmente; ◐ =
 - MET-0060 Decaimento da heterozigosidade sob autofecundação — GBF-008 (Allard 1996); GBF-003 (Allard 1990), p. GBF-008 p. 6; GBF-003 p. 3
 - MET-0064 Recuperação do genoma recorrente no retrocruzamento — GBF-056 (Vishwakarma 2022); GBF-044 (Pratap 2021), p. GBF-056 p. 315–316
 - MET-0087 Tamanho mínimo de F2 para representar todas as recombinações (n genes independentes) — GBF-007 (Poehlman 1995), p. 51 (Tab. 3.2)
+- MET-0088 Fórmula de Wright para desempenho de sintética (F2/Syn 2) — GBF-006 (Stoskopf 1993), p. 319
 
 **Recursos visuais**
 
@@ -486,6 +576,11 @@ Cada tema reúne as obras (★ = tema principal; ✓ = lida integralmente; ◐ =
 - VIS-0159 Figura 3 (GBF-056 (Vishwakarma 2022), p. 316): Seleção de famílias homozigotas com marcador dominante no MABC · uso: referencia_para_autoral
 - VIS-0164 Figura 4 (GBF-047 (Sinha 2021), p. 10): Reduzir t: perfil de produto, GS, SB/RGA, testes em TPE · uso: reproduzivel_com_atribuicao
 - VIS-0211 Tabela 2.2 (GBF-006 (Stoskopf 1993), p. 29): Consequências da autogamia e alogamia: homozigose, gametas, depressão endogâmica, autoincompatibilidade · uso: referencia_para_autoral
+- VIS-0229 Figura; Tabela 15.3; 15.4; 15.1 (GBF-006 (Stoskopf 1993), p. 313–315): Viveiros-fonte de leguminosas e gramíneas, gaiolas de isolamento com abelhas e esquema Syn 0–Syn 4 de produção de semen… · uso: adaptar
+- VIS-0230 Figura 15.6; 15.7 (GBF-006 (Stoskopf 1993), p. 320–321): Desempenho de sintéticas em função do número de genitores e do rendimento dos genitores (Kinman & Sprague 1945) · uso: referencia_para_autoral
+- VIS-0232 Figura 16.4; 16.5 (GBF-006 (Stoskopf 1993), p. 337–338): Quatro tipos de seleção recorrente em perenes (planta individual, genotípica, famílias, dentro de famílias) · uso: referencia_para_autoral
+- VIS-0236 Figura 10.9; 20.14 (GBF-007 (Poehlman 1995), p. 194; 404): Fluxogramas de cultivar sintética por progênie de policruzamento e por desempenho S1 · uso: referencia_para_autoral
+- VIS-0240 Figura 5.12 (GBF-022 (Al-Khayri 2015), p. 148): Passos gerais para melhorar espécies apomíticas com floração (P1 × P2 → F1 → plantas espaçadas → ensaios) · uso: referencia_para_autoral
 
 **Casos**
 
@@ -504,11 +599,16 @@ Cada tema reúne as obras (★ = tema principal; ✓ = lida integralmente; ◐ =
 - CAS-0049 *Milho QPM (opaque2)* — Recuperação do genoma recorrente: 95,75% de RPG em RC2F1 (GBF-056 (Vishwakarma 2022), 317)
 - CAS-0054 🌾 *Echinochloa esculenta (Almora, Índia)* — Tipos sem aristas para duplo propósito: Segregantes sem aristas, 120–148 cm, panícula 27,5–35 cm (sem estatística) (GBF-043 (Joshi 2021), 26; Fig. 3.1)
 - CAS-0070 *Quinoa e amaranto (Peru)* — Melhoramento de conservação de espécies negligenciadas: Ganho de 8,75% (24 compostos de quinoa) e 8,17% (14 de amaranto) em 2 anos; 11,3% e 10,4% em landraces Negras e Chullpi em 3 cicl… (GBF-022 (Al-Khayri 2015), cap. 2, seção 2.3.3)
+- CAS-0072 *Hordeum vulgare (populações compostas CC II)* — Seleção natural sob cultivo melhora produtividade?: Produtividade aumentou a ~95% do ritmo dos melhores cultivares; mais sementes por planta; desequilíbrio de ligação adaptativo; re… (GBF-004 (Harlan 1992), 128–129)
+- CAS-0074 🌾 *Forrageiras (alfafa, trevo ladino, capim-chorão, bermuda, pangola)* — Origem de cultivares forrageiros: Coastal bermuda = híbrido casual de viveiro; Greenfield = seleção espontânea; pangola = híbrido estéril natural (GBF-004 (Harlan 1992), 131)
+- CAS-0078 🌾 *Melilotus officinalis cv. Madrid* — Eficiência da seleção recorrente em forrageira: +52% em 2 ciclos (S1) vs +11% em 4 ciclos (massal) (GBF-006 (Stoskopf 1993), 335–336)
+- CAS-0079 🌾 *Cenchrus ciliaris (capim-buffel)* — Melhorar espécie apomítica obrigatória: Cultivar apomítico verdadeiro (Taliaferro & Bashaw 1966); segregação 3 apomíticas : 5 sexuais (GBF-006 (Stoskopf 1993), 430–433)
+- CAS-0080 🌾 *Medicago sativa* — Desenvolver cultivar sintética resistente a Phytophthora: Roteiro em 4 etapas até Syn 1 comercial (GBF-006 (Stoskopf 1993), 312–315)
 
 <a id="t08"></a>
 ## 08 — Hibridação, heterose e capacidade de combinação
 
-**Obras:** [GBF-001](../01_fichas/GBF-001.md)✓ Allard 1964; [GBF-005](../01_fichas/GBF-005.md)✓ Pulcinelli 1992; [GBF-008](../01_fichas/GBF-008.md)✓ Allard 1996; [GBF-009](../01_fichas/GBF-009.md)✓ Allard 1999; [GBF-015](../01_fichas/GBF-015.md)✓ Hallauer 2011; [GBF-017](../01_fichas/GBF-017.md)★✓ DoVale 2012; [GBF-020](../01_fichas/GBF-020.md)★✓ Nardino 2013; [GBF-029](../01_fichas/GBF-029.md)★✓ van Ginkel 2018; [GBF-030](../01_fichas/GBF-030.md)✓ Wallace 2018; [GBF-036](../01_fichas/GBF-036.md)✓ Liu 2020; [GBF-039](../01_fichas/GBF-039.md)✓ Bernardo 2021; [GBF-044](../01_fichas/GBF-044.md)✓ Pratap 2021; [GBF-046](../01_fichas/GBF-046.md)✓ Resende 2021; [GBF-049](../01_fichas/GBF-049.md)✓ Varshney 2021; [GBF-064](../01_fichas/GBF-064.md)✓ Caradus 2024
+**Obras:** [GBF-001](../01_fichas/GBF-001.md)✓ Allard 1964; [GBF-005](../01_fichas/GBF-005.md)✓ Pulcinelli 1992; [GBF-006](../01_fichas/GBF-006.md)✓ Stoskopf 1993; [GBF-008](../01_fichas/GBF-008.md)✓ Allard 1996; [GBF-009](../01_fichas/GBF-009.md)✓ Allard 1999; [GBF-015](../01_fichas/GBF-015.md)✓ Hallauer 2011; [GBF-017](../01_fichas/GBF-017.md)★✓ DoVale 2012; [GBF-020](../01_fichas/GBF-020.md)★✓ Nardino 2013; [GBF-029](../01_fichas/GBF-029.md)★✓ van Ginkel 2018; [GBF-030](../01_fichas/GBF-030.md)✓ Wallace 2018; [GBF-036](../01_fichas/GBF-036.md)✓ Liu 2020; [GBF-039](../01_fichas/GBF-039.md)✓ Bernardo 2021; [GBF-044](../01_fichas/GBF-044.md)✓ Pratap 2021; [GBF-046](../01_fichas/GBF-046.md)✓ Resende 2021; [GBF-049](../01_fichas/GBF-049.md)✓ Varshney 2021; [GBF-064](../01_fichas/GBF-064.md)✓ Caradus 2024
 
 **Conceitos e evidências**
 
@@ -528,6 +628,16 @@ Cada tema reúne as obras (★ = tema principal; ✓ = lida integralmente; ◐ =
 - CON-0119 [conceito; interpretacao] Em ensaios multiambientes, efeitos de genótipos (e CGC/CEC) devem ser testados contra a interação com ambientes, não contra o resíduo médio — GBF-020 (Nardino 2013), p. 42
 - CON-0130 [conceito; interpretacao] Heterose estimada por h/m a partir de gerações avançadas (sem F1 no ensaio) é extrapolação e fica viesada quando os desvios do modelo (epistasia) são… — GBF-005 (Pulcinelli 1992), p. 65;68
 - CON-0150 [evidencia; interpretacao] Em buffelgrass (Cenchrus ciliaris), apomítico obrigatório, três híbridos apomíticos foram lançados como cultivares (Bashaw 1962, 1980): apomixia fixa… — GBF-006 (Stoskopf 1993), p. 44
+- CON-0158 [conceito; interpretacao] Sistema de pools gênicos (Harlan & de Wet 1971): GP-1 = espécie biológica (cruzamento fácil, híbridos férteis); GP-2 = espécies que cruzam com barrei… — GBF-004 (Harlan 1992), p. 106–110
+- CON-0168 [conceito; hipotese] Ciclos de diferenciação-hibridação dependem do tamponamento genético: curto (cevada), médio (milho), longo (trigo), muito longo (cana, Bothriochloa-D… — GBF-004 (Harlan 1992), p. 125–126 (Fig. 6-1)
+- CON-0174 [evidencia; interpretacao] Johnson grass (capim-massambará) provavelmente surgiu de S. halepense mediterrâneo × sorgos africanos: triploides retrocruzados com S. halepense gera… — GBF-002 (Harlan 1976), p. 460–461
+- CON-0180 [conceito; interpretacao] Em forrageiras alógamas perenes, linhagens endogâmicas perdem vigor rapidamente e híbridos entre elas não superam cultivares abertas; a alternativa é… — GBF-006 (Stoskopf 1993), p. 309–312
+- CON-0182 [evidencia; experimental] Ótimo de 4–6 genitores numa sintética quando o F1 médio cai ao incluir genitores de menor capacidade combinatória (Kinman & Sprague 1945) — GBF-006 (Stoskopf 1993), p. 319–320 (Fig. 15.6)
+- CON-0183 [evidencia; interpretacao] Autotetraploides chegam à homozigose muito mais devagar que diploides, mas a depressão endogâmica em alfafa, cornichão e batata é igual ou maior, exp… — GBF-006 (Stoskopf 1993), p. 266–268; 323 (Tab. 15.2)
+- CON-0187 [evidencia; experimental] Transferência de apomixia de Pennisetum squamulatum (2n=54) para milheto: apomixia só nos retrocruzamentos com F1 apomítico como genitor masculino, s… — GBF-006 (Stoskopf 1993), p. 433 (Fig. 20.7)
+- CON-0192 [conceito; interpretacao] Avaliação de clones por progênie S1 tem substituído o policruzamento por ser mais rápida e barata, mas não mede capacidade de combinação — GBF-007 (Poehlman 1995), p. 403 (Fig. 20.14)
+- CON-0193 [conceito; interpretacao] Quatro formas de explorar heterose em forrageiras: propagação vegetativa de F1 (Coastal), F1 com CMS sem restauração (sudão, milheto), F1 de clones a… — GBF-007 (Poehlman 1995), p. 405–406
+- CON-0197 [controversia; interpretacao] Sintéticas de autotetraploides (alfafa) sofreriam declínio significativo de vigor na Syn 2 (Acquaah, citando Briggs & Knowles 1967), em contraste com… — GBF-022 (Al-Khayri 2015), p. 145
 
 **Métodos e equações**
 
@@ -539,6 +649,7 @@ Cada tema reúne as obras (★ = tema principal; ✓ = lida integralmente; ◐ =
 - MET-0071 Dialelo parcial entre dois grupos (Griffing IV adaptado, múltiplos ambientes) — GBF-020 (Nardino 2013), p. 39-40
 - MET-0079 Médias de gerações com teste conjunto de escala (Mather & Jinks) — GBF-005 (Pulcinelli 1992), p. 47-52
 - MET-0083 Fatorial interpopulacional desbalanceado por REML/BLUP (CGC por grupo e CEC) — GBF-017 (DoVale 2012), p. 387
+- MET-0088 Fórmula de Wright para desempenho de sintética (F2/Syn 2) — GBF-006 (Stoskopf 1993), p. 319
 
 **Recursos visuais**
 
@@ -559,6 +670,12 @@ Cada tema reúne as obras (★ = tema principal; ✓ = lida integralmente; ◐ =
 - VIS-0192 Tabela 13-16 (GBF-005 (Pulcinelli 1992), p. 68-72): Estimativas de m, d, h, R² e médias observadas × preditas (produção e proteína, 2 citoplasmas) · uso: referencia_para_autoral
 - VIS-0196 Tabela 1 (GBF-017 (DoVale 2012), p. 388): LRT para CGC (GI, GII) e CEC, h²a, h²g, σ²d/σ²a, médias e CV em baixo e alto N (41 híbridos de milho) · uso: referencia_para_autoral
 - VIS-0198 Figura 1 (GBF-017 (DoVale 2012), p. 391): Quadrantes de CGC de MPS × EAN em baixo e alto N para 14 linhagens · uso: referencia_para_autoral
+- VIS-0216 Figura 5-1 (GBF-004 (Harlan 1992), p. 109): Esquema dos pools gênicos primário, secundário e terciário (de Harlan & de Wet 1971) · uso: referencia_para_autoral
+- VIS-0217 Figura 5-2 (GBF-004 (Harlan 1992), p. 110): Pools gênicos do trigo (GP-2 com Aegilops, Secale, Haynaldia, Agropyron spp., Hordeum vulgare; GP-3 com Agropyron e Ely… · uso: referencia_para_autoral
+- VIS-0230 Figura 15.6; 15.7 (GBF-006 (Stoskopf 1993), p. 320–321): Desempenho de sintéticas em função do número de genitores e do rendimento dos genitores (Kinman & Sprague 1945) · uso: referencia_para_autoral
+- VIS-0233 Tabela 12.5; 12.6; 15.2 (GBF-006 (Stoskopf 1993), p. 266–268; 323): Aproximação ao equilíbrio e à homozigose em autotetraploides; interações alélicas em sintéticas de 4 clones · uso: adaptar
+- VIS-0234 Figura 17.5 (GBF-006 (Stoskopf 1993), p. 358): Segregação cromossômica em híbridos diploides e tetraploides de Lolium perenne × L. multiflorum · uso: referencia_para_autoral
+- VIS-0236 Figura 10.9; 20.14 (GBF-007 (Poehlman 1995), p. 194; 404): Fluxogramas de cultivar sintética por progênie de policruzamento e por desempenho S1 · uso: referencia_para_autoral
 
 **Casos**
 
@@ -571,6 +688,10 @@ Cada tema reúne as obras (★ = tema principal; ✓ = lida integralmente; ◐ =
 - CAS-0062 *Soja (PI408043 × PI374221)* — Ação gênica para proteína e produção: Proteína: d=1,40, h n.s., R² 0,99 (cit. D); produção: h significativo, heterose extrapolada 57,8–83,7%; r produção×proteína ≈ −0,… (GBF-005 (Pulcinelli 1992), Tab. 7–16; p.63-72)
 - CAS-0063 *Milho (41 híbridos; linhagens UFV)* — Controle genético da eficiência no uso de N: CGC do grupo II significativa; CEC não significativa; rg(MPS,EUN)=1,00 (algébrico); interação híbrido × N significativa com híbri… (GBF-017 (DoVale 2012), Tab. 1–3; p.388-390)
 - CAS-0069 🌾 *Cenchrus ciliaris (buffelgrass)* — Usar apomixia para fixar heterose: Três híbridos apomíticos lançados como cultivares (Bashaw 1962, 1980) (GBF-006 (Stoskopf 1993), 44)
+- CAS-0076 🌾 *Sorghum halepense × S. bicolor* — Origem de uma daninha/forrageira poliploide: Triploides retrocruzados geram tetraploides agressivos; Johnson grass provavelmente originado assim (GBF-002 (Harlan 1976), 460–461)
+- CAS-0082 🌾 *Melilotus alba × M. dentata* — Reduzir cumarina (doença hemorrágica em animais): Dois genes de baixa cumarina transferidos; cultivares melhorados (GBF-007 (Poehlman 1995), 413)
+- CAS-0083 🌾 *Lolium multiflorum × L. perenne; Lolium × Festuca pratensis* — Combinar caracteres de espécies diploides: Cultivares alotetraploides propagados por semente (GBF-007 (Poehlman 1995), 406)
+- CAS-0084 🌾 *Cynodon dactylon Coastal; Pennisetum Gahi 1* — Explorar heterose em forrageiras: Coastal plantado por mudas em grandes áreas; Gahi 1 não pode ser rotulado "híbrido" (lei exige ≥95%) (GBF-007 (Poehlman 1995), 398; 405–406)
 
 <a id="t09"></a>
 ## 09 — Experimentação e avaliação de genótipos
@@ -603,6 +724,7 @@ Cada tema reúne as obras (★ = tema principal; ✓ = lida integralmente; ◐ =
 - CON-0126 [conceito; interpretacao] Testar correlações entre genótipos usando o número de parcelas (n = 324) como n é pseudorreplicação; o n efetivo é o número de genótipos (27) — GBF-024 (Nardino 2015), p. 71;83
 - CON-0135 [evidencia; experimental] Ganhos de produtividade validados em ensaios multilocais costumam ser de 1–5% por geração; no programa da Corteva, 22 de 1.671 genes (≈1%) passaram d… — GBF-062 (Khaipho-Burch 2023), p. 470
 - CON-0154 [conceito; interpretacao] Seleção descentralizada (seleção no ambiente-alvo; Simmonds 1984) com delineamento mãe-e-bebê e melhoramento participativo; princípios para espécies… — GBF-022 (Al-Khayri 2015), p. 25–62 (seção 2.2)
+- CON-0189 [conceito; interpretacao] Peculiaridades do melhoramento de forrageiras: domesticação recente, alogamia e autoincompatibilidade, flores pequenas, apomixia, baixa produção de s… — GBF-007 (Poehlman 1995), p. 387–388
 
 **Métodos e equações**
 
@@ -670,7 +792,7 @@ Cada tema reúne as obras (★ = tema principal; ✓ = lida integralmente; ◐ =
 <a id="t10"></a>
 ## 10 — Parâmetros genéticos e ganhos de seleção
 
-**Obras:** [GBF-014](../01_fichas/GBF-014.md)✓ Valle 2009; [GBF-017](../01_fichas/GBF-017.md)✓ DoVale 2012; [GBF-018](../01_fichas/GBF-018.md)★✓ Silva 2012; [GBF-020](../01_fichas/GBF-020.md)✓ Nardino 2013; [GBF-024](../01_fichas/GBF-024.md)✓ Nardino 2015; [GBF-032](../01_fichas/GBF-032.md)✓ Bernardo 2020; [GBF-034](../01_fichas/GBF-034.md)★✓ Cooper 2020; [GBF-041](../01_fichas/GBF-041.md)✓ Cruz 2021; [GBF-042](../01_fichas/GBF-042.md)✓ Maranna 2021; [GBF-046](../01_fichas/GBF-046.md)✓ Resende 2021; [GBF-047](../01_fichas/GBF-047.md)★✓ Sinha 2021; [GBF-050](../01_fichas/GBF-050.md)✓ Yan 2021; [GBF-051](../01_fichas/GBF-051.md)★✓ Bernardo 2022; [GBF-053](../01_fichas/GBF-053.md)✓ Resende 2022; [GBF-057](../01_fichas/GBF-057.md)★✓ Alvino 2023; [GBF-058](../01_fichas/GBF-058.md)✓ Bassi 2023; [GBF-063](../01_fichas/GBF-063.md)✓ Ragalzi 2023; [GBF-065](../01_fichas/GBF-065.md)✓ dos Santos 2024
+**Obras:** [GBF-006](../01_fichas/GBF-006.md)✓ Stoskopf 1993; [GBF-007](../01_fichas/GBF-007.md)✓ Poehlman 1995; [GBF-014](../01_fichas/GBF-014.md)✓ Valle 2009; [GBF-017](../01_fichas/GBF-017.md)✓ DoVale 2012; [GBF-018](../01_fichas/GBF-018.md)★✓ Silva 2012; [GBF-020](../01_fichas/GBF-020.md)✓ Nardino 2013; [GBF-024](../01_fichas/GBF-024.md)✓ Nardino 2015; [GBF-032](../01_fichas/GBF-032.md)✓ Bernardo 2020; [GBF-034](../01_fichas/GBF-034.md)★✓ Cooper 2020; [GBF-041](../01_fichas/GBF-041.md)✓ Cruz 2021; [GBF-042](../01_fichas/GBF-042.md)✓ Maranna 2021; [GBF-046](../01_fichas/GBF-046.md)✓ Resende 2021; [GBF-047](../01_fichas/GBF-047.md)★✓ Sinha 2021; [GBF-050](../01_fichas/GBF-050.md)✓ Yan 2021; [GBF-051](../01_fichas/GBF-051.md)★✓ Bernardo 2022; [GBF-053](../01_fichas/GBF-053.md)✓ Resende 2022; [GBF-057](../01_fichas/GBF-057.md)★✓ Alvino 2023; [GBF-058](../01_fichas/GBF-058.md)✓ Bassi 2023; [GBF-063](../01_fichas/GBF-063.md)✓ Ragalzi 2023; [GBF-065](../01_fichas/GBF-065.md)✓ dos Santos 2024
 
 **Conceitos e evidências**
 
@@ -702,6 +824,11 @@ Cada tema reúne as obras (★ = tema principal; ✓ = lida integralmente; ◐ =
 - CON-0127 [conceito; interpretacao] Se a estimativa de σ²G de um caráter for ≤ 0, a correlação genotípica com esse caráter é indefinida e não deve ser apresentada — GBF-024 (Nardino 2015), p. 82-83
 - CON-0133 [conceito; interpretacao] Correlações entre variáveis que compartilham um termo (razões e produtos) são parcialmente ou totalmente espúrias: em dose fixa de N, EUN = MPS/Napl… — GBF-017 (DoVale 2012), p. 388-390
 - CON-0138 [conceito; interpretacao] Para um conjunto fixo de cultivares, "H²" é um coeficiente de determinação genotípico, não uma herdabilidade de população — GBF-057 (Alvino 2023), p. 130
+- CON-0161 [conceito; interpretacao] Seleção automática ao colher e semear sementes produz a síndrome de domesticação (indeiscência, crescimento determinado, sementes maiores, perda de d… — GBF-004 (Harlan 1992), p. 118 (Tab. 6-1)
+- CON-0162 [evidencia; experimental] Populações compostas de cevada (CC II: 28 genitores, 378 cruzamentos, 1928) avançadas 60 gerações sem seleção deliberada aumentaram a produtividade a… — GBF-004 (Harlan 1992), p. 128–129
+- CON-0181 [evidencia; experimental] Em seleção recorrente de trevo-de-cheiro Madrid, dois ciclos por progênie S1 aumentaram a produção em 52%, contra 11% em quatro ciclos de seleção mas… — GBF-006 (Stoskopf 1993), p. 335–336
+- CON-0188 [controversia; interpretacao] Erro numérico no exemplo de herdabilidade realizada: média observada dada como 2.100 g, mas o cálculo usa 2.165 g (19,2%); com 2.100 g seria 8,3% — GBF-006 (Stoskopf 1993), p. 129
+- CON-0190 [conceito; interpretacao] Em culturas clonais ou apomíticas usa-se h² no sentido amplo para prever o avanço genético, porque a propagação assexuada transmite toda a variância… — GBF-007 (Poehlman 1995), p. 75–76
 
 **Métodos e equações**
 
@@ -732,6 +859,8 @@ Cada tema reúne as obras (★ = tema principal; ✓ = lida integralmente; ◐ =
 - MET-0073 Análise de trilha (Wright) e trilha em crista — GBF-020 (Nardino 2013), p. 71-73
 - MET-0074 Componentes entre/dentro de famílias com testemunhas intercalares — GBF-024 (Nardino 2015), p. 31-32
 - MET-0077 Correlações fenotípica, genotípica e ambiental via produtos médios — GBF-024 (Nardino 2015), p. 71
+- MET-0089 Resposta esperada à seleção e herdabilidade realizada — GBF-006 (Stoskopf 1993), p. 128–129 (Fig. 5.2)
+- MET-0090 Avanço genético esperado (Gs) — GBF-007 (Poehlman 1995), p. 76
 
 **Recursos visuais**
 
@@ -771,6 +900,8 @@ Cada tema reúne as obras (★ = tema principal; ✓ = lida integralmente; ◐ =
 - VIS-0185 Tabela 4.6-4.7 (GBF-024 (Nardino 2015), p. 82-83): ANOVA conjunta de 12 caracteres e matriz rP/rG/rE (27 híbridos, 4 ambientes) · uso: referencia_para_autoral
 - VIS-0197 Tabela 3 (GBF-017 (DoVale 2012), p. 390): Correlações genotípicas entre MPS, raízes, EAN, EUtN e EUN em baixo/alto N · uso: referencia_para_autoral
 - VIS-0200 Tabela 3 (GBF-057 (Alvino 2023), p. 131-134): Efeitos diretos e indiretos fenotípicos, genotípicos e ambientais de 12 variáveis sobre GY (8 cultivares; crista k=0,07) · uso: referencia_para_autoral
+- VIS-0219 Tabela 6-1 (GBF-004 (Harlan 1992), p. 118): Síndromes de adaptação por seleção automática em cereais (de Harlan et al. 1973) · uso: adaptar
+- VIS-0232 Figura 16.4; 16.5 (GBF-006 (Stoskopf 1993), p. 337–338): Quatro tipos de seleção recorrente em perenes (planta individual, genotípica, famílias, dentro de famílias) · uso: referencia_para_autoral
 
 **Casos**
 
@@ -788,6 +919,8 @@ Cada tema reúne as obras (★ = tema principal; ✓ = lida integralmente; ◐ =
 - CAS-0057 *Milho (107 famílias S1 de crioulos do RS)* — Variabilidade para pré-melhoramento: Variância genética dentro > entre em todos os caracteres; h² entre 0,27 (NF)–0,98 (DFM); h² dentro 0,74–1,00 (GBF-024 (Nardino 2015), Tab. 2.2; p.34)
 - CAS-0059 *Milho (27 híbridos KSP)* — Seleção indireta para rendimento: 57 rP, 58 rG e 38 rE significativos de 66 pares; QMG(RG) < QME torna rG de RG indefinidas (GBF-024 (Nardino 2015), Tab. 4.6–4.7; p.82-83)
 - CAS-0064 *Feijão-caupi (8 cultivares, Pombal-PB)* — Seleção indireta para produtividade no semiárido: PP com efeito direto genotípico 0,98; H² de GY 0,77; trilha genotípica indefinida (8 genótipos, 12 variáveis, r(FL,DAFFH)=−1) (GBF-057 (Alvino 2023), Tab. 1–3; p.130-134)
+- CAS-0072 *Hordeum vulgare (populações compostas CC II)* — Seleção natural sob cultivo melhora produtividade?: Produtividade aumentou a ~95% do ritmo dos melhores cultivares; mais sementes por planta; desequilíbrio de ligação adaptativo; re… (GBF-004 (Harlan 1992), 128–129)
+- CAS-0078 🌾 *Melilotus officinalis cv. Madrid* — Eficiência da seleção recorrente em forrageira: +52% em 2 ciclos (S1) vs +11% em 4 ciclos (massal) (GBF-006 (Stoskopf 1993), 335–336)
 
 <a id="t11"></a>
 ## 11 — Seleção multicaracteres, índices e ideótipos
@@ -809,6 +942,7 @@ Cada tema reúne as obras (★ = tema principal; ✓ = lida integralmente; ◐ =
 - CON-0127 [conceito; interpretacao] Se a estimativa de σ²G de um caráter for ≤ 0, a correlação genotípica com esse caráter é indefinida e não deve ser apresentada — GBF-024 (Nardino 2015), p. 82-83
 - CON-0131 [evidencia; interpretacao] Em híbridos de milho, a distância do último nó à 1ª ramificação do pendão (DUN) teve a maior associação negativa com rendimento (rG = −0,68; efeito d… — GBF-020 (Nardino 2013), p. 75;81
 - CON-0137 [conceito; interpretacao] Análise de trilha genotípica com nº de variáveis ≥ nº de genótipos, ou com variáveis redundantes (transformações lineares), é indefinida; a crista ap… — GBF-057 (Alvino 2023), p. 129-134
+- CON-0194 [evidencia; interpretacao] Produção de forragem e de semente são frequentemente antagônicas; seleção para autodesarme em alfafa levou à endogamia e reduziu a produção de sement… — GBF-007 (Poehlman 1995), p. 407–408
 
 **Métodos e equações**
 
@@ -1008,7 +1142,7 @@ Cada tema reúne as obras (★ = tema principal; ✓ = lida integralmente; ◐ =
 <a id="t14"></a>
 ## 14 — Marcadores moleculares e mapeamento genético
 
-**Obras:** [GBF-008](../01_fichas/GBF-008.md)✓ Allard 1996; [GBF-009](../01_fichas/GBF-009.md)✓ Allard 1999; [GBF-011](../01_fichas/GBF-011.md)✓ Ramalho 2004; [GBF-019](../01_fichas/GBF-019.md)✓ Breseghello 2013; [GBF-023](../01_fichas/GBF-023.md)✓ Lee 2015; [GBF-028](../01_fichas/GBF-028.md)✓ Pereira 2018; [GBF-030](../01_fichas/GBF-030.md)✓ Wallace 2018; [GBF-033](../01_fichas/GBF-033.md)✓ Bernardo 2020; [GBF-035](../01_fichas/GBF-035.md)✓ Kim 2020; [GBF-037](../01_fichas/GBF-037.md)✓ Nawaz 2020; [GBF-044](../01_fichas/GBF-044.md)✓ Pratap 2021; [GBF-049](../01_fichas/GBF-049.md)★✓ Varshney 2021; [GBF-055](../01_fichas/GBF-055.md)✓ Sussmilch 2022; [GBF-056](../01_fichas/GBF-056.md)★✓ Vishwakarma 2022; [GBF-060](../01_fichas/GBF-060.md)★✓ Cortés 2023; [GBF-061](../01_fichas/GBF-061.md)✓ Cortés 2023; [GBF-067](../01_fichas/GBF-067.md)✓ Ramalho 2025
+**Obras:** [GBF-008](../01_fichas/GBF-008.md)✓ Allard 1996; [GBF-009](../01_fichas/GBF-009.md)✓ Allard 1999; [GBF-011](../01_fichas/GBF-011.md)✓ Ramalho 2004; [GBF-019](../01_fichas/GBF-019.md)✓ Breseghello 2013; [GBF-022](../01_fichas/GBF-022.md)✓ Al-Khayri 2015; [GBF-023](../01_fichas/GBF-023.md)✓ Lee 2015; [GBF-028](../01_fichas/GBF-028.md)✓ Pereira 2018; [GBF-030](../01_fichas/GBF-030.md)✓ Wallace 2018; [GBF-033](../01_fichas/GBF-033.md)✓ Bernardo 2020; [GBF-035](../01_fichas/GBF-035.md)✓ Kim 2020; [GBF-037](../01_fichas/GBF-037.md)✓ Nawaz 2020; [GBF-044](../01_fichas/GBF-044.md)✓ Pratap 2021; [GBF-049](../01_fichas/GBF-049.md)★✓ Varshney 2021; [GBF-055](../01_fichas/GBF-055.md)✓ Sussmilch 2022; [GBF-056](../01_fichas/GBF-056.md)★✓ Vishwakarma 2022; [GBF-060](../01_fichas/GBF-060.md)★✓ Cortés 2023; [GBF-061](../01_fichas/GBF-061.md)✓ Cortés 2023; [GBF-067](../01_fichas/GBF-067.md)✓ Ramalho 2025
 
 **Conceitos e evidências**
 
@@ -1025,6 +1159,8 @@ Cada tema reúne as obras (★ = tema principal; ✓ = lida integralmente; ◐ =
 - CON-0108 [conceito; revisao] A MAS é eficaz para poucos genes de efeito grande; para caracteres poligênicos, a GS usa todos os marcadores sem teste de significância — GBF-035 (Kim 2020); GBF-056 (Vishwakarma 2022), p. GBF-035 p. 10; GBF-056 p. 320–321
 - CON-0141 [conceito; interpretacao] Marcadores de mapeamento (QTL, GWAS) exigem validação (mapeamento fino, expressão, painéis independentes) por causa de falsos positivos de comparaçõe… — GBF-060 (Cortés 2023), p. 5
 - CON-0142 [conceito; interpretacao] Camadas ômicas (genoma → transcriptoma → proteoma → metaboloma → fenoma → enviroma) e o "triângulo" genômica–fenômica–envirômica como base de integra… — GBF-061 (Cortés 2023), p. 1;5
+- CON-0199 [evidencia; interpretacao] Duplo-haploides: até 30% da área de trigo de primavera do Canadá com cultivares DH; com seleção por marcadores a atrição é alta (≈1 planta em 1.000 a… — GBF-022 (Al-Khayri 2015), p. 241; 272
+- CON-0201 [conceito; interpretacao] Melhoramento assistido por marcadores (MAS, MABC, MAGP, MARS, seleção genômica) complementa, mas não substitui, o melhoramento convencional — GBF-022 (Al-Khayri 2015), p. 431; 465
 
 **Métodos e equações**
 
@@ -1054,6 +1190,7 @@ Cada tema reúne as obras (★ = tema principal; ✓ = lida integralmente; ◐ =
 - VIS-0160 Tabela 1 (GBF-056 (Vishwakarma 2022), p. 323–327): Cultivares lançadas por MAS e piramidação no mundo (arroz, milheto, soja, cevada, tomate, milho, trigo) · uso: referencia_para_autoral
 - VIS-0203 Tabela 1 (GBF-060 (Cortés 2023), p. 2-4): Tipologia de 31 estudos: caracterização, mapeamento, validação funcional, transgenia, mutagênese, introgressão · uso: reproduzivel_com_atribuicao
 - VIS-0204 Figura 1 (GBF-061 (Cortés 2023), p. 5): Camadas ômicas (genoma → transcriptoma → proteoma → metaboloma → fenoma → enviroma) e integração multiômica · uso: reproduzivel_com_atribuicao
+- VIS-0239 Tabela 15.1 (GBF-022 (Al-Khayri 2015), p. 436): Comparação de RFLP, RAPD, AFLP, SSR e SNP (abundância, cobertura, herança, custo etc.) · uso: adaptar
 
 **Casos**
 
@@ -1094,6 +1231,7 @@ Cada tema reúne as obras (★ = tema principal; ✓ = lida integralmente; ◐ =
 - CON-0110 [conceito; revisao] Organizar inovações pelos componentes da equação do melhorista (σ²g, i, h²/r, t) dá um quadro integrador para ensino e planejamento — GBF-047 (Sinha 2021), p. 2; 7–10
 - CON-0113 [evidencia; experimental] Genes de desenvolvimento são pleiotrópicos (≥23 locos pleiotrópicos em GWAS de 84 caracteres), o que limita o melhoramento por design racional — GBF-036 (Liu 2020), p. 692
 - CON-0141 [conceito; interpretacao] Marcadores de mapeamento (QTL, GWAS) exigem validação (mapeamento fino, expressão, painéis independentes) por causa de falsos positivos de comparaçõe… — GBF-060 (Cortés 2023), p. 5
+- CON-0201 [conceito; interpretacao] Melhoramento assistido por marcadores (MAS, MABC, MAGP, MARS, seleção genômica) complementa, mas não substitui, o melhoramento convencional — GBF-022 (Al-Khayri 2015), p. 431; 465
 
 **Métodos e equações**
 
@@ -1172,7 +1310,7 @@ Cada tema reúne as obras (★ = tema principal; ✓ = lida integralmente; ◐ =
 <a id="t17"></a>
 ## 17 — Biotecnologia e edição gênica
 
-**Obras:** [GBF-011](../01_fichas/GBF-011.md)✓ Ramalho 2004; [GBF-023](../01_fichas/GBF-023.md)✓ Lee 2015; [GBF-031](../01_fichas/GBF-031.md)✓ Bailey-Serres 2019; [GBF-036](../01_fichas/GBF-036.md)✓ Liu 2020; [GBF-038](../01_fichas/GBF-038.md)✓ Turner-Hissong 2020; [GBF-048](../01_fichas/GBF-048.md)✓ Swarup 2021; [GBF-049](../01_fichas/GBF-049.md)✓ Varshney 2021; [GBF-054](../01_fichas/GBF-054.md)✓ Sharma 2022; [GBF-059](../01_fichas/GBF-059.md)✓ Bouton 2023; [GBF-060](../01_fichas/GBF-060.md)✓ Cortés 2023; [GBF-062](../01_fichas/GBF-062.md)✓ Khaipho-Burch 2023; [GBF-064](../01_fichas/GBF-064.md)★✓ Caradus 2024; [GBF-067](../01_fichas/GBF-067.md)✓ Ramalho 2025
+**Obras:** [GBF-011](../01_fichas/GBF-011.md)✓ Ramalho 2004; [GBF-022](../01_fichas/GBF-022.md)✓ Al-Khayri 2015; [GBF-023](../01_fichas/GBF-023.md)✓ Lee 2015; [GBF-031](../01_fichas/GBF-031.md)✓ Bailey-Serres 2019; [GBF-036](../01_fichas/GBF-036.md)✓ Liu 2020; [GBF-038](../01_fichas/GBF-038.md)✓ Turner-Hissong 2020; [GBF-048](../01_fichas/GBF-048.md)✓ Swarup 2021; [GBF-049](../01_fichas/GBF-049.md)✓ Varshney 2021; [GBF-054](../01_fichas/GBF-054.md)✓ Sharma 2022; [GBF-059](../01_fichas/GBF-059.md)✓ Bouton 2023; [GBF-060](../01_fichas/GBF-060.md)✓ Cortés 2023; [GBF-062](../01_fichas/GBF-062.md)✓ Khaipho-Burch 2023; [GBF-064](../01_fichas/GBF-064.md)★✓ Caradus 2024; [GBF-067](../01_fichas/GBF-067.md)✓ Ramalho 2025
 
 **Conceitos e evidências**
 
@@ -1183,6 +1321,9 @@ Cada tema reúne as obras (★ = tema principal; ✓ = lida integralmente; ◐ =
 - CON-0113 [evidencia; experimental] Genes de desenvolvimento são pleiotrópicos (≥23 locos pleiotrópicos em GWAS de 84 caracteres), o que limita o melhoramento por design racional — GBF-036 (Liu 2020), p. 692
 - CON-0135 [evidencia; experimental] Ganhos de produtividade validados em ensaios multilocais costumam ser de 1–5% por geração; no programa da Corteva, 22 de 1.671 genes (≈1%) passaram d… — GBF-062 (Khaipho-Burch 2023), p. 470
 - CON-0136 [hipotese; interpretacao] Em culturas elite intensamente selecionadas, variantes de grande efeito favorável em quase todos os ambientes provavelmente já foram fixadas; o argum… — GBF-062 (Khaipho-Burch 2023), p. 471
+- CON-0187 [evidencia; experimental] Transferência de apomixia de Pennisetum squamulatum (2n=54) para milheto: apomixia só nos retrocruzamentos com F1 apomítico como genitor masculino, s… — GBF-006 (Stoskopf 1993), p. 433 (Fig. 20.7)
+- CON-0195 [evidencia; experimental] Endófito da festuca alta aumenta persistência sob estresse, mas a ergovalina causa toxicose em ruminantes; baixa cumarina transferida de Melilotus de… — GBF-007 (Poehlman 1995), p. 410; 413
+- CON-0200 [evidencia; experimental] Intragênese em forrageiras: alfafa com silenciamento de Comt (menos lignina) e azevém-perene com Lpvp1 (tolerância à seca) — GBF-022 (Al-Khayri 2015), p. 355–357 (Tab. 12.3)
 
 **Métodos e equações**
 
@@ -1207,12 +1348,14 @@ Cada tema reúne as obras (★ = tema principal; ✓ = lida integralmente; ◐ =
 - VIS-0195 Quadro Genes and yield (GBF-062 (Khaipho-Burch 2023), p. 473): Gráfico do nº de publicações sobre genes e produtividade (PubMed) por ano, 1990–2020 · uso: referencia_para_autoral
 - VIS-0202 Figura 2 (GBF-037 (Nawaz 2020), p. 3): Caracteres-alvo cercados por melhoramento, engenharia genética, fenômica e genômica · uso: reproduzivel_com_atribuicao
 - VIS-0203 Tabela 1 (GBF-060 (Cortés 2023), p. 2-4): Tipologia de 31 estudos: caracterização, mapeamento, validação funcional, transgenia, mutagênese, introgressão · uso: reproduzivel_com_atribuicao
+- VIS-0241 Tabela 12.3 (GBF-022 (Al-Khayri 2015), p. 357): Aplicações de intragênese em forrageiras perenes (azevém, alfafa) · uso: adaptar
 
 **Casos**
 
 - CAS-0016 *Glycine max* — Transgênico RR: Processo análogo ao método genealógico (GBF-011 (Ramalho 2004), Fig. 1, p. 241–242)
 - CAS-0029 *Milho* — Efeito inesperado de edição: Perda total de função e letalidade de plântulas (GBF-048 (Swarup 2021), 848)
 - CAS-0065 *Milho (Corteva; fonte secundária)* — Validação de transgenes para produtividade: 22 genes (≈1%) passaram do 1º ensaio; zmm28 ≈ +2% (GBF-062 (Khaipho-Burch 2023), p.470)
+- CAS-0082 🌾 *Melilotus alba × M. dentata* — Reduzir cumarina (doença hemorrágica em animais): Dois genes de baixa cumarina transferidos; cultivares melhorados (GBF-007 (Poehlman 1995), 413)
 
 <a id="t18"></a>
 ## 18 — Estresses bióticos e abióticos
@@ -1239,6 +1382,10 @@ Cada tema reúne as obras (★ = tema principal; ✓ = lida integralmente; ◐ =
 - CON-0132 [conceito; interpretacao] A NUE tradicional (ΔY/ΔNf) mede a responsividade ao fertilizante e não é propriedade intrínseca do genótipo; NupE e NCE não são separáveis porque a a… — GBF-052 (Ciampitti 2022), p. 1-2
 - CON-0133 [conceito; interpretacao] Correlações entre variáveis que compartilham um termo (razões e produtos) são parcialmente ou totalmente espúrias: em dose fixa de N, EUN = MPS/Napl… — GBF-017 (DoVale 2012), p. 388-390
 - CON-0134 [controversia; interpretacao] GBF-017 conclui interação "simples" (r de 0,72 a 0,99 entre doses de N), mas a análise conjunta mostra variância de híbridos não significativa e inte… — GBF-017 (DoVale 2012), p. 389
+- CON-0166 [conceito; interpretacao] Genes úteis também estão nas margens climáticas/ecológicas da cultura (sorgo tolerante ao frio na Etiópia; cevadas resistentes do Himalaia), não só n… — GBF-004 (Harlan 1992), p. 152
+- CON-0169 [evidencia; interpretacao] Gramíneas rizomatosas agressivas (cogongrass, kikuyu, Saccharum spontaneum, bermuda, Agropyron repens) estão entre as piores daninhas — várias são ta… — GBF-004 (Harlan 1992), p. 99
+- CON-0174 [evidencia; interpretacao] Johnson grass (capim-massambará) provavelmente surgiu de S. halepense mediterrâneo × sorgos africanos: triploides retrocruzados com S. halepense gera… — GBF-002 (Harlan 1976), p. 460–461
+- CON-0195 [evidencia; experimental] Endófito da festuca alta aumenta persistência sob estresse, mas a ergovalina causa toxicose em ruminantes; baixa cumarina transferida de Melilotus de… — GBF-007 (Poehlman 1995), p. 410; 413
 
 **Métodos e equações**
 
@@ -1270,6 +1417,8 @@ Cada tema reúne as obras (★ = tema principal; ✓ = lida integralmente; ◐ =
 - VIS-0196 Tabela 1 (GBF-017 (DoVale 2012), p. 388): LRT para CGC (GI, GII) e CEC, h²a, h²g, σ²d/σ²a, médias e CV em baixo e alto N (41 híbridos de milho) · uso: referencia_para_autoral
 - VIS-0197 Tabela 3 (GBF-017 (DoVale 2012), p. 390): Correlações genotípicas entre MPS, raízes, EAN, EUtN e EUN em baixo/alto N · uso: referencia_para_autoral
 - VIS-0198 Figura 1 (GBF-017 (DoVale 2012), p. 391): Quadrantes de CGC de MPS × EAN em baixo e alto N para 14 linhagens · uso: referencia_para_autoral
+- VIS-0221 Tabela 4-1 (GBF-004 (Harlan 1992), p. 87): Definições de planta daninha (de Harlan & de Wet 1965) · uso: adaptar
+- VIS-0238 Figura 20.15 (GBF-007 (Poehlman 1995), p. 409): Linhagens de alfafa resistentes e suscetíveis à murcha bacteriana e ao nematoide-do-caule (Nevada) · uso: referencia_para_autoral
 
 **Casos**
 
@@ -1291,7 +1440,7 @@ Cada tema reúne as obras (★ = tema principal; ✓ = lida integralmente; ◐ =
 <a id="t19"></a>
 ## 19 — Melhoramento de plantas forrageiras
 
-**Obras:** [GBF-002](../01_fichas/GBF-002.md)◐ Harlan 1976; [GBF-007](../01_fichas/GBF-007.md)◐ Poehlman 1995; [GBF-012](../01_fichas/GBF-012.md)★✓ Quesenberry 2007; [GBF-014](../01_fichas/GBF-014.md)★✓ Valle 2009; [GBF-021](../01_fichas/GBF-021.md)✓ Valentini 2014; [GBF-022](../01_fichas/GBF-022.md)◐ Al-Khayri 2015; [GBF-028](../01_fichas/GBF-028.md)★✓ Pereira 2018; [GBF-043](../01_fichas/GBF-043.md)✓ Joshi 2021; [GBF-052](../01_fichas/GBF-052.md)✓ Ciampitti 2022; [GBF-059](../01_fichas/GBF-059.md)★✓ Bouton 2023; [GBF-063](../01_fichas/GBF-063.md)✓ Ragalzi 2023
+**Obras:** [GBF-002](../01_fichas/GBF-002.md)✓ Harlan 1976; [GBF-004](../01_fichas/GBF-004.md)✓ Harlan 1992; [GBF-006](../01_fichas/GBF-006.md)✓ Stoskopf 1993; [GBF-007](../01_fichas/GBF-007.md)✓ Poehlman 1995; [GBF-012](../01_fichas/GBF-012.md)★✓ Quesenberry 2007; [GBF-014](../01_fichas/GBF-014.md)★✓ Valle 2009; [GBF-021](../01_fichas/GBF-021.md)✓ Valentini 2014; [GBF-022](../01_fichas/GBF-022.md)✓ Al-Khayri 2015; [GBF-028](../01_fichas/GBF-028.md)★✓ Pereira 2018; [GBF-043](../01_fichas/GBF-043.md)✓ Joshi 2021; [GBF-052](../01_fichas/GBF-052.md)✓ Ciampitti 2022; [GBF-059](../01_fichas/GBF-059.md)★✓ Bouton 2023; [GBF-063](../01_fichas/GBF-063.md)✓ Ragalzi 2023
 
 **Conceitos e evidências**
 
@@ -1319,6 +1468,30 @@ Cada tema reúne as obras (★ = tema principal; ✓ = lida integralmente; ◐ =
 - CON-0150 [evidencia; interpretacao] Em buffelgrass (Cenchrus ciliaris), apomítico obrigatório, três híbridos apomíticos foram lançados como cultivares (Bashaw 1962, 1980): apomixia fixa… — GBF-006 (Stoskopf 1993), p. 44
 - CON-0151 [conceito; interpretacao] Bromus auleticus, gramínea perene de inverno nativa do Pampa, está em domesticação incipiente: cultivares selecionadas de populações silvestres; garg… — GBF-022 (Al-Khayri 2015), p. 13
 - CON-0152 [conceito; interpretacao] O pastejo manejado (lotação e descanso) favorece espécies e genótipos e pode ser tratado como domesticação da paisagem; o Pampa é centro primário de… — GBF-022 (Al-Khayri 2015), p. 13–14
+- CON-0163 [evidencia; experimental] Na domesticação de gramíneas forrageiras nativas (perenes de clímax, Grandes Planícies), os caracteres críticos foram de semente e plântula (pegament… — GBF-004 (Harlan 1992), p. 129–131
+- CON-0164 [conceito; interpretacao] Melhoramento de forrageiras é recente; muitos cultivares são seleções diretas de populações naturais ou introduções (alfafas Ladak/Flamande, trevo la… — GBF-004 (Harlan 1992), p. 131
+- CON-0169 [evidencia; interpretacao] Gramíneas rizomatosas agressivas (cogongrass, kikuyu, Saccharum spontaneum, bermuda, Agropyron repens) estão entre as piores daninhas — várias são ta… — GBF-004 (Harlan 1992), p. 99
+- CON-0171 [evidencia; experimental] Brachiaria deflexa var. sativa é cultivada só no Futa-Jalon (Guiné, 1.000–1.200 m): ciclo de 70–75 dias, rendimento de grão 2–3× o do fonio; difere d… — GBF-002 (Harlan 1976), p. 427–429
+- CON-0172 [controversia; interpretacao] Divergência sobre B. deflexa: a introdução (Harlan et al.) fala de raça domesticada não deiscente e de sementes muito maiores; Portères nega o status… — GBF-002 (Harlan 1976), p. 9–10; 428
+- CON-0173 [evidencia; experimental] Em Dhar Tichitt (Mauritânia), após seca a partir de ~1100 a.C., coleta intensiva de Cenchrus biflorus, Panicum laetum, Brachiaria deflexa e Pennisetu… — GBF-002 (Harlan 1976), p. 204
+- CON-0174 [evidencia; interpretacao] Johnson grass (capim-massambará) provavelmente surgiu de S. halepense mediterrâneo × sorgos africanos: triploides retrocruzados com S. halepense gera… — GBF-002 (Harlan 1976), p. 460–461
+- CON-0179 [evidencia; interpretacao] Sorgos silvestres (complexo verticilliflorum-aethiopicum) são colhidos como alimento e fornecem excelente pastejo para o gado de pastores nômades — GBF-002 (Harlan 1976), p. 455–456
+- CON-0180 [conceito; interpretacao] Em forrageiras alógamas perenes, linhagens endogâmicas perdem vigor rapidamente e híbridos entre elas não superam cultivares abertas; a alternativa é… — GBF-006 (Stoskopf 1993), p. 309–312
+- CON-0181 [evidencia; experimental] Em seleção recorrente de trevo-de-cheiro Madrid, dois ciclos por progênie S1 aumentaram a produção em 52%, contra 11% em quatro ciclos de seleção mas… — GBF-006 (Stoskopf 1993), p. 335–336
+- CON-0183 [evidencia; interpretacao] Autotetraploides chegam à homozigose muito mais devagar que diploides, mas a depressão endogâmica em alfafa, cornichão e batata é igual ou maior, exp… — GBF-006 (Stoskopf 1993), p. 266–268; 323 (Tab. 15.2)
+- CON-0184 [evidencia; experimental] Apomixia no capim-buffel: descoberta de planta sexual (1958) permitiu hibridação e cultivar apomítico; modelo de dois genes (AaBb sexual, B epistátic… — GBF-006 (Stoskopf 1993), p. 430–433 (Fig. 20.6)
+- CON-0186 [evidencia; experimental] Cultivares de apomíticas facultativas só tiveram sucesso em forrageiras: Poa pratensis Bonnieblue (~94 cromossomos) e Adelphi (~50), híbridos de oosf… — GBF-006 (Stoskopf 1993), p. 430–431
+- CON-0189 [conceito; interpretacao] Peculiaridades do melhoramento de forrageiras: domesticação recente, alogamia e autoincompatibilidade, flores pequenas, apomixia, baixa produção de s… — GBF-007 (Poehlman 1995), p. 387–388
+- CON-0190 [conceito; interpretacao] Em culturas clonais ou apomíticas usa-se h² no sentido amplo para prever o avanço genético, porque a propagação assexuada transmite toda a variância… — GBF-007 (Poehlman 1995), p. 75–76
+- CON-0191 [conceito; interpretacao] Cultivar sintética (strain building, Jenkin, Aberystwyth, 1931) é o método mais usado em forrageiras; cultivar composta (mistura mantida por poliniza… — GBF-007 (Poehlman 1995), p. 402–405
+- CON-0192 [conceito; interpretacao] Avaliação de clones por progênie S1 tem substituído o policruzamento por ser mais rápida e barata, mas não mede capacidade de combinação — GBF-007 (Poehlman 1995), p. 403 (Fig. 20.14)
+- CON-0193 [conceito; interpretacao] Quatro formas de explorar heterose em forrageiras: propagação vegetativa de F1 (Coastal), F1 com CMS sem restauração (sudão, milheto), F1 de clones a… — GBF-007 (Poehlman 1995), p. 405–406
+- CON-0194 [evidencia; interpretacao] Produção de forragem e de semente são frequentemente antagônicas; seleção para autodesarme em alfafa levou à endogamia e reduziu a produção de sement… — GBF-007 (Poehlman 1995), p. 407–408
+- CON-0195 [evidencia; experimental] Endófito da festuca alta aumenta persistência sob estresse, mas a ergovalina causa toxicose em ruminantes; baixa cumarina transferida de Melilotus de… — GBF-007 (Poehlman 1995), p. 410; 413
+- CON-0196 [evidencia; interpretacao] Tabela 20.1 classifica como largamente apomíticas Paspalum notatum (x=10), Poa pratensis, Cenchrus ciliaris, P. dilatatum, Panicum maximum (x=8; 2n=1… — GBF-007 (Poehlman 1995), p. 389 (Tab. 20.1)
+- CON-0197 [controversia; interpretacao] Sintéticas de autotetraploides (alfafa) sofreriam declínio significativo de vigor na Syn 2 (Acquaah, citando Briggs & Knowles 1967), em contraste com… — GBF-022 (Al-Khayri 2015), p. 145
+- CON-0198 [conceito; interpretacao] Seis tipos de cultivar conforme o sistema reprodutivo: linha pura, polinização aberta, híbrido, clonal, apomítico e multilinha; apomixia é comum em g… — GBF-022 (Al-Khayri 2015), p. 115; 134
+- CON-0200 [evidencia; experimental] Intragênese em forrageiras: alfafa com silenciamento de Comt (menos lignina) e azevém-perene com Lpvp1 (tolerância à seca) — GBF-022 (Al-Khayri 2015), p. 355–357 (Tab. 12.3)
 
 **Métodos e equações**
 
@@ -1327,6 +1500,8 @@ Cada tema reúne as obras (★ = tema principal; ✓ = lida integralmente; ◐ =
 - MET-0010 Determinação do modo reprodutivo por clarificação de ovários e microscopia de contraste de interferência (Young et al. 1979) — GBF-014 (Valle 2009), p. 465–466
 - MET-0081 Decomposição da eficiência no uso de N (Moll et al. 1982) — GBF-052 (Ciampitti 2022); GBF-017 (DoVale 2012), p. 1 (GBF-052); 387 (GBF-017)
 - MET-0082 Curva crítica de diluição de N e índice de nutrição nitrogenada (NNI) — GBF-052 (Ciampitti 2022), p. 2-3
+- MET-0088 Fórmula de Wright para desempenho de sintética (F2/Syn 2) — GBF-006 (Stoskopf 1993), p. 319
+- MET-0090 Avanço genético esperado (Gs) — GBF-007 (Poehlman 1995), p. 76
 
 **Recursos visuais**
 
@@ -1347,6 +1522,17 @@ Cada tema reúne as obras (★ = tema principal; ✓ = lida integralmente; ◐ =
 - VIS-0208 Tabela 2.2 (GBF-007 (Poehlman 1995), p. 36): Culturas e potenciais doadores de agamospermia (capim-guiné, bahiagrass e buffelgrass já apomíticos; Tripsacum para mil… · uso: referencia_para_autoral
 - VIS-0212 Figura 2.7 (GBF-006 (Stoskopf 1993), p. 39–40): Incompatibilidade gametofítica × esporofítica (alelos S) · uso: referencia_para_autoral
 - VIS-0215 Figura 1.1 (GBF-022 (Al-Khayri 2015), p. 7): Mapa do Bioma Pampa (sul do Brasil, Uruguai, leste da Argentina) · uso: referencia_para_autoral
+- VIS-0224 Tabela 3-1 (GBF-004 (Harlan 1992), p. 69–80): Lista curta de culturas e origens prováveis por complexo regional, com seções de forrageiras (Oriente Próximo e África… · uso: adaptar
+- VIS-0229 Figura; Tabela 15.3; 15.4; 15.1 (GBF-006 (Stoskopf 1993), p. 313–315): Viveiros-fonte de leguminosas e gramíneas, gaiolas de isolamento com abelhas e esquema Syn 0–Syn 4 de produção de semen… · uso: adaptar
+- VIS-0231 Figura 20.6 (GBF-006 (Stoskopf 1993), p. 431–432): Desenvolvimento de cultivar apomítico de capim-buffel a partir de planta sexual (autofecundação 13:3; cruzamento 3:5) · uso: referencia_para_autoral
+- VIS-0232 Figura 16.4; 16.5 (GBF-006 (Stoskopf 1993), p. 337–338): Quatro tipos de seleção recorrente em perenes (planta individual, genotípica, famílias, dentro de famílias) · uso: referencia_para_autoral
+- VIS-0234 Figura 17.5 (GBF-006 (Stoskopf 1993), p. 358): Segregação cromossômica em híbridos diploides e tetraploides de Lolium perenne × L. multiflorum · uso: referencia_para_autoral
+- VIS-0235 Tabela 20.1 (GBF-007 (Poehlman 1995), p. 389): Modo de reprodução, número básico, 2n e hábito de ~45 forrageiras (autógamas, alógamas, apomíticas, dioicas) · uso: adaptar
+- VIS-0236 Figura 10.9; 20.14 (GBF-007 (Poehlman 1995), p. 194; 404): Fluxogramas de cultivar sintética por progênie de policruzamento e por desempenho S1 · uso: referencia_para_autoral
+- VIS-0237 Figura 20.4–20.9 (GBF-007 (Poehlman 1995), p. 393–397): Mecanismos de polinização de trevo-vermelho, cornichão (pistão) e alfafa (desarme explosivo) · uso: referencia_para_autoral
+- VIS-0238 Figura 20.15 (GBF-007 (Poehlman 1995), p. 409): Linhagens de alfafa resistentes e suscetíveis à murcha bacteriana e ao nematoide-do-caule (Nevada) · uso: referencia_para_autoral
+- VIS-0240 Figura 5.12 (GBF-022 (Al-Khayri 2015), p. 148): Passos gerais para melhorar espécies apomíticas com floração (P1 × P2 → F1 → plantas espaçadas → ensaios) · uso: referencia_para_autoral
+- VIS-0241 Tabela 12.3 (GBF-022 (Al-Khayri 2015), p. 357): Aplicações de intragênese em forrageiras perenes (azevém, alfafa) · uso: adaptar
 
 **Casos**
 
@@ -1363,11 +1549,23 @@ Cada tema reúne as obras (★ = tema principal; ✓ = lida integralmente; ◐ =
 - CAS-0067 🌾 *Aveia forrageira (Colômbia)* — Pureza varietal: Citado como exemplo no editorial; resultados não lidos na fonte primária (GBF-061 (Cortés 2023), p.7 (ref. 12))
 - CAS-0068 🌾 *Bromus auleticus* — Domesticar forrageira nativa de inverno do Pampa: Cultivares com maior produção de MS e qualidade; gargalos em semente e estabelecimento (sem valores no texto) (GBF-022 (Al-Khayri 2015), 13)
 - CAS-0069 🌾 *Cenchrus ciliaris (buffelgrass)* — Usar apomixia para fixar heterose: Três híbridos apomíticos lançados como cultivares (Bashaw 1962, 1980) (GBF-006 (Stoskopf 1993), 44)
+- CAS-0073 🌾 *Gramíneas nativas perenes das Grandes Planícies (EUA)* — Domesticar gramíneas forrageiras de baixa produção de sementes: Redução substancial da debulha; várias espécies com 600–700 kg/ha de semente (GBF-004 (Harlan 1992), 129–131)
+- CAS-0074 🌾 *Forrageiras (alfafa, trevo ladino, capim-chorão, bermuda, pangola)* — Origem de cultivares forrageiros: Coastal bermuda = híbrido casual de viveiro; Greenfield = seleção espontânea; pangola = híbrido estéril natural (GBF-004 (Harlan 1992), 131)
+- CAS-0075 🌾 *Brachiaria deflexa var. sativa (Futa-Jalon, Guiné)* — Domesticação incipiente de uma braquiária para grão: Ciclo 70–75 d; grão 2–3× o fonio; sem variedades agrícolas; não considerada cultígeno (GBF-002 (Harlan 1976), 427–429)
+- CAS-0076 🌾 *Sorghum halepense × S. bicolor* — Origem de uma daninha/forrageira poliploide: Triploides retrocruzados geram tetraploides agressivos; Johnson grass provavelmente originado assim (GBF-002 (Harlan 1976), 460–461)
+- CAS-0077 🌾 *Gramíneas silvestres e Pennisetum (Dhar Tichitt, Mauritânia)* — Transição coleta → cultivo sob seca: Coleta de Cenchrus, Panicum laetum, B. deflexa; Pennisetum >60% dos restos após ~1000 a.C. (GBF-002 (Harlan 1976), 204)
+- CAS-0078 🌾 *Melilotus officinalis cv. Madrid* — Eficiência da seleção recorrente em forrageira: +52% em 2 ciclos (S1) vs +11% em 4 ciclos (massal) (GBF-006 (Stoskopf 1993), 335–336)
+- CAS-0079 🌾 *Cenchrus ciliaris (capim-buffel)* — Melhorar espécie apomítica obrigatória: Cultivar apomítico verdadeiro (Taliaferro & Bashaw 1966); segregação 3 apomíticas : 5 sexuais (GBF-006 (Stoskopf 1993), 430–433)
+- CAS-0080 🌾 *Medicago sativa* — Desenvolver cultivar sintética resistente a Phytophthora: Roteiro em 4 etapas até Syn 1 comercial (GBF-006 (Stoskopf 1993), 312–315)
+- CAS-0081 🌾 *Poa pratensis (Bonnieblue, Adelphi)* — Cultivar de apomítica facultativa: Bonnieblue ~94 cromossomos, altamente apomítica; Adelphi ~50, facultativa (GBF-006 (Stoskopf 1993), 430–431)
+- CAS-0082 🌾 *Melilotus alba × M. dentata* — Reduzir cumarina (doença hemorrágica em animais): Dois genes de baixa cumarina transferidos; cultivares melhorados (GBF-007 (Poehlman 1995), 413)
+- CAS-0083 🌾 *Lolium multiflorum × L. perenne; Lolium × Festuca pratensis* — Combinar caracteres de espécies diploides: Cultivares alotetraploides propagados por semente (GBF-007 (Poehlman 1995), 406)
+- CAS-0084 🌾 *Cynodon dactylon Coastal; Pennisetum Gahi 1* — Explorar heterose em forrageiras: Coastal plantado por mudas em grandes áreas; Gahi 1 não pode ser rotulado "híbrido" (lei exige ≥95%) (GBF-007 (Poehlman 1995), 398; 405–406)
 
 <a id="t20"></a>
 ## 20 — Cultivares, sementes e impacto do melhoramento
 
-**Obras:** [GBF-012](../01_fichas/GBF-012.md)✓ Quesenberry 2007; [GBF-013](../01_fichas/GBF-013.md)✓ Trethowan 2007; [GBF-014](../01_fichas/GBF-014.md)✓ Valle 2009; [GBF-016](../01_fichas/GBF-016.md)★✓ Federizzi 2012; [GBF-026](../01_fichas/GBF-026.md)✓ Khoury 2016; [GBF-027](../01_fichas/GBF-027.md)★✓ Shelton 2017; [GBF-034](../01_fichas/GBF-034.md)✓ Cooper 2020; [GBF-042](../01_fichas/GBF-042.md)✓ Maranna 2021; [GBF-043](../01_fichas/GBF-043.md)✓ Joshi 2021; [GBF-045](../01_fichas/GBF-045.md)★✓ Ramalho 2021; [GBF-048](../01_fichas/GBF-048.md)✓ Swarup 2021; [GBF-049](../01_fichas/GBF-049.md)✓ Varshney 2021; [GBF-054](../01_fichas/GBF-054.md)✓ Sharma 2022; [GBF-058](../01_fichas/GBF-058.md)✓ Bassi 2023; [GBF-059](../01_fichas/GBF-059.md)✓ Bouton 2023; [GBF-062](../01_fichas/GBF-062.md)✓ Khaipho-Burch 2023; [GBF-067](../01_fichas/GBF-067.md)✓ Ramalho 2025; [GBF-068](../01_fichas/GBF-068.md)✓ Oberson 2026
+**Obras:** [GBF-006](../01_fichas/GBF-006.md)✓ Stoskopf 1993; [GBF-007](../01_fichas/GBF-007.md)✓ Poehlman 1995; [GBF-012](../01_fichas/GBF-012.md)✓ Quesenberry 2007; [GBF-013](../01_fichas/GBF-013.md)✓ Trethowan 2007; [GBF-014](../01_fichas/GBF-014.md)✓ Valle 2009; [GBF-016](../01_fichas/GBF-016.md)★✓ Federizzi 2012; [GBF-026](../01_fichas/GBF-026.md)✓ Khoury 2016; [GBF-027](../01_fichas/GBF-027.md)★✓ Shelton 2017; [GBF-034](../01_fichas/GBF-034.md)✓ Cooper 2020; [GBF-042](../01_fichas/GBF-042.md)✓ Maranna 2021; [GBF-043](../01_fichas/GBF-043.md)✓ Joshi 2021; [GBF-045](../01_fichas/GBF-045.md)★✓ Ramalho 2021; [GBF-048](../01_fichas/GBF-048.md)✓ Swarup 2021; [GBF-049](../01_fichas/GBF-049.md)✓ Varshney 2021; [GBF-054](../01_fichas/GBF-054.md)✓ Sharma 2022; [GBF-058](../01_fichas/GBF-058.md)✓ Bassi 2023; [GBF-059](../01_fichas/GBF-059.md)✓ Bouton 2023; [GBF-062](../01_fichas/GBF-062.md)✓ Khaipho-Burch 2023; [GBF-067](../01_fichas/GBF-067.md)✓ Ramalho 2025; [GBF-068](../01_fichas/GBF-068.md)✓ Oberson 2026
 
 **Conceitos e evidências**
 
@@ -1393,6 +1591,11 @@ Cada tema reúne as obras (★ = tema principal; ✓ = lida integralmente; ◐ =
 - CON-0140 [evidencia; experimental] Entre melhoristas públicos dos EUA, 67,7% relatam que MTAs restringem a liberdade de operação, 55% têm 21 anos ou mais de carreira e 57% não sabem ou… — GBF-027 (Shelton 2017), p. 1826-1832
 - CON-0143 [evidencia; interpretacao] Ray et al. (2013) estimam que seria preciso um ganho de produtividade de ≈2,4% ao ano para dobrar a produção das principais culturas até 2050; GBF-03… — GBF-037 (Nawaz 2020), p. 1
 - CON-0154 [conceito; interpretacao] Seleção descentralizada (seleção no ambiente-alvo; Simmonds 1984) com delineamento mãe-e-bebê e melhoramento participativo; princípios para espécies… — GBF-022 (Al-Khayri 2015), p. 25–62 (seção 2.2)
+- CON-0163 [evidencia; experimental] Na domesticação de gramíneas forrageiras nativas (perenes de clímax, Grandes Planícies), os caracteres críticos foram de semente e plântula (pegament… — GBF-004 (Harlan 1992), p. 129–131
+- CON-0164 [conceito; interpretacao] Melhoramento de forrageiras é recente; muitos cultivares são seleções diretas de populações naturais ou introduções (alfafas Ladak/Flamande, trevo la… — GBF-004 (Harlan 1992), p. 131
+- CON-0186 [evidencia; experimental] Cultivares de apomíticas facultativas só tiveram sucesso em forrageiras: Poa pratensis Bonnieblue (~94 cromossomos) e Adelphi (~50), híbridos de oosf… — GBF-006 (Stoskopf 1993), p. 430–431
+- CON-0191 [conceito; interpretacao] Cultivar sintética (strain building, Jenkin, Aberystwyth, 1931) é o método mais usado em forrageiras; cultivar composta (mistura mantida por poliniza… — GBF-007 (Poehlman 1995), p. 402–405
+- CON-0194 [evidencia; interpretacao] Produção de forragem e de semente são frequentemente antagônicas; seleção para autodesarme em alfafa levou à endogamia e reduziu a produção de sement… — GBF-007 (Poehlman 1995), p. 407–408
 
 **Métodos e equações**
 
@@ -1438,6 +1641,7 @@ Cada tema reúne as obras (★ = tema principal; ✓ = lida integralmente; ◐ =
 - VIS-0206 Tabela 6 (GBF-027 (Shelton 2017), p. 1830): Orçamento de programas públicos cruzado com percepção de financiamento, royalties, carreira e substituição · uso: reproduzivel_sem_modificacao
 - VIS-0207 Figura 3 (GBF-027 (Shelton 2017), p. 1826): Nº médio de cultivares lançadas por anos de carreira de melhoristas públicos · uso: reproduzivel_sem_modificacao
 - VIS-0214 Tabela 2-1 (GBF-004 (Harlan 1992), p. 57): 30 principais culturas alimentares em matéria seca comestível (FAO 1985–87), com ciclo, origem ecológica, sistema repro… · uso: referencia_para_autoral
+- VIS-0229 Figura; Tabela 15.3; 15.4; 15.1 (GBF-006 (Stoskopf 1993), p. 313–315): Viveiros-fonte de leguminosas e gramíneas, gaiolas de isolamento com abelhas e esquema Syn 0–Syn 4 de produção de semen… · uso: adaptar
 
 **Casos**
 
@@ -1459,11 +1663,15 @@ Cada tema reúne as obras (★ = tema principal; ✓ = lida integralmente; ◐ =
 - CAS-0066 *Melhoristas públicos dos EUA (n=192)* — Situação do desenvolvimento público de cultivares: 3.703 cultivares; 55% com ≥21 anos de carreira; 67,7% restritos por MTAs; 54,1% subfinanciados; royalties = 12,3% do orçamento (GBF-027 (Shelton 2017), Tab. 1–11; p.1825-1832)
 - CAS-0067 🌾 *Aveia forrageira (Colômbia)* — Pureza varietal: Citado como exemplo no editorial; resultados não lidos na fonte primária (GBF-061 (Cortés 2023), p.7 (ref. 12))
 - CAS-0070 *Quinoa e amaranto (Peru)* — Melhoramento de conservação de espécies negligenciadas: Ganho de 8,75% (24 compostos de quinoa) e 8,17% (14 de amaranto) em 2 anos; 11,3% e 10,4% em landraces Negras e Chullpi em 3 cicl… (GBF-022 (Al-Khayri 2015), cap. 2, seção 2.3.3)
+- CAS-0073 🌾 *Gramíneas nativas perenes das Grandes Planícies (EUA)* — Domesticar gramíneas forrageiras de baixa produção de sementes: Redução substancial da debulha; várias espécies com 600–700 kg/ha de semente (GBF-004 (Harlan 1992), 129–131)
+- CAS-0074 🌾 *Forrageiras (alfafa, trevo ladino, capim-chorão, bermuda, pangola)* — Origem de cultivares forrageiros: Coastal bermuda = híbrido casual de viveiro; Greenfield = seleção espontânea; pangola = híbrido estéril natural (GBF-004 (Harlan 1992), 131)
+- CAS-0080 🌾 *Medicago sativa* — Desenvolver cultivar sintética resistente a Phytophthora: Roteiro em 4 etapas até Syn 1 comercial (GBF-006 (Stoskopf 1993), 312–315)
+- CAS-0084 🌾 *Cynodon dactylon Coastal; Pennisetum Gahi 1* — Explorar heterose em forrageiras: Coastal plantado por mudas em grandes áreas; Gahi 1 não pode ser rotulado "híbrido" (lei exige ≥95%) (GBF-007 (Poehlman 1995), 398; 405–406)
 
 <a id="t21"></a>
 ## 21 — Espécies perenes, florestais e nativas (tema proposto)
 
-**Obras:** [GBF-010](../01_fichas/GBF-010.md)★✓ Clement 2001; [GBF-022](../01_fichas/GBF-022.md)◐ Al-Khayri 2015; [GBF-045](../01_fichas/GBF-045.md)✓ Ramalho 2021
+**Obras:** [GBF-010](../01_fichas/GBF-010.md)★✓ Clement 2001; [GBF-022](../01_fichas/GBF-022.md)✓ Al-Khayri 2015; [GBF-045](../01_fichas/GBF-045.md)✓ Ramalho 2021
 
 **Conceitos e evidências**
 
